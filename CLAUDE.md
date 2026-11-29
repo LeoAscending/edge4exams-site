@@ -2,6 +2,8 @@
 
 Read this before changing anything. More than one Claude agent works in this repo.
 
+**Working on the wider Edge 4 Exams mission (products, social, videos, strategy)?** Start with `edgeforexams/README.md`. That folder holds the mission handoff: business state, the owner's standing decisions and the video generator. It sits outside `site/`, so it is never deployed.
+
 ## How it works
 - **`site/` is the live site.** Whatever is committed in `site/` is deployed exactly as-is. Put finished HTML, CSS, images and other files there.
 - Deploy: `.github/workflows/deploy.yml`. On a pull request it only checks that `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, the Google verification file and at least one `.md` copy exist in `site/`. On every push to `main` it runs the same check, then deploys `site/` to the existing Cloudflare Pages project `edge4exams` with Wrangler (a Direct Upload project, so Cloudflare's Git integration is not used). If the check fails, nothing is deployed. Secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are set by the owner in GitHub.

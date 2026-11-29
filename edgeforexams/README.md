@@ -1,0 +1,68 @@
+# Edge 4 Exams SG: mission handoff
+
+**Read this first, then `CLAUDE.md`, then everything in `docs/`.** This folder lives at `edgeforexams/` in the public `LeoAscending/edge4exams-site` repo, outside `site/`, so it is not deployed to the website. Because the repo is public, never add anything private here (secrets, customer data, paid material, the owner's real name or links to the owner's other accounts). This folder is how a new Claude agent picks up the Edge 4 Exams mission without the earlier chats.
+
+Last updated: 29 Nov 2026
+
+## The mission
+Create and sell digital study products on Gumroad and Carousell under the **Edge 4 Exams SG** brand, aiming for **S$1,000,000** in sales. Current focus: cornering the academic market for primary (PSLE) and tertiary/professional (CMFAS, SCI, CEA, CAMS) exams, selling to **individual buyers only**.
+
+## Where things live
+| What | Where |
+| --- | --- |
+| Store | https://edge4examsg.gumroad.com (product links `/l/<slug>`) |
+| Carousell | account "Edge 4 Exams SG" |
+| Website | https://edge4exams.com (also edge4exams.pages.dev). Source: GitHub `LeoAscending/edge4exams-site` (public). Read that repo's `CLAUDE.md` before touching it. |
+| Math Island (free PSLE math game) | https://edge4exams.com/math-island/ (in the site repo) |
+| TikTok | @edge4exams (PSLE only for now) |
+| Instagram | @edge4exams (PSLE as a whole) |
+| Lemon8 | edge4exams2 (edge4exams was taken) |
+| KiasuParents | owner has an account for sharing Math Island |
+| Brand email | edge4exams@proton.me (brand-only; keep separate from the owner's other businesses) |
+| claude.ai Project | "Gumroad and Carousell products" holds the same docs and scripts as this repo |
+
+## What's in this repo
+```
+README.md                  this file: mission, state, next steps
+CLAUDE.md                  working rules for agents (short)
+docs/
+  brand-and-rules.md       brand, voice, audience, owner's standing decisions
+  product-catalog.md       live products, prices, offers, delivery, social schedule
+  ideas-workshop.md        parked ideas ("the workshop"), waiting for credits/time
+  history/
+    site-upgrade-2026-11-25.md   already applied; kept for reference only
+video-generator/           Python (Pillow + ffmpeg) generator for 1080x1920 short videos
+  render.py                renderer: JSON video specs -> mp4
+  make_specs.py            batch 1 specs (P6 methods + CPF planner) + pacing pass
+  make_specs2.py           batch 2 specs
+  make_specs3.py           PSLE results-day batch (videos 01-03)
+  voice01-03.py            voiced versions: ElevenLabs clips + otter + bell
+  otter.py                 draws the "Ollie" otter mascot as SVG (wave/think/point/cheer)
+lemon8/
+  make_l8.py               helpers for 1080x1440 Lemon8 carousel slides
+```
+
+## Current state (29 Nov 2026)
+- **Live products:** P6 PSLE Math Heuristics Pack (S$29, Gumroad + Carousell); free PSLE sample (lead magnet, Gumroad); Math Island early-access list (free, Gumroad); SG CPF/SRS/Tax Planner 2026 (S$29, off-brand, not promoted). Professional packs (CMFAS, SCI, CEA, CAMS) are listed on Gumroad and the site. Details: `docs/product-catalog.md`.
+- **Website:** deploys from GitHub (merge to `main` = live in about a minute). Canonical domain edge4exams.com since 26 Nov 2026. Home page has two doors: PSLE Math (parents) and Licensing exams (professionals).
+- **Math Island:** free first version is live; IG/TikTok bio link points straight to it. Promoted with the "comment SCORE" keyword. No promises yet about paid worlds.
+- **Social:** PSLE results-day videos 01-03 went out 25-27 Nov, 8pm, on TikTok and Instagram.
+- **Blocked until milestones:** Gumroad email workflow "Free PSLE sample follow-up" (3 emails, day 0/3/6) needs US$100 total earnings + one payout to publish. Gumroad Discover needs one sale + a risk review.
+
+## Suggested next steps
+1. Build the first "See it on a PSLE-level question" page (Remainder Concept) from `docs/ideas-workshop.md` #1, then a `/try/` hub page for the single bio link.
+2. Keep pairing method videos with Math Island gameplay posts; follow the posting times in `docs/brand-and-rules.md`.
+3. Post Lemon8 carousels as TikTok photo posts on non-video days (workshop #2).
+4. Get the first paid sale to unlock the Gumroad workflow and Discover.
+5. January: update the CPF planner's Rates tab; consider a separate CMFAS TikTok in the new year.
+
+## Running the generators
+Needs Python 3 with Pillow, ffmpeg/ffprobe, and the Inter font at `/usr/share/fonts/opentype/inter/`.
+```
+cd video-generator
+python3 otter.py            # writes otter-*.svg; convert to PNG (otter-wave.png etc., plus a mirrored otter-point-l.png) before rendering voiced videos
+python3 make_specs3.py      # writes videos3.json (imports make_specs, which also writes videos.json)
+python3 render.py videos3.json out          # silent videos
+python3 voice01.py --check  # layout stills only; drop --check to render with voice
+```
+Voice scripts read the owner's ElevenLabs clips from `/mnt/user-data/uploads/*-<tag>.mp3` (tags like `01-a`, `02-b`); the newest upload for a tag wins. Audio clips and rendered videos are not stored in this repo. `lemon8/make_l8.py` expects otter PNGs at `/home/claude/videogen/`; adjust the path.
