@@ -4,7 +4,7 @@ Collected from the owner's own statements up to 29 Nov 2026.
 
 ## Brand
 - Name: **Edge 4 Exams SG** on Carousell and Gumroad; "Edge 4 Exams Singapore" / "Edge4Exams" on the site.
-- Colours: teal `#0f6e6e` (logo, Gumroad thumbnails), green `#0b6e4f` / `#14532d` (site buttons, links), gold `#f5c542` (accents). New images use teal and gold, not navy.
+- **Rebrand (29 Nov 2026):** teal and gold are retired. New look is "University press": paper `#f6f3ec`, ink `#13233f`, accent blue `#1b3a8a`, Source Serif 4 headings + Inter body. PSLE keeps a warmer cream + rust `#9a4320` variant. The owner wants the brand to look respectable, mature and professional (references: MIT, NUS SCALE, NTU). Borrow the genre, never a university's colours or logo (no implied affiliation). Logo is being redesigned; the old one looked childish.
 - Mascot: an original otter, "Ollie" (chosen over an owl, which is Duolingo's). Drawn by `video-generator/otter.py`.
 - Voiceover: calm British female voice made in ElevenLabs by the owner.
 - Prices written like `S$29`.

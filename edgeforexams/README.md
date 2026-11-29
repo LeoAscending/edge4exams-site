@@ -44,7 +44,9 @@ lemon8/
 
 ## Current state (29 Nov 2026)
 - **Live products:** P6 PSLE Math Heuristics Pack (S$29, Gumroad + Carousell); free PSLE sample (lead magnet, Gumroad); Math Island early-access list (free, Gumroad); SG CPF/SRS/Tax Planner 2026 (S$29, off-brand, not promoted). Professional packs (CMFAS, SCI, CEA, CAMS) are listed on Gumroad and the site. Details: `docs/product-catalog.md`.
-- **Website:** deploys from GitHub (merge to `main` = live in about a minute). Canonical domain edge4exams.com since 26 Nov 2026. Home page has two doors: PSLE Math (parents) and Licensing exams (professionals).
+- **Website:** deploys from GitHub (merge to `main` = live in about a minute). Canonical domain edge4exams.com since 26 Nov 2026. Rebranded 29 Nov 2026 to the "University press" look (see `docs/brand-and-rules.md`); home page leads with an exam search and the real best sellers (SCI CGI bundle, CM-CIS bundle, ComGI). PSLE has its own section.
+- **Best sellers (owner, 29 Nov 2026):** CGI bundle, CM-CIS bundle, ComGI. CMFAS/SCI is where the money is; build on that.
+- **Content accuracy:** the paid pack PDFs have not been fact-checked line by line. Offer the owner an accuracy pass (mock answer keys first) when they upload the PDFs; never commit them.
 - **PSLE-level question pages (workshop #1):** live since 29 Nov 2026. First page: https://edge4exams.com/remainder-concept/ (original Paper 2 standard question, "Next step" reveal, bar model that builds per step, CTA to the free sample then the pack). Hub: https://edge4exams.com/try/ lists them plus Math Island, the free sample and the pack. Pages are data in `METHOD_PAGES` in the site repo's `build_site.py`; add one dict per method.
 - **Math Island:** free first version is live; IG/TikTok bio link points straight to it. Promoted with the "comment SCORE" keyword. No promises yet about paid worlds.
 - **Social:** PSLE results-day videos 01-03 went out 25-27 Nov, 8pm, on TikTok and Instagram.
