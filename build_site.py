@@ -217,7 +217,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:var(--accent)}
 a:hover{color:var(--accent-dark)}
 .wrap,main{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3,.brand{font-family:var(--serif)}
+h1,h2,h3{font-family:var(--serif)}
 h1{font-size:clamp(32px,4.6vw,50px);font-weight:600;line-height:1.08;margin:0 0 14px;letter-spacing:-.015em}
 h2{font-size:clamp(25px,3vw,34px);font-weight:700;line-height:1.15;margin:60px 0 8px}
 h3{font-weight:700}
@@ -228,7 +228,8 @@ h3{font-weight:700}
 /* header */
 .site-head{background:var(--bg);border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:26px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:11px;font-family:Inter,system-ui,sans-serif;font-weight:800;font-size:23px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.brand .mark{flex:none}
 .brand:hover{color:var(--ink)}
 .brand .chip{font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);border:1.5px solid var(--accent);padding:1px 8px;border-radius:999px}
 nav{display:flex;gap:8px 24px;flex-wrap:wrap}
@@ -414,11 +415,11 @@ def head(title, desc, canonical, jsonld, md=None, og="og-home.jpg", psle=False, 
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}"><meta property="og:image" content="{BASE}/img/{og}"><meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{BASE}/img/{og}">
-<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
 <link rel="stylesheet" href="/style.css">{ld}</head><body{' class="psle"' if psle else ''}>
-<header class="site-head"><div class="wrap"><a class="brand" href="{'/psle-math/' if psle else '/'}">Edge 4 Exams{chip}</a><nav>{nav}</nav></div></header>{hero}<main>"""
+<header class="site-head"><div class="wrap"><a class="brand" href="{'/psle-math/' if psle else '/'}">{MARK_SVG}Edge 4 Exams{chip}</a><nav>{nav}</nav></div></header>{hero}<main>"""
 
 def foot(psle=False):
     if psle:
@@ -449,6 +450,10 @@ LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 
  "bcp":("SCI","BCP","Notes + 50-Q mock"),"pgi":("SCI","PGI","Notes + 50-Q mock"),"comgi":("SCI","ComGI","Notes + 50-Q mock"),
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
  "p6-math-heuristics":("PSLE","P6 Math","27 methods, bar models")}
+
+MARK_SVG = ('<svg class="mark" viewBox="0 0 120 120" width="30" height="30" aria-hidden="true">'
+            '<path d="M8 10H112L100 32H8Z" fill="currentColor"/><path d="M8 49H86L74 71H8Z" style="fill:var(--accent)"/>'
+            '<path d="M8 88H112L100 110H8Z" fill="currentColor"/></svg>')
 
 def cover(slug, label=None, cls="", mini=False):
     """Typographic cover in the brand palette (replaces the old teal Gumroad thumbnails on the site)."""

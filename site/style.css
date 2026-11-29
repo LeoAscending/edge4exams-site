@@ -7,7 +7,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:var(--accent)}
 a:hover{color:var(--accent-dark)}
 .wrap,main{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2,h3,.brand{font-family:var(--serif)}
+h1,h2,h3{font-family:var(--serif)}
 h1{font-size:clamp(32px,4.6vw,50px);font-weight:600;line-height:1.08;margin:0 0 14px;letter-spacing:-.015em}
 h2{font-size:clamp(25px,3vw,34px);font-weight:700;line-height:1.15;margin:60px 0 8px}
 h3{font-weight:700}
@@ -18,7 +18,8 @@ h3{font-weight:700}
 /* header */
 .site-head{background:var(--bg);border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:26px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:11px;font-family:Inter,system-ui,sans-serif;font-weight:800;font-size:23px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.brand .mark{flex:none}
 .brand:hover{color:var(--ink)}
 .brand .chip{font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);border:1.5px solid var(--accent);padding:1px 8px;border-radius:999px}
 nav{display:flex;gap:8px 24px;flex-wrap:wrap}
