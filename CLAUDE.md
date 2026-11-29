@@ -33,9 +33,9 @@ Read this before changing anything. More than one Claude agent works in this rep
 - Type: Source Serif 4 for headings, Inter for body text (Google Fonts, loaded in `head()`).
 - **Logo: "The Ledger"** (owner's pick, 29 Nov 2026): an E made of three ruled bars cut on the right edge, middle bar in the accent colour, with the wordmark "Edge 4 Exams" in Inter 800. Inline as `MARK_SVG` in `build_site.py` (middle bar follows `--accent`, so it turns rust on PSLE pages). Files: `static/img/logo.svg` (mark), `favicon.svg`, `favicon-32.png`, `logo-64.png`, `apple-touch-icon.png`, `logo-512.png` (square ink icon). Never put teal or gold back.
 - PSLE section keeps its own warmer variant: cream `#fbf6e9` with rust `#9a4320` (set by `.psle` in the CSS).
-- Product covers on the site are typographic CSS covers (`cover()` in `build_site.py`, text from `LABELS`), not the old teal Gumroad thumbnails. Product JSON-LD still points at the Gumroad thumbnails until those are redone.
+- Product covers on the site are typographic CSS covers (`cover()` in `build_site.py`, text from `LABELS`). The `*-thumb.webp` files (used in Product JSON-LD) were redrawn in the Ledger style on 29 Nov 2026 to match the new 1200px Gumroad thumbnails: all ink in the "CAMS format" the owner liked (small label on top, one short code set large, "Bundle" tag on bundles), rust for the two PSLE products.
 - Share images `og-*.jpg` were redrawn in the new look (paper, logo, serif title, ink cover). `og-bank.jpg` is unused and still old.
-- Still teal, to be replaced: the two teaser images, Gumroad thumbnails (and the Product JSON-LD images that point at them), and Math Island's own styles.
+- Still teal, to be replaced: the two teaser images and Math Island's own styles. Gumroad thumbnails were redrawn 29 Nov 2026; the owner uploads them on Gumroad.
 - Home page: search bar in the hero (`SEARCH_ALIASES` maps typed codes like M9, BCP, CM-CIS to pages; `/?q=` works too), featured CGI bundle, "Most bought" (CM-CIS, ComGI: the real sellers), then all licensing exams.
 - Prices on the site are written `S$34`. Store: https://edge4examsg.gumroad.com (product links `/l/<slug>`).
 
