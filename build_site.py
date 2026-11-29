@@ -587,8 +587,7 @@ def exam_page(p):
              f'<div>{book(slug, img, name + " cover", eager=True)}</div></div></section>')
     body = [head(p["title"] + " | Edge 4 Exams", p["desc"], url, [ORG, crumbs, faq_ld(faqs)] + product_ld(p),
                  md=f"/{path}.md", og=OG.get(path, "og-home.jpg"), psle=psle, hero=phero)]
-    if path in PRACTICE_BY_EXAM:
-        pr = PRACTICE_BY_EXAM[path]
+    for pr in PRACTICE_BY_EXAM.get(path, []):
         body.append(f'<div class="free"><p><strong>Free: {len(pr["questions"])} {esc(pr["short"])} practice questions</strong><br>Original questions with worked answers. Try them before you buy.</p><a class="btn btn-outline" href="/{pr["path"]}/">Try the questions</a></div>')
     if p.get("free"):
         fname, fslug, fblurb = p["free"]
@@ -875,7 +874,8 @@ def try_md():
 # ---------------------------------------------------------------------------
 # Free practice-question pages (CMFAS focus). Data lives in practice_data.py.
 from practice_data import PRACTICE
-PRACTICE_BY_EXAM = {pr["exam_path"]: pr for pr in PRACTICE}
+PRACTICE_BY_EXAM = {}
+for _pr in PRACTICE: PRACTICE_BY_EXAM.setdefault(_pr["exam_path"], []).append(_pr)
 LETTERS = "ABCD"
 
 def practice_ld(pr, url):
@@ -892,7 +892,7 @@ def practice_faqs(pr):
     f = dict(pr["facts"])
     return [("Are these real " + pr["short"] + " exam questions?", "No. Every question here is original, written for this page in the style of the exam. We never use real or leaked exam questions."),
             ("What is the " + pr["short"] + " exam format?", f"{f.get('Questions', '')} questions, {f.get('Time', '').lower()}, pass mark {f.get('Pass mark', '')}. {pr['facts_note']}"),
-            ("Where can I get a full " + pr["short"] + " mock exam?", "The " + pr["short"] + " pack on this site includes shortcut notes, a trap list and a full-length original mock with every answer explained.")]
+            ("Where can I get a full " + pr["short"] + " mock exam?", "The " + pr["short"] + " pack on this site includes " + pr.get("pack_line", "shortcut notes, a trap list and a full-length original mock, every answer explained") + ".")]
 
 def practice_page(pr):
     url = f"{BASE}/{pr['path']}/"; ex = BY[pr["exam_path"]]
@@ -915,7 +915,7 @@ def practice_page(pr):
                     f'<details><summary>Show answer</summary><p><strong>Answer: {LETTERS[ok]}. {esc(opts[ok])}</strong></p><p>{esc(expl)}</p></details></li>')
     body.append("</ol>")
     prods = [x for x in ex["products"] if x[2] in pr["products"]]
-    body.append(f'<h2>Want the full {esc(pr["short"])} mock?</h2><p class="sub">These {len(pr["questions"])} are a taster. The pack has the full-length original mock, shortcut notes and a trap list, every answer explained.</p>' + cards(prods))
+    body.append(f'<h2>Want the full {esc(pr["short"])} mock?</h2><p class="sub">These {len(pr["questions"])} are a taster. The pack has {esc(pr.get("pack_line", "the full-length original mock, shortcut notes and a trap list, every answer explained"))}.</p>' + cards(prods))
     body.append(f'<h2>A simple {esc(pr["short"])} study plan</h2><ol class="steps">' + "".join(f"<li><span>{esc(s)}</span></li>" for s in pr["plan"]) + "</ol>")
     body.append(f"<h2>{esc(pr['short'])} practice: questions people ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs))
     body.append('<h2>Sources for the rules in these questions</h2><ul class="ticks">' + "".join(f'<li><a href="{u}" rel="nofollow">{esc(t)}</a></li>' for t, u in pr["sources"]) + "</ul>")
