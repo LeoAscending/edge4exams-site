@@ -1,0 +1,45 @@
+# Brand, audience and the owner's standing decisions
+
+Collected from the owner's own statements up to 29 Nov 2026.
+
+## Brand
+- Name: **Edge 4 Exams SG** on Carousell and Gumroad; "Edge 4 Exams Singapore" / "Edge4Exams" on the site.
+- Colours: teal `#0f6e6e` (logo, Gumroad thumbnails), green `#0b6e4f` / `#14532d` (site buttons, links), gold `#f5c542` (accents). New images use teal and gold, not navy.
+- Mascot: an original otter, "Ollie" (chosen over an owl, which is Duolingo's). Drawn by `video-generator/otter.py`.
+- Voiceover: calm British female voice made in ElevenLabs by the owner.
+- Prices written like `S$29`.
+
+## Owner's story (PSLE)
+"I'm a parent, not a teacher." The owner got through every exam up to university by pattern recognition: spotting which method a question needs. No teaching credentials are claimed.
+
+## Audience and positioning
+- Aim: corner the academic market for primary (PSLE) and tertiary/professional exams.
+- Individual buyers only. No tuition centres, agencies or bulk licences (they ask for credentials and complicate things).
+- PSLE videos help **parents teach their kids** (the parent repeats what the video says), so use visual models such as bar models, not just text.
+- Video examples are deliberately simple and say so: "This one is simple on purpose. Real PSLE questions are harder, but the method is the same." The aim is that the child knows which method to apply ("which road to take") and doesn't feel lost.
+
+## Social accounts
+- TikTok @edge4exams: PSLE only for now (PSLE results season). A separate CMFAS account may start in the new year.
+- Instagram @edge4exams: PSLE as a whole, not only maths. Keep it separate from the owner's other accounts and businesses.
+- Lemon8: edge4exams2 (signed up via TikTok).
+- Bio link (IG/TikTok) goes straight to the Math Island game. `/psle-math/` stays as the pack page.
+- Math Island promo keyword: **"comment SCORE"** (PSLE score + game score). Pair method videos with gameplay posts.
+- KiasuParents: frame Math Island as like the few games kids were allowed to play in computer lab lessons.
+- Instagram via Meta Business Suite has no AI-label switch: add the AI label in the Instagram app after each Reel goes live.
+
+## Posting times
+- Weekdays: night, around 8pm (parents scroll after the kids are asleep).
+- Weekends: morning, around 9-10am (parents scroll with their kid, who may try the question).
+
+## Video rules
+- 1080x1920. Keep everything important out of TikTok's covered zones: right 150px, bottom 450px, top 200px.
+- Short, easy hook questions with friendly numbers; slow reveals; a steady 3-2-1 pause before the answer; a bar model for the working.
+- Ending: honest-difficulty line, then the CTA, then a bell.
+- Blooper videos ("Ollie gets it wrong") are on hold (KIV).
+
+## Math Island
+- PSLE math game: heuristics taught through a game, about 15 minutes a day, egg-hatching collectibles.
+- Free first version first. Pricing undecided: may charge for new worlds later if it's popular, so make **no "will be paid" promises**.
+
+## Products off-brand
+- The CPF/SRS/Tax planner stays listed but is not promoted on Edge 4 Exams social accounts.
