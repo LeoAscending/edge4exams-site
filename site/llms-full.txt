@@ -24,6 +24,9 @@ Each page has a plain Markdown copy (same content as the web page).
 - [CMFAS M8 practice questions, free with answers](https://edge4exams.com/cmfas-m8-practice-questions.md)
 - [CMFAS M8A practice questions, free with answers](https://edge4exams.com/cmfas-m8a-practice-questions.md)
 - [CMFAS M9 practice questions, free with answers](https://edge4exams.com/cmfas-m9-practice-questions.md)
+- [SCI BCP practice questions, free with answers](https://edge4exams.com/sci-bcp-practice-questions.md)
+- [SCI PGI practice questions, free with answers](https://edge4exams.com/sci-pgi-practice-questions.md)
+- [SCI ComGI practice questions, free with answers](https://edge4exams.com/sci-comgi-practice-questions.md)
 
 ## PSLE (primary school)
 
@@ -1034,6 +1037,347 @@ Exam details can change. Check the current format with SCI before you book.
 - LIA: Your Guide to Nomination of Insurance Nominees: https://www.lia.org.sg/media/4815/ygtnin-english-2026.pdf
 - MAS: Second reading speech on the Insurance (Amendment) Bill (irrevocable nominations): https://www.mas.gov.sg/news/speeches/2009/second-reading-speech-on-the-insurance-amendment-bill-by-mr-lim-hng-kiang
 - LIA: Policy Owners' Protection FAQ: https://lia.org.sg/tools-and-resources/faq/policy-owners-protection
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# SCI BCP practice questions, free with answers
+
+Web page: https://edge4exams.com/sci-bcp-practice-questions/
+
+Eight original questions in the style of the SCI BCP paper (Basic Insurance Concepts and Principles), each chosen for a point most candidates get wrong. Try each one, then open the answer for the working and the one-line takeaway.
+
+## Exam at a glance
+
+- Questions: 40 multiple-choice
+- Time: 45 minutes
+- Pass mark: 70% (28 of 40)
+- Administered by: Singapore College of Insurance (SCI)
+
+Exam details can change. Check the current format with SCI before you book.
+
+## Practice questions
+
+1. A building worth S$200,000 is insured for S$150,000 under a policy subject to average. A fire causes S$40,000 of damage. How much does the insurer pay?
+
+   - A. S$40,000
+   - B. S$30,000
+   - C. S$10,000
+   - D. S$150,000
+
+   Answer: B. S$30,000. The owner insured only 150/200 = 75% of the value, so he gets 75% of the loss: S$40,000 × 75% = S$30,000. The takeaway: under-insuring doesn't just cap a total loss; it cuts every partial claim too.
+
+2. A property is insured with Insurer A for S$60,000 and Insurer B for S$40,000. A S$20,000 loss occurs. Under rateable contribution, how much does Insurer A pay?
+
+   - A. S$20,000
+   - B. S$10,000
+   - C. S$12,000
+   - D. S$8,000
+
+   Answer: C. S$12,000. A's share = 60,000 ÷ (60,000 + 40,000) = 60%, so A pays S$12,000 and B pays S$8,000. The takeaway: two policies don't pay twice. Contribution splits one loss so the insured is indemnified, not enriched.
+
+3. A policy has a S$500 franchise. The insured suffers a S$800 loss. How much is paid?
+
+   - A. S$300
+   - B. S$500
+   - C. S$0
+   - D. S$800
+
+   Answer: D. S$800. A franchise works like a threshold: once the loss exceeds it, the whole loss is paid. With a S$500 excess instead, the payout would be S$300. The takeaway: an excess is always deducted; a franchise either pays nothing or pays everything.
+
+4. Home contents worth S$80,000 are insured for S$30,000 on a first-loss basis. A theft causes a S$25,000 loss. How much is paid?
+
+   - A. S$25,000
+   - B. S$9,375
+   - C. S$30,000
+   - D. S$0
+
+   Answer: A. S$25,000. A first-loss policy has no average, so any loss up to the sum insured is paid in full: S$25,000. If average applied, the insured would get only 25,000 × 30/80 = S$9,375. The takeaway: first-loss cover pays in full up to the limit, which is why it suits risks where a total loss is unlikely.
+
+5. For a property (indemnity) insurance claim, when must the insured have an insurable interest?
+
+   - A. Only when the policy starts
+   - B. At the time of the loss
+   - C. Only when the claim is paid
+   - D. It is not required for property insurance
+
+   Answer: B. At the time of the loss. For indemnity insurance, the insured must have an insurable interest at the time of the loss, because indemnity means making good a loss actually suffered. For life insurance, the interest must exist when the policy starts. The takeaway: someone who sells his car the day before it is stolen cannot claim, even though his policy is still in force.
+
+6. A storm (an insured peril) tears off a roof. Rain pours in the next day and ruins the furniture. Is the furniture damage covered?
+
+   - A. No, because rain was the last cause
+   - B. No, because the damage happened the next day
+   - C. Only if rain is separately named as a peril
+   - D. Yes, because the storm was the proximate cause
+
+   Answer: D. Yes, because the storm was the proximate cause. The proximate cause is the dominant, effective cause that set the chain of events in motion, not the cause nearest in time. The storm led directly to the rain damage, so the loss is covered. The takeaway: ask what started the unbroken chain, not what happened last.
+
+7. An insurer pays a homeowner S$15,000 after a neighbour's contractor negligently floods her flat. What can the insurer now do?
+
+   - A. Nothing; the claim is closed
+   - B. Ask the homeowner to repay the claim
+   - C. Step into the homeowner's shoes and recover from the negligent party
+   - D. Cancel the homeowner's policy
+
+   Answer: C. Step into the homeowner's shoes and recover from the negligent party. Through subrogation, an insurer that has paid a claim takes over the insured's rights against whoever caused the loss. The insured can't then also recover the same loss from that party and keep both. The takeaway: subrogation stops the insured profiting twice from one loss, which is a corollary of indemnity.
+
+8. Under the duty of utmost good faith, what makes a fact “material” and therefore one that must be disclosed?
+
+   - A. It would influence a prudent underwriter in deciding whether to accept the risk or on what terms
+   - B. The insured thinks it is important
+   - C. It is asked about on the proposal form
+   - D. It relates to a past claim
+
+   Answer: A. It would influence a prudent underwriter in deciding whether to accept the risk or on what terms. A material fact is one that would influence the judgement of a prudent underwriter in accepting the risk or setting the premium and terms. It does not matter whether the insured personally thought it important. The takeaway: “I didn't think it mattered” is not a defence for failing to disclose.
+
+## Full pack
+
+- CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
+- SCI BCP Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/bcp
+
+## Study plan
+
+- Week 1: learn the six principles (utmost good faith, insurable interest, indemnity, contribution, subrogation, proximate cause) and drill the average, contribution and excess calculations.
+- Week 2: cover the insurance contract, claims and the regulatory framework, then sit a full mock under a 45-minute timer for 40 questions.
+- Last 3 days: redo every question you got wrong and reread the principles the night before.
+
+## Sources
+
+- MSIG: Home insurance key terms (average clause vs first-loss): https://www.msig.com.sg/node/608
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# SCI PGI practice questions, free with answers
+
+Web page: https://edge4exams.com/sci-pgi-practice-questions/
+
+Eight original questions in the style of the SCI PGI paper (Personal General Insurance), each chosen for a point most candidates get wrong. Try each one, then open the answer for the working and the one-line takeaway.
+
+## Exam at a glance
+
+- Questions: 50 multiple-choice
+- Time: 75 minutes
+- Pass mark: 70% (35 of 50)
+- Administered by: Singapore College of Insurance (SCI)
+
+Exam details can change. Check the current format with SCI before you book.
+
+## Practice questions
+
+1. Under the Motor Vehicles (Third-Party Risks and Compensation) Act, what insurance is compulsory for using a car on Singapore roads?
+
+   - A. Third-party death and bodily injury, and third-party property damage
+   - B. Comprehensive cover
+   - C. Third-party death and bodily injury only
+   - D. Third party, fire and theft
+
+   Answer: C. Third-party death and bodily injury only. The Act makes insurance against third-party death or bodily injury compulsory. It does not require compulsory insurance for third-party property damage, although almost every motor policy includes it. The takeaway: the legal minimum is narrower than the “third party only” policy sold at the counter.
+
+2. A driver has a Third Party, Fire and Theft (TPFT) policy. He crashes into a lamp post and damages his own car. What does the policy pay for his car?
+
+   - A. Nothing
+   - B. The full repair cost
+   - C. The repair cost less the excess
+   - D. Half the repair cost
+
+   Answer: A. Nothing. TPFT covers liability to others plus fire damage to or theft of your own car. Accidental damage to your own car is only covered by a comprehensive policy. The takeaway: “fire and theft” means exactly that, not crashes.
+
+3. A fire guts an HDB flat. The owner has only the HDB Fire Insurance Scheme. What will it pay for?
+
+   - A. Renovations, furniture and the structure
+   - B. The building structure and fixtures originally provided by HDB
+   - C. Furniture and appliances only
+   - D. Alternative accommodation
+
+   Answer: B. The building structure and fixtures originally provided by HDB. HDB fire insurance covers fire damage to the building structure and the fixtures provided by HDB. Renovations, furniture and personal belongings are not covered. The takeaway: most flat owners need a separate home contents policy, because their biggest spend (renovation) isn't covered.
+
+4. Home contents worth S$50,000 are insured for S$25,000 under a policy with an average clause. A burst pipe causes a S$10,000 loss. How much is paid?
+
+   - A. S$10,000
+   - B. S$2,500
+   - C. S$25,000
+   - D. S$5,000
+
+   Answer: D. S$5,000. The contents are insured for half their value, so the claim is halved: S$10,000 × 25/50 = S$5,000. The takeaway: when you renovate or buy expensive items, raise the sum insured, or every claim is scaled down.
+
+5. A man has two personal accident policies, each paying S$100,000 on accidental death. He dies in an accident. What do his beneficiaries receive?
+
+   - A. S$100,000, shared between the insurers
+   - B. S$200,000
+   - C. S$100,000 from the first insurer only
+   - D. Nothing, because double insurance is void
+
+   Answer: B. S$200,000. Death and disability benefits under personal accident policies are fixed benefits, not indemnity, so contribution doesn't apply and both pay in full. Medical expense reimbursement under a PA policy is indemnity and can't be claimed twice. The takeaway: you can't put a price on a life, so fixed benefits stack.
+
+6. Under MOM rules, what personal accident cover must an employer buy for a migrant domestic worker?
+
+   - A. At least S$60,000 per year
+   - B. At least S$40,000
+   - C. At least S$15,000
+   - D. None; only medical insurance is required
+
+   Answer: A. At least S$60,000 per year. MOM requires personal accident insurance with a sum assured of at least S$60,000 a year, plus medical insurance of at least S$60,000 a year for inpatient care and day surgery. The takeaway: the PA minimum rose from S$40,000 to S$60,000 in 2017, and many old notes still show the old figure.
+
+7. A comprehensive motor policy covers a car that is written off two years after purchase. On what basis is the car normally valued?
+
+   - A. The original purchase price
+   - B. The sum insured, whatever the car is worth
+   - C. The cost of a brand-new replacement
+   - D. Its market value at the time of the loss
+
+   Answer: D. Its market value at the time of the loss. Motor policies indemnify you for the car's market value at the time of loss, which reflects depreciation. Paying the original price would put you in a better position than before the loss. The takeaway: indemnity puts you back where you were, not where you started.
+
+8. A traveller has a heart condition that was diagnosed and treated last year. She falls ill abroad from the same condition. Under most standard travel policies, what happens?
+
+   - A. The claim is paid in full
+   - B. The claim is paid at 50%
+   - C. The claim is usually excluded as a pre-existing condition
+   - D. The insurer pays only if she was hospitalised
+
+   Answer: C. The claim is usually excluded as a pre-existing condition. Most standard travel policies exclude pre-existing medical conditions unless they were declared and specifically accepted, or the plan offers that cover. The takeaway: always check the pre-existing condition clause for older travellers or anyone under treatment.
+
+## Full pack
+
+- CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
+- SCI PGI Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/pgi
+
+## Study plan
+
+- Week 1: work through motor, home and travel insurance, and know exactly what each type of policy does and doesn't cover.
+- Week 2: cover personal accident, health-related and other personal covers plus maid insurance, then sit a full 50-question mock under a 75-minute timer.
+- Last 3 days: redo every question you got wrong and memorise the compulsory-cover rules.
+
+## Sources
+
+- GIA: FAQ on motor insurance issues (compulsory third-party cover): https://gia.org.sg/motor-insurance/23-faq-on-motor-insurance-issues.html
+- CPF: Insurance for your HDB flat: https://www.cpf.gov.sg/member/infohub/educational-resources/protect-your-home-insurance-for-your-hdb-flat
+- MOM: Insurance requirements for migrant domestic workers: https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/eligibility-and-requirements/insurance-requirements
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# SCI ComGI practice questions, free with answers
+
+Web page: https://edge4exams.com/sci-comgi-practice-questions/
+
+Eight original questions in the style of the SCI ComGI paper (Commercial General Insurance), each chosen for a point most candidates get wrong. Try each one, then open the answer for the working and the one-line takeaway.
+
+## Exam at a glance
+
+- Questions: 50 multiple-choice
+- Time: 75 minutes
+- Pass mark: 70% (35 of 50)
+- Administered by: Singapore College of Insurance (SCI)
+
+Exam details can change. Check the current format with SCI before you book.
+
+## Practice questions
+
+1. Which employees must an employer cover with work injury compensation insurance under WICA?
+
+   - A. All employees, whatever their job or pay
+   - B. Only foreign workers
+   - C. Only manual workers
+   - D. All manual workers, and non-manual workers earning S$2,600 or less a month
+
+   Answer: D. All manual workers, and non-manual workers earning S$2,600 or less a month. Insurance is compulsory for all employees doing manual work, regardless of salary, and for non-manual employees earning S$2,600 or less a month (excluding overtime, bonuses and allowances). The takeaway: the employer is still liable under WICA for higher-paid office staff; the insurance just isn't compulsory for them.
+
+2. A restaurant closes for two months after a fire. Its business interruption claim is declined because its fire (material damage) claim was rejected. Which clause caused this?
+
+   - A. The average clause
+   - B. The material damage proviso
+   - C. The subrogation clause
+   - D. The contribution clause
+
+   Answer: B. The material damage proviso. The material damage proviso requires a material damage policy covering the property, with the damage claim admitted, before the BI claim will be paid. No admitted property claim means no BI claim. The takeaway: BI insurance follows physical damage; it is not a standalone loss-of-income policy.
+
+3. Goods are sold CIF at a contract value of S$200,000. Using the usual marine cargo practice, what is the sum insured?
+
+   - A. S$220,000
+   - B. S$200,000
+   - C. S$210,000
+   - D. S$240,000
+
+   Answer: A. S$220,000. Marine cargo is normally insured at CIF value plus 10%: S$200,000 × 110% = S$220,000. The extra 10% covers the buyer's expected profit and incidental costs. The takeaway: under CIF the seller arranges the insurance, but it is the buyer who usually claims on it.
+
+4. A professional indemnity policy is written on a claims-made basis. An error is made in 2024, the client complains in 2026, and the policy was cancelled at the end of 2025. Is the claim covered by that policy?
+
+   - A. Yes, because the error happened while the policy was in force
+   - B. Yes, but only half the claim
+   - C. No, because the claim was made after the policy ended
+   - D. Only if the error was reported in 2024
+
+   Answer: C. No, because the claim was made after the policy ended. A claims-made policy responds to claims first made against the insured during the policy period, not to errors that happened during it. With no policy in force in 2026, there is no cover. The takeaway: professionals must keep PI cover running (or buy run-off cover) long after the work is done.
+
+5. Stock worth S$1,000,000 is insured for S$600,000 under a fire policy with an average clause. A fire destroys S$200,000 of stock. How much is paid?
+
+   - A. S$200,000
+   - B. S$120,000
+   - C. S$600,000
+   - D. S$80,000
+
+   Answer: B. S$120,000. The stock is insured at 60% of its value, so the claim is 60% of the loss: S$200,000 × 0.6 = S$120,000. The takeaway: businesses with stock that swings by season need a declaration or floating basis, or a peak-season loss will be scaled down.
+
+6. A company's accounts clerk steals S$80,000 over a year. Which policy is designed to cover this loss?
+
+   - A. Public liability
+   - B. Burglary insurance
+   - C. Money insurance
+   - D. Fidelity guarantee
+
+   Answer: D. Fidelity guarantee. Fidelity guarantee insurance covers loss of money or goods through fraud or dishonesty by employees. Burglary and money policies are aimed at theft by outsiders and generally exclude employee dishonesty. The takeaway: the biggest theft risk to a business is often on its own payroll.
+
+7. An employee is injured in the factory where she works. A visitor is injured on the same premises. Which covers respond?
+
+   - A. Work injury compensation/employer's liability for the employee; public liability for the visitor
+   - B. Public liability for both
+   - C. Work injury compensation for both
+   - D. Product liability for both
+
+   Answer: A. Work injury compensation/employer's liability for the employee; public liability for the visitor. Injury to employees falls under work injury compensation or employer's liability cover. Public liability covers injury to members of the public and damage to their property, and excludes the insured's own employees. The takeaway: always ask who was injured before picking the policy.
+
+8. Which statement about the Institute Cargo Clauses is correct?
+
+   - A. ICC (C) gives the widest cover
+   - B. ICC (A) and ICC (C) cover exactly the same perils
+   - C. ICC (A) is an all-risks cover subject to exclusions; ICC (C) covers named perils only
+   - D. ICC (B) covers only theft
+
+   Answer: C. ICC (A) is an all-risks cover subject to exclusions; ICC (C) covers named perils only. ICC (A) covers all risks of loss or damage except those specifically excluded. ICC (B) and (C) cover named perils, with (C) the narrowest. The takeaway: A to C runs from widest to narrowest, so cheaper cargo cover usually means more uninsured perils.
+
+## Full pack
+
+- CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
+- SCI ComGI Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/comgi
+
+## Study plan
+
+- Week 1: cover property and business interruption, liability (public, product, employer's, professional) and the commercial average calculation.
+- Week 2: cover marine, engineering, fidelity, money and other commercial covers, then sit a full 50-question mock under a 75-minute timer.
+- Last 3 days: redo every question you got wrong and memorise which policy covers which loss.
+
+## Sources
+
+- MOM: Work injury compensation insurance: https://www.mom.gov.sg/workplace-safety-and-health/work-injury-compensation/work-injury-compensation-insurance
 
 Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
 
