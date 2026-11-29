@@ -23,6 +23,7 @@ Each page has a plain Markdown copy (same content as the web page).
 
 - [CMFAS M8 practice questions, free with answers](https://edge4exams.com/cmfas-m8-practice-questions.md)
 - [CMFAS M8A practice questions, free with answers](https://edge4exams.com/cmfas-m8a-practice-questions.md)
+- [CMFAS M9 practice questions, free with answers](https://edge4exams.com/cmfas-m9-practice-questions.md)
 
 ## PSLE (primary school)
 
