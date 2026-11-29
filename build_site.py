@@ -98,9 +98,9 @@ PAGES = [
     ),
     dict(
         path="cmfas-res5", short="CMFAS RES5",
-        title="CMFAS RES5 Notes and 150-Question Mock Exam (2026)",
+        title="CMFAS RES5 (formerly M5) Notes and 150-Q Mock Exam (2026)",
         desc="CMFAS RES5 study notes on the FAA, fair dealing, FIDReC and ethics, a 20-item trap list and a 150-question original mock exam (Part I and Part II).",
-        h1="CMFAS RES5 exam notes and mock exam (2026)",
+        h1="CMFAS RES5 (formerly M5) exam notes and mock exam (2026)",
         intro="RES5 (Rules and Regulations for Financial Advisory Services) is one of the toughest CMFAS papers. You need 75% on Part I and 80% on Part II in the same sitting, or you resit everything. There are no calculation questions.",
         topics=["The Financial Advisers Act (FAA) framework", "Representative rules, disclosure and recommendations", "Balanced scorecard and fair dealing", "FIDReC, AML/CFT and PDPA", "Market misconduct, ethics and skills"],
         inside=["21 pages of shortcut notes in 6 chapters", "RES5 Trap List: 20 wrong answers that look right", "Full 150-question mock exam: 110 Part I and 40 Part II questions, with answers and explanations", "40 extra practice questions inside the notes", "One-page numbers sheet"],
@@ -123,9 +123,9 @@ PAGES = [
     ),
     dict(
         path="cmfas-res1b-cm-eip", short="CMFAS RES1B and CM-EIP",
-        title="CMFAS RES1B and CM-EIP Notes and Mock Exams (2026)",
+        title="CMFAS RES1B and CM-EIP (formerly M1B, M6) Notes and Mocks",
         desc="Trading licence prep: CMFAS RES1B and CM-EIP shortcut notes, trap lists, formula sheet and 150 original mock exam questions. Instant PDF from Edge 4 Exams.",
-        h1="CMFAS RES1B and CM-EIP exam notes and mock exams (2026)",
+        h1="CMFAS RES1B and CM-EIP (formerly M1B and M6) exam notes and mock exams",
         intro="To deal in securities at a non-exchange member firm you need RES1B and CM-EIP. RES1B is 60 questions and needs 75%, so you can miss only 15. CM-EIP is 90 questions in 2.5 hours, and you need 63 right.",
         topics=["RES1B: regulators, CMS licensing and representatives", "RES1B: accredited investors, CKA and CAR, best execution, client money", "RES1B: market misconduct offences, ethics and AML/CFT", "CM-EIP: equities, bonds and portfolio management", "CM-EIP: unit trusts, ETFs, REITs and FX, with calculations"],
         inside=["RES1B: 13 pages of notes, 20-item trap list, one-page rules summary and a 60-question mock", "CM-EIP: 14 pages of notes, 20-item trap list, Calculation Decoder, formula sheet and a 90-question mock", "Answers and explanations for every question"],
@@ -707,6 +707,9 @@ def home_page():
     body.append('<h2 id="exams">All licensing exams</h2><p class="sub">Pick your paper to see what\'s inside each pack.</p>')
     for gname, paths in PRO_GROUPS:
         body.append(f'<p class="group">{esc(gname)}</p><div class="exams">' + "".join(exam_card(x) for x in paths) + "</div>")
+    body.append('<h2 id="free">Free practice questions</h2><p class="sub">Eight original questions per paper, each with the working. No sign-up.</p><ul class="ticks">'
+                + "".join(f'<li><a href="/{pr["path"]}/">{esc(pr["short"])} practice questions</a></li>' for pr in PRACTICE)
+                + '<li><a href="/cmfas-sample-quiz/">10-question CMFAS sample quiz, scored</a></li></ul>')
     body.append(signup_block())
     body.append('<p class="note" style="margin-top:14px">New to CMFAS? Read <a href="/guides/">the free guides</a>: which modules you need, exam formats and study plans.</p>')
     body.append(f'<p class="note" style="margin-top:18px">Taking six papers for a bank role? The <a href="{g("bank-starter")}">Bank Starter Pack</a> covers RES5, M8, M8A, M9, M9A and HI for S$99.</p>')

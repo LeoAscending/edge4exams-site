@@ -72,11 +72,12 @@ Many candidates plan for two to three weeks of steady study. Book the exam when 
 
 **Was RES5 called M5 before?**
 
-You will still see M5 in older notes and forum posts for the rules paper. The current paper is RES5; check the SCI website for the current syllabus.
+Yes. RES5 replaced Module 5 on 1 April 2024, when the rules papers were renamed Rules, Ethics and Skills (RES). Older notes and forum posts still say M5.
 
 ## Sources
 
 - MAS Notice FAA-N26: Competency Requirements for Representatives of Financial Advisers (in force 1 April 2024): https://www.mas.gov.sg/regulation/notices/notice-faa-n26
+- Rajah & Tann Asia: MAS implements CMFAS exam changes (legal update, Oct 2023, with the old-to-new module table): https://rajahtannasia.com/wp-content/uploads/2023/10/2023-10_MAS-implement-CMFAS-Exam-changes.pdf
 - MAS Notice FAA-N16 on Recommendations on Investment Products: https://www.mas.gov.sg/regulation/notices/notice-faa-n16
 
 Independent study aid, not affiliated with SCI, IBF or MAS.

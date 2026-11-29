@@ -47,7 +47,7 @@ A former financial adviser with 9 years in the Singapore industry.
 ## Other exams
 
 - [CMFAS M9 Notes and 100-Question Mock Exam (2026)](https://edge4exams.com/cmfas-m9.md)
-- [CMFAS RES5 Notes and 150-Question Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md)
+- [CMFAS RES5 (formerly M5) Notes and 150-Q Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md)
 - [SCI BCP, PGI and ComGI Notes and Mock Exams (2026)](https://edge4exams.com/sci-cgi.md)
 
 ## About

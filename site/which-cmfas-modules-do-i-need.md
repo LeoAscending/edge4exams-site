@@ -55,7 +55,7 @@ BCP is the principles paper (indemnity, insurable interest, utmost good faith, p
 
 - Your RES5 pass can lapse. Under FAA-N26 it stops being valid if you don't start giving advice within three years of passing, or if you stop for three years.
 - The minimum academic requirement under FAA-N26 is at least 21 years old plus a full GCE A-Level certificate, an IB diploma, a polytechnic diploma or an equivalent.
-- Old names still float around. Older notes and forum posts say M5 for the rules paper that is now RES5; the rules papers were renamed Rules, Ethics and Skills (RES) when FAA-N26 came into force on 1 April 2024.
+- Old names still float around. On 1 April 2024 M5 became RES5, M6 became CM-EIP, M6A became CM-SIP and M1B became RES1B. M8, M8A, M9 and M9A kept their names. See our guide to the old and new module names.
 - Exam fees, formats and pass marks can change, so check SCI before you book.
 
 ## Where to start
@@ -92,6 +92,7 @@ RES5 lapses if you don't start (or restart) giving advice within three years. Fo
 ## Sources
 
 - MAS Notice FAA-N26: Competency Requirements for Representatives of Financial Advisers (in force 1 April 2024): https://www.mas.gov.sg/regulation/notices/notice-faa-n26
+- Rajah & Tann Asia: MAS implements CMFAS exam changes (legal update, Oct 2023, with the old-to-new module table): https://rajahtannasia.com/wp-content/uploads/2023/10/2023-10_MAS-implement-CMFAS-Exam-changes.pdf
 - General Insurance Association of Singapore: Agents' Registration Regulations, Appendix A (Fit and Proper Criteria): https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-A---Fit--Proper-Criteria.pdf
 - MAS FAQs on Competency Requirements for Representatives of Financial Advisers: https://www.mas.gov.sg/regulation/faqs/faqs-on-competency-requirements-for-representatives-of-financial-advisers
 

@@ -7,6 +7,7 @@ Blocks: a plain string is a paragraph; ("ul", [...]), ("ol", [...]) or ("table",
 
 FAA_N26 = ("MAS Notice FAA-N26: Competency Requirements for Representatives of Financial Advisers (in force 1 April 2024)",
            "https://www.mas.gov.sg/regulation/notices/notice-faa-n26")
+RT = ("Rajah & Tann Asia: MAS implements CMFAS exam changes (legal update, Oct 2023, with the old-to-new module table)", "https://rajahtannasia.com/wp-content/uploads/2023/10/2023-10_MAS-implement-CMFAS-Exam-changes.pdf")
 GIARR = ("General Insurance Association of Singapore: Agents' Registration Regulations, Appendix A (Fit and Proper Criteria)",
          "https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-A---Fit--Proper-Criteria.pdf")
 
@@ -64,7 +65,7 @@ ARTICLES = [
                 ("ul", [
                     "Your RES5 pass can lapse. Under FAA-N26 it stops being valid if you don't start giving advice within three years of passing, or if you stop for three years.",
                     "The minimum academic requirement under FAA-N26 is at least 21 years old plus a full GCE A-Level certificate, an IB diploma, a polytechnic diploma or an equivalent.",
-                    "Old names still float around. Older notes and forum posts say M5 for the rules paper that is now RES5; the rules papers were renamed Rules, Ethics and Skills (RES) when FAA-N26 came into force on 1 April 2024.",
+                    "Old names still float around. On 1 April 2024 M5 became RES5, M6 became CM-EIP, M6A became CM-SIP and M1B became RES1B. M8, M8A, M9 and M9A kept their names. See our guide to the old and new module names.",
                     "Exam fees, formats and pass marks can change, so check SCI before you book.",
                 ]),
             ]),
@@ -79,7 +80,7 @@ ARTICLES = [
             ("Do I need HI to sell life insurance?", "MAS ties HI to health insurance (hospital, critical illness and disability cover). Because most life plans now include those benefits, agencies normally ask for HI too. Ask your agency."),
             ("Does a CMFAS pass expire?", "RES5 lapses if you don't start (or restart) giving advice within three years. For other papers, check FAA-N26 and ask your firm's compliance team."),
         ],
-        sources=[FAA_N26, GIARR, ("MAS FAQs on Competency Requirements for Representatives of Financial Advisers", "https://www.mas.gov.sg/regulation/faqs/faqs-on-competency-requirements-for-representatives-of-financial-advisers")],
+        sources=[FAA_N26, RT, GIARR, ("MAS FAQs on Competency Requirements for Representatives of Financial Advisers", "https://www.mas.gov.sg/regulation/faqs/faqs-on-competency-requirements-for-representatives-of-financial-advisers")],
     ),
     dict(
         path="cmfas-m9-ilp-calculations",
@@ -201,9 +202,9 @@ ARTICLES = [
             ("What is the pass mark for RES5?", "75% on Part I and 80% on Part II, both in the same sitting."),
             ("Is RES5 harder than M9?", "They are hard in different ways. M9 has calculations and more product detail; RES5 has no sums but needs exact recall and higher pass marks."),
             ("How long should I study for RES5?", "Many candidates plan for two to three weeks of steady study. Book the exam when you can score above the pass marks on a timed mock, not before."),
-            ("Was RES5 called M5 before?", "You will still see M5 in older notes and forum posts for the rules paper. The current paper is RES5; check the SCI website for the current syllabus."),
+            ("Was RES5 called M5 before?", "Yes. RES5 replaced Module 5 on 1 April 2024, when the rules papers were renamed Rules, Ethics and Skills (RES). Older notes and forum posts still say M5."),
         ],
-        sources=[FAA_N26, ("MAS Notice FAA-N16 on Recommendations on Investment Products", "https://www.mas.gov.sg/regulation/notices/notice-faa-n16")],
+        sources=[FAA_N26, RT, ("MAS Notice FAA-N16 on Recommendations on Investment Products", "https://www.mas.gov.sg/regulation/notices/notice-faa-n16")],
     ),
     dict(
         path="cmfas-m9-study-plan",
@@ -303,5 +304,59 @@ ARTICLES = [
             ("Do I need HI for general insurance?", "HI is the health insurance paper. If you will also sell health products, check with your principal insurer whether it is required."),
         ],
         sources=[GIARR, ("Singapore College of Insurance (exam details and booking)", "https://www.scicollege.org.sg/")],
+    ),
+    dict(
+        path="cmfas-old-vs-new-module-names",
+        date="2026-11-30",
+        exams=["cmfas-res5", "cmfas-res1b-cm-eip", "cmfas-m9"],
+        title="CMFAS Old vs New Module Names: M5, M6, M1B to RES5, CM-EIP",
+        h1="CMFAS old and new module names: M5 is now RES5, M6 is CM-EIP",
+        desc=("M5 is now RES5, M6 is CM-EIP, M6A is CM-SIP and M1B is RES1B. The full map of old and new CMFAS module codes since 1 April 2024, "
+              "plus the combined papers CM-CIS, CM-LIP and CM-LIC."),
+        intro=("If your agency, a forum post or an old set of notes says M5 or M6, it is using the names from before 1 April 2024. "
+               "Here is the full map, so you know exactly which paper to book now."),
+        sections=[
+            ("The map", [
+                ("table", (["Old name", "Name since 1 April 2024", "What it is"], [
+                    ["M1A", "RES1A", "Capital markets rules paper (IBF)"],
+                    ["M1B", "RES1B", "Capital markets rules paper for dealing in securities (IBF)"],
+                    ["M2A", "RES2A", "Capital markets rules paper (IBF)"],
+                    ["M3", "RES3", "Capital markets rules paper (IBF)"],
+                    ["M4A", "RES4", "Capital markets rules paper (IBF)"],
+                    ["M5", "RES5", "Rules, ethics and skills for financial advisory services"],
+                    ["M6", "CM-EIP", "Product paper: excluded investment products (shares, bonds, simple funds)"],
+                    ["M6A", "CM-SIP", "Product paper: specified investment products (derivatives, structured products)"],
+                    ["M10", "RESP10", "Capital markets rules paper (IBF)"],
+                    ["M8, M8A, M9, M9A", "Unchanged", "Product papers for unit trusts (M8, M8A) and life insurance and ILPs (M9, M9A)"],
+                ])),
+                "RES stands for Rules, Ethics and Skills. MAS renamed the old Rules and Regulations papers when its new competency notices came into force on 1 April 2024, and added ethics and skills content.",
+            ]),
+            ("The new combined papers", [
+                "The change also added combined papers. Each lets you sit two or more product papers as one exam:",
+                ("table", (["Combined paper", "Covers", "Who usually takes it"], [
+                    ["CM-CIS", "M8 + M8A", "Advisers on unit trusts"],
+                    ["CM-LIP", "M9 + M9A", "Life insurance agents"],
+                    ["CM-LIC", "M8 + M8A + M9 + M9A", "Advisers on both, including many bank roles"],
+                    ["CM-CMP", "CM-EIP + CM-SIP", "Capital markets roles across simple and complex products"],
+                ])),
+                "You don't have to use the combined papers. M8, M8A, M9 and M9A can still be sat one at a time.",
+            ]),
+            ("Do old passes still count?", [
+                "In most cases, yes. A pass in an old module generally counts towards the paper that replaced it, but the rules on lapsed and deemed passes are detailed. "
+                "For example, under MAS Notice FAA-N26 a RES5 pass stops being valid if you don't start giving advice within three years. If your pass is old, check with your firm's compliance team before you rely on it.",
+            ]),
+            ("Using old study material", [
+                ("ul", ["Old M8, M8A, M9 and M9A notes are about the right papers, but check the edition date: rules on health insurance riders, policyholder protection and fees have all changed in recent years.",
+                        "Old M5 notes are missing the ethics and skills content added to RES5.",
+                        "Old M6 and M6A notes cover similar products to CM-EIP and CM-SIP, but the syllabus was rewritten, so use them as background only."]),
+            ]),
+        ],
+        faq=[
+            ("Does CMFAS M5 still exist?", "No. M5 was replaced by RES5 on 1 April 2024."),
+            ("Is M6A the same as CM-SIP?", "CM-SIP replaced M6A on 1 April 2024. It covers specified investment products such as derivatives and structured products."),
+            ("Is CM-LIP the same as M9?", "No. CM-LIP is M9 and M9A combined into one sitting. To advise on life policies you need both, either separately or as CM-LIP."),
+            ("Was RES1B called M1B?", "Yes. RES1B replaced Module 1B on 1 April 2024."),
+        ],
+        sources=[FAA_N26, RT],
     ),
 ]

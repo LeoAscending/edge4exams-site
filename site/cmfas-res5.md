@@ -1,4 +1,4 @@
-# CMFAS RES5 exam notes and mock exam (2026)
+# CMFAS RES5 (formerly M5) exam notes and mock exam (2026)
 
 Web page: https://edge4exams.com/cmfas-res5/
 
@@ -50,7 +50,7 @@ A former financial adviser with 9 years in the Singapore industry.
 
 - [CMFAS M9 Notes and 100-Question Mock Exam (2026)](https://edge4exams.com/cmfas-m9.md)
 - [CMFAS HI Health Insurance Exam Notes and Questions (2026)](https://edge4exams.com/cmfas-hi.md)
-- [CMFAS RES1B and CM-EIP Notes and Mock Exams (2026)](https://edge4exams.com/cmfas-res1b-cm-eip.md)
+- [CMFAS RES1B and CM-EIP (formerly M1B, M6) Notes and Mocks](https://edge4exams.com/cmfas-res1b-cm-eip.md)
 
 ## About
 

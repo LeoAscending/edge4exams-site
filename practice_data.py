@@ -341,7 +341,7 @@ PRACTICE = [
         path="cmfas-res5-practice-questions",
         exam_path="cmfas-res5",
         short="CMFAS RES5",
-        title="CMFAS RES5 Practice Questions (Free, with Answers) | 2026",
+        title="RES5 (M5) Practice Questions and Mock Test, Free with Answers",
         h1="CMFAS RES5 practice questions, free with answers",
         desc=("8 free CMFAS RES5 practice questions with answers: balanced scorecard, FIDReC limits, the DNC 21-day rule, "
               "CKA vs CAR, tipping-off and fair dealing outcomes. Original questions."),
@@ -440,7 +440,7 @@ PRACTICE = [
         path="cmfas-res1b-practice-questions",
         exam_path="cmfas-res1b-cm-eip",
         short="CMFAS RES1B",
-        title="CMFAS RES1B Practice Questions (Free, with Answers) | 2026",
+        title="RES1B (formerly M1B) Practice Questions, Free with Answers",
         h1="CMFAS RES1B practice questions, free with answers",
         desc=("8 free CMFAS RES1B practice questions with answers: the accredited investor tests, CAR vs CKA, insider trading, "
               "false trading, client money and settlement. Original questions."),
@@ -488,7 +488,7 @@ PRACTICE = [
         path="cmfas-cm-eip-practice-questions",
         exam_path="cmfas-res1b-cm-eip",
         short="CMFAS CM-EIP",
-        title="CMFAS CM-EIP Practice Questions (Free, with Answers) | 2026",
+        title="CM-EIP (formerly M6) Practice Questions, Free with Answers",
         h1="CMFAS CM-EIP practice questions, free with answers",
         desc=("8 free CMFAS CM-EIP practice questions with worked answers: current yield, P/E, dividend yield, rights issue TERP, "
               "bonus issues, REIT price-to-book and FX cross rates. Original questions."),
