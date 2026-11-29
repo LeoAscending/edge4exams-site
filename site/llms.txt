@@ -34,6 +34,10 @@ Each page has a plain Markdown copy (same content as the web page).
 - [CMFAS CM-EIP practice questions, free with answers](https://edge4exams.com/cmfas-cm-eip-practice-questions.md)
 - [Free CMFAS sample quiz: 10 questions, scored](https://edge4exams.com/cmfas-sample-quiz.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP
 
+## Free guides
+
+- [Which CMFAS modules do I need? A guide by role (2026)](https://edge4exams.com/which-cmfas-modules-do-i-need.md): Which CMFAS and SCI papers you need for life insurance, unit trusts, health insurance, general insurance and securities, under MAS Notice FAA-N26. With the combined papers CM-LIP, CM-CIS and CM-LIC explained.
+
 ## PSLE (primary school)
 
 Edge 4 Exams also makes PSLE Math material for Primary 6: problem-solving methods with worked examples and bar models. Checkout and instant PDF download on Gumroad. Independent study aid, not affiliated with MOE or SEAB. Every question is original.
