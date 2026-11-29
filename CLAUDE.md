@@ -13,7 +13,7 @@ Read this before changing anything. More than one Claude agent works in this rep
 
 ## Site structure
 - **PSLE-level question pages** (`/remainder-concept/` etc.) and the `/try/` hub are generated from `METHOD_PAGES` in `build_site.py`, in the PSLE section. Each method's working must be checked in code before publishing (answer and a forwards check).
-- **The home page is for both audiences** (owner's decision, 25 Nov 2026): a neutral hero, then two doors, PSLE Math (parents) and Licensing exams (professionals). Below the doors the home page lists the licensing exams. The professional nav links to PSLE Math.
+- **The home page leads with licensing exams** (owner, 29 Nov 2026: CMFAS/SCI packs are what sell). PSLE gets a small "Parent of a P6 child?" box near the bottom and a nav link.
 - **PSLE pages stay a separate section** (owner's rule). PSLE pages (`PSLE_PATHS` in `build_site.py`) get their own header nav, cream hero, footer and About text, and never mention the former financial adviser. Keep PSLE out of the licensing exam picker and licensing popular packs.
 - Images are in `static/img/`: product thumbnails are the real Gumroad thumbnails as WebP (`<name>-thumb.webp`), share images are `og-*.jpg` (1200 wide), plus the logo, favicon and the public teaser images. Every `<img>` needs `alt`, `width` and `height`.
 
@@ -28,11 +28,15 @@ Read this before changing anything. More than one Claude agent works in this rep
 - `robots.txt`, `sitemap.xml`
 - `llms.txt`, `llms-full.txt`, one `<page>.md` Markdown copy per exam page, and `_headers` (marks the HTML page as canonical for each `.md` copy)
 
-## Brand
-- Teal `#0f6e6e`: logo and all Gumroad product thumbnails
-- Green `#0b6e4f` (darker `#14532d`): site buttons, links, tiles
-- Gold `#f5c542`: accents
-- Keep these. New images (listing images, banners) should use teal and gold, not navy or other palettes.
+## Brand ("University press" look, owner's choice 29 Nov 2026; teal and gold are retired)
+- Paper `#f6f3ec` background, ink `#13233f` text and covers, accent blue `#1b3a8a` for buttons, links and bundle covers. White `#fff` cards, lines `#d8d1c2`.
+- Type: Source Serif 4 for headings, Inter for body text (Google Fonts, loaded in `head()`).
+- **Logo: "The Ledger"** (owner's pick, 29 Nov 2026): an E made of three ruled bars cut on the right edge, middle bar in the accent colour, with the wordmark "Edge 4 Exams" in Inter 800. Inline as `MARK_SVG` in `build_site.py` (middle bar follows `--accent`, so it turns rust on PSLE pages). Files: `static/img/logo.svg` (mark), `favicon.svg`, `favicon-32.png`, `logo-64.png`, `apple-touch-icon.png`, `logo-512.png` (square ink icon). Never put teal or gold back.
+- PSLE section keeps its own warmer variant: cream `#fbf6e9` with rust `#9a4320` (set by `.psle` in the CSS).
+- Product covers on the site are typographic CSS covers (`cover()` in `build_site.py`, text from `LABELS`), not the old teal Gumroad thumbnails. Product JSON-LD still points at the Gumroad thumbnails until those are redone.
+- Share images `og-*.jpg` were redrawn in the new look (paper, logo, serif title, ink cover). `og-bank.jpg` is unused and still old.
+- Still teal, to be replaced: the two teaser images, Gumroad thumbnails (and the Product JSON-LD images that point at them), and Math Island's own styles.
+- Home page: search bar in the hero (`SEARCH_ALIASES` maps typed codes like M9, BCP, CM-CIS to pages; `/?q=` works too), featured CGI bundle, "Most bought" (CM-CIS, ComGI: the real sellers), then all licensing exams.
 - Prices on the site are written `S$34`. Store: https://edge4examsg.gumroad.com (product links `/l/<slug>`).
 
 ## Content rules

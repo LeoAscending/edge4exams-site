@@ -208,171 +208,189 @@ TEASER = {"cmfas-hi": ("/img/teaser-hi-traps.webp", "CMFAS HI exam traps: four w
           "cmfas-m9a": ("/img/teaser-m9a-calls-puts.webp", "CMFAS M9A trick: cAll points up, pUt points down", "One of the shortcuts in the M9A pack: never mix up calls and puts again.")}
 
 CSS = """
-:root{--bg:#f6f8f7;--card:#fff;--ink:#0f2a2a;--muted:#4b6363;--line:#dfe8e6;--teal:#0f6e6e;--teal-2:#0b5a5a;--tint:#e9f3f2;--cream:#fbf6e9;--accent:#0b6e4f;--accent-dark:#14532d;--accent-ink:#fff;--gold:#f5c542;--gold-ink:#1f1a05;--teal-text:#0f6e6e;--shadow:0 10px 30px rgba(15,42,42,.10)}
-@media (prefers-color-scheme:dark){:root{--bg:#0d1716;--card:#13201f;--ink:#e6f0ef;--muted:#a3b8b6;--line:#243433;--tint:#122423;--cream:#1d1a12;--accent:#3ccf91;--accent-dark:#2aa874;--accent-ink:#06261a;--teal-text:#6fd3c8;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+:root{--bg:#f6f3ec;--card:#fff;--ink:#13233f;--muted:#4a5466;--line:#d8d1c2;--tint:#efe9dc;--cream:#fbf6e9;--accent:#1b3a8a;--accent-dark:#13233f;--accent-ink:#fff;--teal:#1b3a8a;--teal-text:#1b3a8a;--gold:#1b3a8a;--gold-ink:#fff;--cover:#13233f;--cover-2:#1b3a8a;--shadow:0 10px 30px rgba(19,35,63,.10);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;color-scheme:light}
+.psle{--bg:#fbf6e9;--tint:#f4ead3;--accent:#9a4320;--accent-dark:#7a3215;--teal:#9a4320;--teal-text:#8a3b1b;--gold:#9a4320;--cover:#9a4320;--cover-2:#7a3215}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--accent)}
-.wrap,main{max-width:1080px;margin:0 auto;padding:0 20px}
-.site-head{background:var(--teal);color:#fff}
-.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:#fff;text-decoration:none;letter-spacing:-.01em}
-.brand img{width:34px;height:34px;border-radius:9px}
-.brand span{color:var(--gold)}
-.brand .chip{font-size:12px;letter-spacing:.08em;background:var(--gold);color:var(--gold-ink);padding:2px 8px;border-radius:6px;margin-left:2px}
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{color:#e3f2f2;font-size:15px;font-weight:600;text-decoration:none}
-nav a:hover{color:var(--gold)}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:12px 18px;border-radius:10px;text-align:center;border:0}
-.btn:hover{background:var(--accent-dark)}
-.btn-gold{background:var(--gold);color:var(--gold-ink)}.btn-gold:hover{background:#ffd75e}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}.btn-ghost:hover{background:rgba(255,255,255,.08)}
-/* home hero */
-.hero{background:linear-gradient(160deg,var(--teal) 0%,var(--teal-2) 100%);color:#fff;padding:44px 0 88px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
-.hero h1{font-size:clamp(32px,5.2vw,54px);line-height:1.06;margin:0 0 16px;letter-spacing:-.025em}
-.hero .lead{color:#d6ecec;font-size:clamp(17px,2.1vw,20px);margin:0 0 22px;max-width:620px}
-.badges{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 26px}
-.badges li{border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 12px;font-size:14px;color:#eef8f8}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .ask{margin:0 0 10px;font-weight:800;font-size:18px;color:var(--gold)}
-.fan{position:relative;height:340px}
-.fan .book{position:absolute;width:56%}
-.fan .b1{left:0;top:54px;transform:rotate(-9deg)}
-.fan .b2{left:22%;top:0;z-index:2}
-.fan .b3{left:44%;top:66px;transform:rotate(8deg);z-index:3}
-/* booklet mockup: real thumbnail as the cover, with page edges behind */
-.book{position:relative;aspect-ratio:1}
-.book::before,.book::after{content:"";position:absolute;inset:0;border-radius:10px;background:#fff;border:1px solid #d9e3e1}
-.book::before{transform:translate(9px,9px)}
-.book::after{transform:translate(5px,5px)}
-.book img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
-/* two doors */
-.doors{position:relative;margin-top:-52px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.door{border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:24px 24px 22px;display:flex;flex-direction:column;gap:6px}
-.door.d-psle{background:var(--cream)}
-.door.d-pro{background:var(--card)}
-.door .who{font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal-text)}
-.door h2{margin:0;font-size:clamp(24px,3vw,30px)}
-.door p{margin:0;color:var(--muted)}
-.door .facts{color:var(--ink);font-weight:700}
-.door .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:12px}
-.door .btn{margin-top:0}
-/* trust strip */
-.trust{position:relative;margin-top:-52px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
-.trust div{padding:18px 12px;border-left:1px solid var(--line)}
-.trust div:first-child{border-left:0}
-.trust b{display:block;font-size:clamp(20px,2.6vw,26px);color:var(--teal-text);letter-spacing:-.01em}
-.trust span{font-size:14px;color:var(--muted)}
-h1{font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 12px;letter-spacing:-.02em}
-h2{font-size:clamp(23px,3vw,30px);margin:56px 0 6px;letter-spacing:-.015em}
-h3{letter-spacing:-.01em}
-.sub{color:var(--muted);margin:0 0 20px}
+a:hover{color:var(--accent-dark)}
+.wrap,main{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif)}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:600;line-height:1.08;margin:0 0 14px;letter-spacing:-.015em}
+h2{font-size:clamp(25px,3vw,34px);font-weight:700;line-height:1.15;margin:60px 0 8px}
+h3{font-weight:700}
+.sub{color:var(--muted);margin:0 0 22px}
 .lead{font-size:18px;color:var(--muted);max-width:720px}
-/* exam cards */
-.group{margin:26px 0 8px;font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal-text)}
+.note{font-size:14px;color:var(--muted)}
+.eyebrow{margin:0 0 12px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+/* header */
+.site-head{background:var(--bg);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:11px;font-family:Inter,system-ui,sans-serif;font-weight:800;font-size:23px;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.brand .mark{flex:none}
+.brand:hover{color:var(--ink)}
+.brand .chip{font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent);border:1.5px solid var(--accent);padding:1px 8px;border-radius:999px}
+nav{display:flex;gap:8px 24px;flex-wrap:wrap}
+nav a{color:var(--ink);font-size:15px;font-weight:600;text-decoration:none}
+nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+/* buttons */
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:13px 22px;border-radius:8px;text-align:center;border:0;font-size:16px;cursor:pointer}
+.btn:hover{background:var(--accent-dark);color:var(--accent-ink)}
+.btn-gold{background:var(--accent);color:var(--accent-ink)}
+.btn-outline{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.btn-outline:hover{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+/* home hero + search */
+.hero{padding:72px 0 56px;text-align:center}
+.hero .wrap{max-width:900px}
+.hero h1{font-weight:500;font-size:clamp(40px,6vw,74px);line-height:1.04;letter-spacing:-.02em;margin:0 0 20px}
+.hero .lead{margin:0 auto 32px;max-width:660px;font-size:19px;line-height:1.55}
+.search{display:flex;align-items:center;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:6px;max-width:720px;margin:0 auto}
+.search svg{margin-left:16px;flex:none}
+.search input{flex:1;min-width:0;border:0;padding:14px;font:500 18px Inter,system-ui,sans-serif;outline:none;background:transparent;color:var(--ink)}
+.search input::placeholder{color:#5f6675}
+.search button{border-radius:999px;min-height:52px;padding:0 28px}
+.search:focus-within{box-shadow:0 0 0 4px rgba(27,58,138,.18)}
+.popular{margin:16px 0 0;font-size:15px;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.miss{margin:12px 0 0;font-size:15px;color:var(--ink)}
+/* featured */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:8px 0 24px}
+.feature h2{margin:0 0 14px;font-size:clamp(30px,3.6vw,42px)}
+.feature p{font-size:18px;line-height:1.6;color:var(--muted);margin:0 0 22px}
+.feature .row{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.stack{position:relative;height:340px;max-width:460px;width:100%;margin:0 auto}
+.stack .cover{position:absolute;width:58%}
+.stack .s1{left:0;top:40px;transform:rotate(-6deg)}
+.stack .s2{left:21%;top:0;z-index:2}
+.stack .s3{left:42%;top:48px;transform:rotate(5deg);z-index:3}
+/* band (white full-width section) */
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+.band .wrap{padding-top:8px;padding-bottom:56px}
+/* typographic covers (replace the old teal thumbnails) */
+.cover{aspect-ratio:1;container-type:inline-size;background:var(--cover);color:#f6f3ec;border-radius:6px;padding:9%;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 14px 32px rgba(19,35,63,.22);text-align:left}
+.cover.bundle{background:var(--cover-2)}
+.cover .k{font-size:11px;font-size:4.4cqw;font-weight:600;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.cover .x{display:block;font-size:13px;font-size:6cqw;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2cqw}
+.cover .c{display:block;font-family:var(--serif);font-weight:700;font-size:44px;font-size:17cqw;line-height:.98;letter-spacing:-.01em}
+.cover.long .c{font-size:32px;font-size:12.5cqw}
+.cover .s{font-size:12px;font-size:5.4cqw;border-top:1px solid rgba(246,243,236,.4);padding-top:4cqw}
+.cover.mini{width:68px;height:68px;flex:none;padding:8px;border-radius:5px;box-shadow:none;justify-content:center}
+.cover.mini .k,.cover.mini .s,.cover.mini .x{display:none}
+.exam .cover.mini .c{display:block;color:#f6f3ec;font-size:16px;line-height:1.1;font-weight:700}
+.exam .cover.mini.long .c{font-size:10px}
+.feature .eyebrow{font-size:13px;margin:0 0 12px}
+.book{width:100%}
+/* exam list */
+.group{margin:28px 0 10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .exams{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.exam{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s,border-color .15s}
-.exam:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#b9d6d3}
-.exam img{width:68px;height:68px;border-radius:10px;flex:none}
-.exam b{display:block;font-size:17px;line-height:1.25}
+.exam{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;text-decoration:none;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.exam:hover{border-color:var(--ink);box-shadow:var(--shadow);color:var(--ink)}
+.exam b{display:block;font-family:var(--serif);font-size:19px;line-height:1.2}
 .exam span{display:block;font-size:14px;color:var(--muted)}
 .exam em{font-style:normal;font-size:14px;font-weight:700;color:var(--accent)}
+/* picks (home) */
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:22px}
+.pick{display:block;text-decoration:none;color:var(--ink)}
+.pick:hover{color:var(--ink)}
+.pick:hover .t{text-decoration:underline;text-underline-offset:4px}
+.pick .cover{aspect-ratio:16/10}
+.pick .m{margin:14px 0 4px;font-size:13px;font-weight:600;color:var(--muted)}
+.pick .t{margin:0 0 6px;font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.2}
+.pick .d{margin:0;font-size:15px;color:var(--muted)}
+.pick .d strong{color:var(--ink)}
 /* product cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;margin:18px 0}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
-.card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
-.card .book{width:82%;margin:4px auto 18px}
-.card h3{font-size:16px;margin:0 0 6px;line-height:1.35}
-.price{color:var(--ink);font-weight:800;font-size:18px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 18px 16px;display:flex;flex-direction:column}
+.card .cover{margin:0 0 16px}
+.card h3{font-size:18px;margin:0 0 6px;line-height:1.3}
+.price{color:var(--ink);font-weight:700;font-size:18px;margin:0 0 14px}
 .card .btn{margin-top:auto}
+/* three-up facts */
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin:56px 0 0}
+.three b{display:block;font-family:var(--serif);font-size:22px;margin-bottom:6px}
+.three p{margin:0;color:var(--muted);line-height:1.55}
+/* doors / small PSLE strip */
+.aside{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;border:1px solid var(--line);border-radius:8px;background:var(--cream);padding:20px 24px;margin-top:56px}
+.aside p{margin:0;font-size:17px}
+.aside b{font-family:var(--serif);font-size:21px}
 /* look inside */
 .peek{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,400px));gap:20px;margin:18px 0}
-figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
 figure img{width:100%;aspect-ratio:1;object-fit:cover}
 figcaption{padding:14px 16px;font-size:15px;color:var(--muted)}
+.peek-one{max-width:420px}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;list-style:none;padding:0;margin:18px 0;counter-reset:s}
-.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;counter-increment:s}
-.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--gold-ink);font-weight:800;margin-bottom:10px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-family:var(--serif);font-size:30px;font-weight:700;color:var(--accent);margin-bottom:4px}
 .steps b{display:block;font-size:17px;margin-bottom:4px}
 .steps span{color:var(--muted);font-size:15px}
 .why{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;list-style:none;padding:0;margin:18px 0}
-.btn-outline{background:transparent;color:var(--accent);border:2px solid var(--accent)}
-.btn-outline:hover{background:var(--accent);color:var(--accent-ink)}
-.free{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:var(--card);border:1px dashed var(--gold);border-left:5px solid var(--gold);border-radius:14px;padding:14px 18px;margin:28px 0 0}
+.why li{border-top:2px solid var(--ink);padding:14px 0 0;font-weight:600}
+.free{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:16px 20px;margin:28px 0 0}
 .free p{margin:0;max-width:620px}
-.free .btn{margin-top:0}
-.why li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:600}
-.why li::before{content:"";display:block;width:28px;height:4px;border-radius:2px;background:var(--gold);margin-bottom:10px}
 /* exam page */
-.crumbs{font-size:14px;color:var(--muted);margin:18px 0 0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 14px}
 .crumbs a{color:var(--muted)}
-.phero{background:var(--tint);border-bottom:1px solid var(--line);padding:30px 0 40px}
-.phero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center}
-.phero .book{width:min(300px,100%);margin:0 auto}
-.buy{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:20px}
-.buy .amount{font-size:28px;font-weight:800;letter-spacing:-.01em}
+.phero{border-bottom:1px solid var(--line);padding:44px 0 52px}
+.phero .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:44px;align-items:center}
+.phero .cover{width:min(300px,100%);margin:0 auto}
+.buy{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
+.buy .amount{font-family:var(--serif);font-size:32px;font-weight:700}
 .buy small{display:block;width:100%;color:var(--muted);font-size:14px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .ticks{list-style:none;padding:0;margin:14px 0}
-.ticks li{position:relative;padding:10px 0 10px 34px;border-bottom:1px dashed var(--line)}
-.ticks li::before{content:"";position:absolute;left:0;top:12px;width:22px;height:22px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23f5c542' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
-.peek-one{max-width:420px}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}
-summary{font-weight:700;cursor:pointer}
-.note{font-size:14px;color:var(--muted)}
-/* PSLE: separate, warmer look */
+.ticks li{position:relative;padding:10px 0 10px 30px;border-bottom:1px solid var(--line)}
+.ticks li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:8px 0}
+summary{font-weight:600;cursor:pointer}
+/* PSLE section */
 .psle .phero{background:var(--cream)}
-.psle .site-head{background:#0f2a2a}
-.bar-fig{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;max-width:560px}
-@media (prefers-color-scheme:dark){.bar-fig{background:#f7f3e8}}
-/* "PSLE-level question" method pages and the /try/ hub */
-.qcard{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:18px 20px;margin:18px 0;font-size:18px;max-width:720px}
-.qcard .tag{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-text);margin-bottom:6px}
+.bar-fig{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;max-width:560px}
+.qcard{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:8px;padding:18px 20px;margin:18px 0;font-size:18px;max-width:720px}
+.qcard .tag{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-text);margin-bottom:6px}
 .qcard mark{background:#fbe7a6;color:#1f1a05;padding:0 3px;border-radius:4px}
-.tryfirst{background:var(--tint);border-radius:12px;padding:12px 16px;max-width:720px}
+.tryfirst{background:var(--tint);border-radius:8px;padding:12px 16px;max-width:720px}
 [hidden]{display:none!important}
-.bar-live{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;max-width:440px;margin:18px 0}
-@media (prefers-color-scheme:dark){.bar-live{background:#f7f3e8}}
+.bar-live{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px;max-width:440px;margin:18px 0}
 .walk{list-style:none;padding:0;margin:0;max-width:720px;counter-reset:w}
-.walk li{counter-increment:w;position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px 12px 54px;margin:10px 0}
-.walk li::before{content:counter(w);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;text-align:center;line-height:28px}
+.walk li{counter-increment:w;position:relative;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px 12px 54px;margin:10px 0}
+.walk li::before{content:counter(w);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;text-align:center;line-height:28px}
 .walk li b{display:block}
-.walk li.ans{border:2px solid var(--gold)}
+.walk li.ans{border:2px solid var(--accent)}
 .ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
 .tiles{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;max-width:720px}
-.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)}
-.tiles a:hover{border-color:var(--teal)}
-.tiles b{display:block;font-size:18px;color:var(--teal-text)}
-.tiles .new{display:inline-block;font-size:12px;font-weight:800;background:var(--gold);color:var(--gold-ink);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.tiles a:hover{border-color:var(--ink)}
+.tiles b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink)}
+.tiles .new{display:inline-block;font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;background:var(--accent);color:#fff;border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:3px}
 /* footer */
-.site-foot{margin-top:72px;background:var(--card);border-top:1px solid var(--line)}
-.site-foot .wrap{padding-top:32px;padding-bottom:40px}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
-.fcols h4{margin:0 0 8px;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-text)}
+.site-foot{margin-top:80px;border-top:1px solid var(--line)}
+.site-foot .wrap{padding-top:36px;padding-bottom:44px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.fcols h4{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .fcols ul{list-style:none;padding:0;margin:0}
 .fcols li{margin:4px 0;font-size:15px}
+.fcols a{color:var(--ink)}
 @media (max-width:860px){
- .hero .wrap,.phero .wrap,.cols,.fcols,.doors{grid-template-columns:1fr}
- .fan{height:250px;max-width:380px;width:100%;margin:6px auto 0}
- .trust{grid-template-columns:repeat(2,1fr)}
- .trust div:nth-child(3){border-left:0}
- .trust div:nth-child(n+3){border-top:1px solid var(--line)}
- .phero .book{width:200px}
+ .feature,.phero .wrap,.cols,.fcols{grid-template-columns:1fr}
+ .feature{gap:24px}
+ .stack{height:280px;max-width:360px}
+ .phero .cover{width:220px}
+ .hero{padding:48px 0 40px}
 }
 @media (max-width:560px){
- .fan{height:210px;max-width:300px}
- .fan .book{width:50%}
- .fan .b1{left:4%}.fan .b2{left:25%}.fan .b3{left:46%}
+ .wrap,main{padding:0 18px}
+ .search input{font-size:16px;padding:12px 8px}
+ .hero .eyebrow{font-size:12px;letter-spacing:.12em}
+ .search svg{margin-left:10px}
+ .search button{padding:0 18px;min-height:48px}
  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
  .card{padding:12px}
- .card .book{width:88%;margin-bottom:14px}
- .card h3{font-size:14px}
- .price{font-size:16px;margin-bottom:10px}
- .card .btn{padding:10px 8px;font-size:14px}
+ .stack{height:230px;max-width:300px}
 }
 """
 
@@ -386,20 +404,22 @@ def head(title, desc, canonical, jsonld, md=None, og="og-home.jpg", psle=False, 
         nav = f'<a href="/psle-math/">PSLE Math</a><a href="/psle-math/#inside">What\'s inside</a><a href="/math-island/">Free game</a><a href="{g("p6-math-heuristics")}">Buy the pack</a>'
         chip = '<span class="chip">PSLE</span>'
     else:
-        nav = f'<a href="/psle-math/">PSLE Math</a><a href="/#exams">Licensing exams</a><a href="{STORE}">Store</a>'
+        nav = f'<a href="/#exams">Licensing exams</a><a href="/#how">How it works</a><a href="/psle-math/">PSLE Math</a><a href="{STORE}">Store</a>'
         chip = ""
     return f"""<!doctype html><html lang="en-SG"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical}">{alt}
-<meta name="theme-color" content="#0f6e6e">
+<meta name="theme-color" content="#f6f3ec">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Edge 4 Exams Singapore"><meta property="og:locale" content="en_SG">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}"><meta property="og:image" content="{BASE}/img/{og}"><meta property="og:image:width" content="{w}"><meta property="og:image:height" content="{h}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{BASE}/img/{og}">
-<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
 <link rel="stylesheet" href="/style.css">{ld}</head><body{' class="psle"' if psle else ''}>
-<header class="site-head"><div class="wrap"><a class="brand" href="{'/psle-math/' if psle else '/'}"><img src="/img/logo-64.png" alt="" width="34" height="34">Edge <span>4</span> Exams{chip}</a><nav>{nav}</nav></div></header>{hero}<main>"""
+<header class="site-head"><div class="wrap"><a class="brand" href="{'/psle-math/' if psle else '/'}">{MARK_SVG}Edge 4 Exams{chip}</a><nav>{nav}</nav></div></header>{hero}<main>"""
 
 def foot(psle=False):
     if psle:
@@ -422,6 +442,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "Edge 
        "alternateName": ["Edge4Exams", "Edge 4 Exams", "Edge for Exams"], "url": BASE + "/",
        "logo": BASE + "/img/logo-512.png", "sameAs": [STORE + "/", "https://www.tiktok.com/@edge4exams", "https://www.instagram.com/edge4exams/"]}
 
+BUNDLES = {"cmcis", "bank-starter", "cmlip", "hibundle", "trading", "cgi", "res-cea"}
 LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 50-Q mock"),"cmcis":("CM-CIS","M8 + M8A","Bundle, 100 Qs"),"bank-starter":("BANK STARTER","6 papers","480 Qs"),
  "m9":("CMFAS","M9","Notes + 100-Q mock"),"m9a":("CMFAS","M9A","Notes + 50-Q mock"),"cmlip":("CM-LIP","M9 + M9A","Bundle, 150 Qs"),
  "res5":("CMFAS","RES5","Notes + 150-Q mock"),"hibundle":("CMFAS","HI","Parts 1 + 2 + traps"),"hi1":("CMFAS HI","Part 1","CI, DI, LTC"),"hi2":("CMFAS HI","Part 2","MediShield, IP"),
@@ -430,9 +451,24 @@ LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
  "p6-math-heuristics":("PSLE","P6 Math","27 methods, bar models")}
 
+MARK_SVG = ('<svg class="mark" viewBox="0 0 120 120" width="30" height="30" aria-hidden="true">'
+            '<path d="M8 10H112L100 32H8Z" fill="currentColor"/><path d="M8 49H86L74 71H8Z" style="fill:var(--accent)"/>'
+            '<path d="M8 88H112L100 110H8Z" fill="currentColor"/></svg>')
+
+def cover(slug, label=None, cls="", mini=False):
+    """Typographic cover in the brand palette (replaces the old teal Gumroad thumbnails on the site)."""
+    fam, code, sub = LABELS[slug]
+    kind = " bundle" if slug in BUNDLES else ""
+    long_ = " long" if len(code) > 7 else ""
+    extra = (" " + cls) if cls else ""
+    aria = f' role="img" aria-label="{esc(label)}"' if label else ' aria-hidden="true"'
+    if mini:
+        return f'<div class="cover mini{kind}{long_}"{aria}><span class="c">{esc(code)}</span></div>'
+    return (f'<div class="cover{kind}{long_}{extra}"{aria}><span class="k">Edge 4 Exams</span>'
+            f'<span><span class="x">{esc(fam)}</span><span class="c">{esc(code)}</span></span><span class="s">{esc(sub)}</span></div>')
+
 def book(slug, img, alt, eager=False, cls=""):
-    return (f'<div class="book{(" " + cls) if cls else ""}"><img src="{img_for(slug, img)}" alt="{esc(alt)}" width="480" height="480"'
-            f'{"" if eager else " loading=\"lazy\""} decoding="async"></div>')
+    return cover(slug, alt, cls)
 
 def cards(products):
     out = ['<div class="grid">']
@@ -446,7 +482,7 @@ def exam_card(path):
     p = BY[path]; name, price, slug, img = p["products"][0]
     low = min(int(x[1].replace("S$", "")) for x in p["products"])
     sub = LABELS[slug][2]
-    return (f'<a class="exam" href="/{path}/"><img src="{img_for(slug, img)}" alt="" width="68" height="68" loading="lazy" decoding="async">'
+    return (f'<a class="exam" href="/{path}/">{cover(slug, mini=True)}'
             f'<div><b>{esc(p["short"])}</b><span>{esc(sub)}</span><em>from S${low}</em></div></a>')
 
 def product_ld(p):
@@ -559,49 +595,94 @@ def exam_page(p):
     body.append(foot(psle))
     return "\n".join(body)
 
+# Search on the home page: each licensing page with the codes people type. Compact = lower case, letters and digits only.
+SEARCH_ALIASES = {
+    "cmfas-m8": ["m8", "cmcis", "cmcisbundle", "collectiveinvestmentschemes", "unittrusts"],
+    "cmfas-m8a": ["m8a"],
+    "cmfas-m9": ["m9", "cmlip", "lifeinsurance", "ilp"],
+    "cmfas-m9a": ["m9a", "structuredilp"],
+    "cmfas-res5": ["res5", "rulesandregulations"],
+    "cmfas-hi": ["hi", "healthinsurance"],
+    "cmfas-res1b-cm-eip": ["res1b", "cmeip", "eip", "m6", "tradinglicence", "tradinglicense"],
+    "sci-cgi": ["cgi", "bcp", "pgi", "comgi", "sci", "generalinsurance"],
+    "cea-res-exam": ["cea", "res", "ceares", "realestate", "propertyagent"],
+    "cams-exam": ["cams", "acams", "aml", "antimoneylaundering"],
+    "psle-math": ["psle", "psleMath".lower(), "p6", "p6math"],
+}
+def _compact(x): return re.sub(r"[^a-z0-9]", "", x.lower())
+
+def search_index():
+    out = []
+    for p in PAGES:
+        al = set(SEARCH_ALIASES.get(p["path"], [])) | {_compact(p["short"])}
+        out.append({"u": f"/{p['path']}/", "n": p["short"], "a": sorted(al)})
+    return out
+
+SEARCH_JS = """<script>
+(function(){var f=document.getElementById('exam-search');if(!f)return;var ix=JSON.parse(document.getElementById('search-ix').textContent),
+q=document.getElementById('q'),miss=document.getElementById('miss');
+function c(x){return (x||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
+function find(v){var k=c(v),i,j;if(!k)return null;
+for(i=0;i<ix.length;i++)for(j=0;j<ix[i].a.length;j++)if(ix[i].a[j]===k)return ix[i];
+var t=(v||'').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+for(var n=0;n<t.length;n++)for(i=0;i<ix.length;i++)for(j=0;j<ix[i].a.length;j++)if(ix[i].a[j]===t[n])return ix[i];
+if(k.length>=3)for(i=0;i<ix.length;i++)for(j=0;j<ix[i].a.length;j++)if(ix[i].a[j].indexOf(k)===0)return ix[i];
+return null}
+function go(v){var h=find(v);if(h){location.href=h.u;return}
+miss.hidden=false;miss.textContent=v?'No pack for \\u201c'+v+'\\u201d yet. Here are all the exams we cover.':'Type an exam code, like M9 or BCP.';
+if(v)document.getElementById('exams').scrollIntoView({behavior:'smooth'})}
+f.addEventListener('submit',function(e){e.preventDefault();go(q.value)});
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;go(p)}})();
+</script>"""
+
 def home_page():
-    home_desc = ("Edge 4 Exams Singapore: short, exam-focused study packs for Singapore exams. PSLE Math for Primary 6 (27 methods with bar models), "
-                 "and notes, trap lists and full-length original mock exams for CMFAS (M8, M9, RES5, HI and more), SCI, CEA RES and CAMS. Instant PDF download.")
-    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Edge 4 Exams Singapore", "alternateName": "Edge4Exams", "url": BASE + "/"}
-    fan = ('<div class="fan" aria-hidden="true">' + book("res5", "res5-thumb.png", "", eager=True, cls="b1")
-           + book("p6-math-heuristics", None, "", eager=True, cls="b2") + book("m9", "m9-thumb.png", "", eager=True, cls="b3") + "</div>")
-    hero = ('<section class="hero"><div class="wrap"><div>'
-            '<h1>Pass your exam with less reading</h1>'
-            '<p class="lead">Short, exam-focused study packs for Singapore exams: PSLE Math for primary school, and CMFAS, SCI, CEA and CAMS for professionals.</p>'
-            '<ul class="badges"><li>Original questions only</li><li>Every answer explained</li><li>Instant PDF download</li></ul>'
-            '<p class="ask">Parent or professional?</p>'
-            '<div class="cta"><a class="btn btn-gold" href="/psle-math/">I\'m a parent</a><a class="btn btn-ghost" href="#exams">I\'m a professional</a></div>'
-            f'</div>{fan}</div></section>')
-    doors = ('<div class="doors">'
-             '<div class="door d-psle"><span class="who">Parent · Primary 6</span><h2>PSLE Math</h2>'
-             '<p>27 problem-solving methods, each with a fully worked example and a bar model drawn to the exact numbers.</p>'
-             '<p class="facts">S$29 · free 3-method sample</p>'
-             f'<div class="row"><a class="btn btn-gold" href="/psle-math/">See the PSLE pack</a><a class="btn btn-outline" href="{g("free-psle-math-sample")}">Free sample</a></div></div>'
-             '<div class="door d-pro"><span class="who">Professional</span><h2>Licensing exams</h2>'
-             '<p>CMFAS, SCI, CEA RES and CAMS: short notes, trap lists and full-length mock exams, written by a former financial adviser with 9 years in the industry.</p>'
-             '<p class="facts">14 papers · 1,000+ original practice questions</p>'
-             '<div class="row"><a class="btn" href="#exams">Choose your exam</a></div></div>'
-             '</div>')
-    body = [head("Edge 4 Exams Singapore | PSLE Math, CMFAS, SCI, CEA and CAMS Study Packs", home_desc, BASE + "/", [ORG, site_ld], og="og-home.jpg", hero=hero),
-            doors,
-            '<h2 id="exams">Licensing exams</h2><p class="sub">Pick your paper to see what\'s inside each pack.</p>']
+    home_desc = ("Edge 4 Exams Singapore: short, exam-focused study packs for Singapore licensing exams: notes, trap lists and full-length original mock exams "
+                 "for CMFAS (M8, M8A, M9, M9A, RES5, HI and more), SCI (BCP, PGI, ComGI), CEA RES and CAMS. Also PSLE Math for Primary 6. Instant PDF download.")
+    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Edge 4 Exams Singapore", "alternateName": "Edge4Exams", "url": BASE + "/",
+               "potentialAction": {"@type": "SearchAction", "target": BASE + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}
+    options = "".join(f'<option value="{esc(p["short"])}"></option>' for p in PAGES)
+    hero = ('<section class="hero"><div class="wrap">'
+            '<p class="eyebrow">Study packs for Singapore licensing exams</p>'
+            '<h1>Read less. Pass the paper on your first sitting.</h1>'
+            '<p class="lead">Short notes, trap lists and full-length original mock exams for CMFAS, SCI, CEA and CAMS, written by a former financial adviser with 9 years in the industry.</p>'
+            '<form class="search" id="exam-search" role="search" action="/" method="get">'
+            '<label class="sr" for="q">Search your exam</label>'
+            '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>'
+            f'<input id="q" name="q" type="search" list="exam-list" autocomplete="off" placeholder="Search your exam: M9, RES5, BCP…"><datalist id="exam-list">{options}</datalist>'
+            '<button class="btn" type="submit">Search</button></form>'
+            '<p class="miss" id="miss" role="status" hidden></p>'
+            '<p class="popular">Popular: <a href="/sci-cgi/">CGI bundle</a> · <a href="/cmfas-m8/">CM-CIS (M8 + M8A)</a> · <a href="/sci-cgi/#inside">ComGI</a> · <a href="/cmfas-res5/">RES5</a></p>'
+            '</div></section>')
+    body = [head("Edge 4 Exams Singapore | CMFAS, SCI, CEA and CAMS Study Packs, plus PSLE Math", home_desc, BASE + "/", [ORG, site_ld], og="og-home.jpg", hero=hero)]
+    body.append('<section class="feature"><div>'
+                '<p class="eyebrow" style="color:var(--accent)">Featured · SCI general insurance</p>'
+                '<h2>The CGI Complete Bundle</h2>'
+                '<p>BCP, PGI and ComGI in one download: shortcut notes for each paper and a 50-question original mock for each, with answers and explanations.</p>'
+                f'<div class="row"><a class="btn" href="{g("cgi")}">Get the bundle · S$59</a><a href="/sci-cgi/">See what\'s inside</a></div></div>'
+                '<div class="stack">' + cover("bcp", cls="s1") + cover("pgi", cls="s2") + cover("comgi", "SCI BCP, PGI and ComGI packs", cls="s3") + '</div></section>')
+    body.append('</main><section class="band"><div class="wrap"><h2>Most bought</h2><div class="picks">'
+                '<a class="pick" href="/cmfas-m8/">' + cover("cmcis") + '<p class="m">CMFAS · M8 + M8A</p><p class="t">CM-CIS Bundle</p><p class="d">Both complete packs, 100 practice questions · <strong>S$49</strong></p></a>'
+                '<a class="pick" href="/sci-cgi/">' + cover("comgi") + '<p class="m">SCI · ComGI</p><p class="t">Commercial General Insurance</p><p class="d">Notes and a 50-question mock · <strong>S$24</strong></p></a>'
+                '<a class="pick" href="#exams">' + cover("bank-starter") + '<p class="m">14 papers</p><p class="t">Sitting a different paper?</p><p class="d">See every exam we cover, from M8 to CAMS</p></a>'
+                '</div></div></section><main>')
+    body.append('<h2 id="exams">All licensing exams</h2><p class="sub">Pick your paper to see what\'s inside each pack.</p>')
     for gname, paths in PRO_GROUPS:
         body.append(f'<p class="group">{esc(gname)}</p><div class="exams">' + "".join(exam_card(x) for x in paths) + "</div>")
-    body.append('<h2>Look inside</h2><p class="sub">Every pack has a trap list and shortcuts like these.</p><div class="peek">'
-                f'<figure><img src="{TEASER["cmfas-hi"][0]}" alt="{esc(TEASER["cmfas-hi"][1])}" width="720" height="720" loading="lazy" decoding="async"><figcaption>Trap lists: the wrong answers that look right, and the truth beside each one.</figcaption></figure>'
-                f'<figure><img src="{TEASER["cmfas-m9a"][0]}" alt="{esc(TEASER["cmfas-m9a"][1])}" width="720" height="720" loading="lazy" decoding="async"><figcaption>Shortcuts that stick, like this one from the M9A pack.</figcaption></figure></div>')
-    body.append("<h2>Popular licensing packs</h2><p class=\"sub\">Checkout and instant download on Gumroad.</p>")
-    body.append(cards([("Bank Starter Pack: RES5, M8, M8A, M9, M9A, HI", "S$99", "bank-starter", "six-exam-bundle-thumb.png"),
-                       ("CGI Complete Bundle: BCP + PGI + ComGI", "S$59", "cgi", "cgi-bundle-thumb.png"),
-                       ("CEA RES Complete Bundle: Paper 1 + 2", "S$49", "res-cea", "cea-bundle-thumb.png"),
-                       ("CM-LIP Bundle: M9 + M9A", "S$45", "cmlip", "cmlip-bundle-thumb-v2.png")]))
+    body.append(f'<p class="note" style="margin-top:18px">Taking six papers for a bank role? The <a href="{g("bank-starter")}">Bank Starter Pack</a> covers RES5, M8, M8A, M9, M9A and HI for S$99.</p>')
     body.append('<h2 id="how">How it works</h2><ol class="steps">'
                 '<li><b>Pick your paper</b><span>Each pack covers one exam, or get a bundle for several.</span></li>'
                 '<li><b>Download instantly</b><span>Checkout on Gumroad and get the PDF straight away, on your phone, tablet or laptop.</span></li>'
                 '<li><b>Study, then test yourself</b><span>Read the shortcut notes and trap list, then sit the full mock exam with every answer explained.</span></li></ol>')
-    body.append('<h2>Why Edge 4 Exams</h2><ul class="why"><li>Notes cut down to what examiners actually test</li><li>Trap lists of the wrong answers that look right</li><li>Full-length mock exams in the real format, every answer explained</li><li>Original questions only, never leaked exam content</li></ul>')
+    body.append('<div class="three">'
+                '<div><b>Original questions</b><p>Written for these packs. Never leaked or copied exam content.</p></div>'
+                '<div><b>Every answer explained</b><p>Every mock question comes with the answer and an explanation.</p></div>'
+                '<div><b>Instant PDF</b><p>Checkout on Gumroad and start studying the same evening.</p></div></div>')
+    body.append('<div class="aside"><p><b>Parent of a P6 child?</b><br>PSLE Math has its own section: 27 methods with bar models, a free sample and a free game.</p>'
+                '<a class="btn btn-outline" href="/psle-math/">Go to PSLE Math</a></div>')
+    body.append(f'<script type="application/json" id="search-ix">{json.dumps(search_index())}</script>' + SEARCH_JS)
     body.append(foot(False))
     return "\n".join(body)
+
 
 # ---------------------------------------------------------------------------
 # "See it on a PSLE-level question" pages (workshop idea #1). One entry per method.
