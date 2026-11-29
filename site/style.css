@@ -119,6 +119,25 @@ summary{font-weight:700;cursor:pointer}
 .psle .site-head{background:#0f2a2a}
 .bar-fig{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;max-width:560px}
 @media (prefers-color-scheme:dark){.bar-fig{background:#f7f3e8}}
+/* "PSLE-level question" method pages and the /try/ hub */
+.qcard{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:18px 20px;margin:18px 0;font-size:18px;max-width:720px}
+.qcard .tag{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-text);margin-bottom:6px}
+.qcard mark{background:#fbe7a6;color:#1f1a05;padding:0 3px;border-radius:4px}
+.tryfirst{background:var(--tint);border-radius:12px;padding:12px 16px;max-width:720px}
+[hidden]{display:none!important}
+.bar-live{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;max-width:440px;margin:18px 0}
+@media (prefers-color-scheme:dark){.bar-live{background:#f7f3e8}}
+.walk{list-style:none;padding:0;margin:0;max-width:720px;counter-reset:w}
+.walk li{counter-increment:w;position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px 12px 54px;margin:10px 0}
+.walk li::before{content:counter(w);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;text-align:center;line-height:28px}
+.walk li b{display:block}
+.walk li.ans{border:2px solid var(--gold)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.tiles{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;max-width:720px}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.tiles a:hover{border-color:var(--teal)}
+.tiles b{display:block;font-size:18px;color:var(--teal-text)}
+.tiles .new{display:inline-block;font-size:12px;font-weight:800;background:var(--gold);color:var(--gold-ink);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 /* footer */
 .site-foot{margin-top:72px;background:var(--card);border-top:1px solid var(--line)}
 .site-foot .wrap{padding-top:32px;padding-bottom:40px}

@@ -12,6 +12,7 @@ Read this before changing anything. More than one Claude agent works in this rep
 - **Domain:** the canonical address is https://edge4exams.com (bought 26 Nov 2026 in the same Cloudflare account and attached to the Pages project). Every canonical URL, sitemap entry, `llms.txt` link and `_headers` Link uses edge4exams.com. edge4exams.pages.dev should 301 to it via a Cloudflare Bulk Redirect set in the dashboard (not in this repo).
 
 ## Site structure
+- **PSLE-level question pages** (`/remainder-concept/` etc.) and the `/try/` hub are generated from `METHOD_PAGES` in `build_site.py`, in the PSLE section. Each method's working must be checked in code before publishing (answer and a forwards check).
 - **The home page is for both audiences** (owner's decision, 25 Nov 2026): a neutral hero, then two doors, PSLE Math (parents) and Licensing exams (professionals). Below the doors the home page lists the licensing exams. The professional nav links to PSLE Math.
 - **PSLE pages stay a separate section** (owner's rule). PSLE pages (`PSLE_PATHS` in `build_site.py`) get their own header nav, cream hero, footer and About text, and never mention the former financial adviser. Keep PSLE out of the licensing exam picker and licensing popular packs.
 - Images are in `static/img/`: product thumbnails are the real Gumroad thumbnails as WebP (`<name>-thumb.webp`), share images are `og-*.jpg` (1200 wide), plus the logo, favicon and the public teaser images. Every `<img>` needs `alt`, `width` and `height`.

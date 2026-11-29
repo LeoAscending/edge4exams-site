@@ -25,6 +25,8 @@ Edge 4 Exams also makes PSLE Math material for Primary 6: problem-solving method
 
 - [PSLE Math Heuristics Pack for P6: 27 Methods with Bar Models](https://edge4exams.com/psle-math.md): P6 Math Heuristics Pack: 27 Methods with Bar Models S$29; Free sample: 3 PSLE Math methods with bar models free (S$0+), https://edge4examsg.gumroad.com/l/free-psle-math-sample
 - [Math Island: free daily PSLE problem-sum game](https://edge4exams.com/math-island.md): free browser game, 15 minutes a day of bar-model training (P5 and P6), no sign-up
+- [Remainder Concept on a PSLE-level question (P6 Math, with bar model)](https://edge4exams.com/remainder-concept.md): original Paper 2 standard question solved step by step with the Remainder Concept and a 20-unit bar model
+- [Try a PSLE Math method: free questions, game and sample](https://edge4exams.com/try.md): free PSLE Math things to try: step-by-step PSLE-level questions, the Math Island game and a free 3-method sample
 
 ## Store
 
