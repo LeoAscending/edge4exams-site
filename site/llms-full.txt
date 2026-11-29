@@ -781,10 +781,10 @@ Exam details can change. Check the current format with SCI before you book.
 
    - A. The fund manager
    - B. The trustee
-   - C. The distributor
+   - C. The trustor
    - D. The investors' financial adviser
 
-   Answer: B. The trustee. The trustee holds the scheme's property on trust for unitholders and supervises the manager. The manager decides what to buy but never holds the assets. The takeaway: if the fund manager collapses, investors' assets are still safe with the trustee, which is the whole point of the structure.
+   Answer: B. The trustee. The trustee holds the scheme's property on trust for unitholders and supervises the manager. The manager decides what to buy but never holds the assets. The trustor (or settlor) is the party who sets up a trust, not the one who holds its assets, so the -ee/-or names are easy to swap under time pressure. The takeaway: if the fund manager collapses, investors' assets are still safe with the trustee, which is the whole point of the structure.
 
 ## Full pack
 
