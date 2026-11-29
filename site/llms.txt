@@ -27,6 +27,11 @@ Each page has a plain Markdown copy (same content as the web page).
 - [SCI BCP practice questions, free with answers](https://edge4exams.com/sci-bcp-practice-questions.md)
 - [SCI PGI practice questions, free with answers](https://edge4exams.com/sci-pgi-practice-questions.md)
 - [SCI ComGI practice questions, free with answers](https://edge4exams.com/sci-comgi-practice-questions.md)
+- [CMFAS M9A practice questions, free with answers](https://edge4exams.com/cmfas-m9a-practice-questions.md)
+- [CMFAS RES5 practice questions, free with answers](https://edge4exams.com/cmfas-res5-practice-questions.md)
+- [CMFAS HI practice questions, free with answers](https://edge4exams.com/cmfas-hi-practice-questions.md)
+- [CMFAS RES1B practice questions, free with answers](https://edge4exams.com/cmfas-res1b-practice-questions.md)
+- [CMFAS CM-EIP practice questions, free with answers](https://edge4exams.com/cmfas-cm-eip-practice-questions.md)
 
 ## PSLE (primary school)
 
