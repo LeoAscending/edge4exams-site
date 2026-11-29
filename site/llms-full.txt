@@ -726,29 +726,29 @@ Exam details can change. Check the current format with SCI before you book.
 2. An investor puts S$1,200 into a fund each month for three months, at NAVs of S$1.00, S$0.80 and S$1.20. No charges. What is her average cost per unit, to the nearest cent?
 
    - A. S$1.00
-   - B. S$0.97
+   - B. S$1.03
    - C. S$0.93
-   - D. S$1.03
+   - D. S$0.97
 
-   Answer: B. S$0.97. She buys 1,200 + 1,500 + 1,000 = 3,700 units for S$3,600, so her average cost is S$0.97, even though the average price was exactly S$1.00. The takeaway: with dollar-cost averaging, a fixed amount buys more units when prices are low, so your average cost always ends up at or below the average price.
+   Answer: D. S$0.97. She buys 1,200 + 1,500 + 1,000 = 3,700 units for S$3,600, so her average cost is S$0.97, even though the average price was exactly S$1.00. The takeaway: with dollar-cost averaging, a fixed amount buys more units when prices are low, so your average cost always ends up at or below the average price.
 
 3. A unit bought at S$1.00 is now worth S$1.08. During the year it also paid a distribution of S$0.04 per unit. What is the total return?
 
-   - A. 8%
-   - B. 12%
+   - A. 12%
+   - B. 8%
    - C. 4%
    - D. 10%
 
-   Answer: B. 12%. Total return = (price gain + distribution) ÷ starting price = (S$0.08 + S$0.04) ÷ S$1.00 = 12%. The takeaway: a fund's price chart understates what investors earned whenever it pays distributions.
+   Answer: A. 12%. Total return = (price gain + distribution) ÷ starting price = (S$0.08 + S$0.04) ÷ S$1.00 = 12%. The takeaway: a fund's price chart understates what investors earned whenever it pays distributions.
 
 4. A fund returned 9% last year with a standard deviation of 14%. The risk-free rate was 2%. What is its Sharpe ratio?
 
    - A. 0.64
-   - B. 0.50
-   - C. 0.78
+   - B. 0.78
+   - C. 0.50
    - D. 7.0
 
-   Answer: B. 0.50. Sharpe ratio = (return − risk-free rate) ÷ standard deviation = (9% − 2%) ÷ 14% = 0.50. 0.64 forgets the risk-free rate. The takeaway: the Sharpe ratio only rewards return above what you could earn with no risk at all.
+   Answer: C. 0.50. Sharpe ratio = (return − risk-free rate) ÷ standard deviation = (9% − 2%) ÷ 14% = 0.50. 0.64 forgets the risk-free rate. The takeaway: the Sharpe ratio only rewards return above what you could earn with no risk at all.
 
 5. An investor buys units in an authorised unit trust and has the usual right to cancel. The last day of her cancellation period falls on a Sunday. What happens?
 
@@ -763,19 +763,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    - A. T+1 business day
    - B. T+3 business days
-   - C. T+7 business days
-   - D. T+30 calendar days
+   - C. T+30 calendar days
+   - D. T+7 business days
 
-   Answer: C. T+7 business days. The Code on CIS requires redemption proceeds to be paid within T+7 business days. The takeaway: “liquid” does not mean same-day cash. Clients who need money on a fixed date should redeem early.
+   Answer: D. T+7 business days. The Code on CIS requires redemption proceeds to be paid within T+7 business days. The takeaway: “liquid” does not mean same-day cash. Clients who need money on a fixed date should redeem early.
 
 7. Under the Code on Collective Investment Schemes, what is the single entity limit for a scheme's investments in transferable securities?
 
-   - A. 5% of NAV
-   - B. 10% of NAV
+   - A. 10% of NAV
+   - B. 5% of NAV
    - C. 20% of NAV
    - D. 25% of NAV
 
-   Answer: B. 10% of NAV. A scheme may put no more than 10% of its NAV into transferable securities of any single entity. The takeaway: this is why an authorised fund can never be a concentrated bet on one company, however much the manager likes it.
+   Answer: A. 10% of NAV. A scheme may put no more than 10% of its NAV into transferable securities of any single entity. The takeaway: this is why an authorised fund can never be a concentrated bet on one company, however much the manager likes it.
 
 8. In a unit trust, who holds the scheme's assets on behalf of the investors?
 
