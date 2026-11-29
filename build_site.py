@@ -428,14 +428,14 @@ def foot(psle=False):
 <div><h4>PSLE</h4><ul><li><a href="/psle-math/">PSLE Math heuristics (P6)</a></li><li><a href="{g('p6-math-heuristics')}">Buy the pack</a></li><li><a href="/try/">Try a PSLE-level question</a></li></ul></div>
 <div><h4>Follow</h4><ul><li><a href="https://www.tiktok.com/@edge4exams">TikTok @edge4exams</a></li><li><a href="https://www.instagram.com/edge4exams/">Instagram @edge4exams</a></li><li><a href="/math-island/">Math Island: free game</a></li></ul></div>
 <div><h4>More</h4><ul><li><a href="/">Edge 4 Exams home</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li></ul></div></div>
-<p class="note">Questions? Email <a href="mailto:edge4exams@proton.me">edge4exams@proton.me</a></p>
+<p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aid. Not affiliated with MOE or SEAB. Original questions, not real exam questions.</p></div></footer></body></html>"""
     exam_links = "".join(f'<li><a href="/{p}/">{esc(BY[p]["short"])}</a></li>' for _, ps in PRO_GROUPS for p in ps)
     return f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
 <div><h4>Edge 4 Exams Singapore</h4><p class="note"><strong>Edge 4 Exams</strong> (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams. Written by a former financial adviser with 9 years in the industry. Checkout and downloads are on our <a href="{STORE}">Gumroad store</a>.</p></div>
 <div><h4>Exams</h4><ul>{exam_links}</ul></div>
 <div><h4>More</h4><ul><li><a href="{STORE}">Store</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
-<p class="note">Questions? Email <a href="mailto:edge4exams@proton.me">edge4exams@proton.me</a></p>
+<p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aids. Not affiliated with SCI, IBF, MAS, CEA, ACAMS or any exam body. Original questions, not real exam questions.</p></div></footer></body></html>"""
 
 ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "Edge 4 Exams Singapore",
@@ -547,7 +547,7 @@ def llms_txt():
         L.append(f"- [{p['title']}]({BASE}/{p['path']}.md): {prices}")
     for path, title, blurb in EXTRA_PSLE + GEN_PSLE:
         L.append(f"- [{title}]({BASE}/{path}.md): {blurb}")
-    L += ["", "## Store", "", f"- [Edge 4 Exams on Gumroad]({STORE}/): all packs, instant PDF download", "- Contact: edge4exams@proton.me", ""]
+    L += ["", "## Store", "", f"- [Edge 4 Exams on Gumroad]({STORE}/): all packs, instant PDF download", "- Contact: info@edge4exams.com", ""]
     return "\n".join(L)
 
 def write(path, text):

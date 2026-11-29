@@ -22,7 +22,7 @@ The claude.ai artifact links above open only for the owner's account.
 ## Offers and email
 - Discount code SAMPLE5: S$5 off the P6 pack, no end date. Shown on the free sample's receipt.
 - Gumroad workflow "Free PSLE sample follow-up" (3 emails: day 0, 3, 6) is saved but cannot be published until the account has US$100 total earnings and one payout.
-- Contact email for the brand: edge4exams@proton.me.
+- Contact email for the brand: info@edge4exams.com (Cloudflare Email Routing forwards it to edge4exams@proton.me; receive-only, replies go out from edge4exams@proton.me). Never use 48hourbuilds@proton.me: separate business.
 
 ## How delivery works
 - Gumroad: file attached, buyers download instantly.
