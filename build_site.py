@@ -445,7 +445,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "Edge 
 BUNDLES = {"cmcis", "bank-starter", "cmlip", "hibundle", "trading", "cgi", "res-cea"}
 LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 50-Q mock"),"cmcis":("CM-CIS","M8 + M8A","Bundle, 100 Qs"),"bank-starter":("BANK STARTER","6 papers","480 Qs"),
  "m9":("CMFAS","M9","Notes + 100-Q mock"),"m9a":("CMFAS","M9A","Notes + 50-Q mock"),"cmlip":("CM-LIP","M9 + M9A","Bundle, 150 Qs"),
- "res5":("CMFAS","RES5","Notes + 150-Q mock"),"hibundle":("CMFAS","HI","Parts 1 + 2 + traps"),"hi1":("CMFAS HI","Part 1","CI, DI, LTC"),"hi2":("CMFAS HI","Part 2","MediShield, IP"),
+ "res5":("CMFAS","RES5","Notes + 150-Q mock"),"hibundle":("CMFAS","HI","Notes + 80 Qs + traps"),"hi1":("CMFAS HI","Part 1","Notes + 40 Qs"),"hi2":("CMFAS HI","Part 2","Notes + 40 Qs"),
  "hitraps":("CMFAS HI","Traps","25 trap answers"),"trading":("CMFAS","RES1B + EIP","Bundle, 150 Qs"),"cgi":("SCI CGI","BCP PGI ComGI","Bundle, 150 Qs"),
  "bcp":("SCI","BCP","Notes + 50-Q mock"),"pgi":("SCI","PGI","Notes + 50-Q mock"),"comgi":("SCI","ComGI","Notes + 50-Q mock"),
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
