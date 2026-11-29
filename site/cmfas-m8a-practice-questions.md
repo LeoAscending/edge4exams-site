@@ -37,19 +37,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    - A. 30%
    - B. 24%
-   - C. 20%
-   - D. 16%
+   - C. 16%
+   - D. 20%
 
-   Answer: C. 20%. 80% participation × 30% = 24%, but the cap limits the return to 20%. The takeaway: always apply the participation rate first and the cap last. In a strong market, capped products quietly hand the upside to the issuer.
+   Answer: D. 20%. 80% participation × 30% = 24%, but the cap limits the return to 20%. The takeaway: always apply the participation rate first and the cap last. In a strong market, capped products quietly hand the upside to the issuer.
 
 4. A CPPI fund is worth S$100 million with a floor of S$85 million and a multiplier of 4. How much should it hold in the risky asset?
 
    - A. S$15 million
-   - B. S$85 million
-   - C. S$60 million
+   - B. S$60 million
+   - C. S$85 million
    - D. S$40 million
 
-   Answer: C. S$60 million. Cushion = S$100m − S$85m = S$15m. Risky exposure = multiplier × cushion = 4 × S$15m = S$60m. The takeaway: CPPI sells the risky asset as prices fall and buys as they rise. After a sharp fall it can lock into cash for the rest of the term, which is called being cash-locked.
+   Answer: B. S$60 million. Cushion = S$100m − S$85m = S$15m. Risky exposure = multiplier × cushion = 4 × S$15m = S$60m. The takeaway: CPPI sells the risky asset as prices fall and buys as they rise. After a sharp fall it can lock into cash for the rest of the term, which is called being cash-locked.
 
 5. An index rises 10% on Monday and falls 10% on Tuesday. What happens to a 2x daily leveraged ETF on that index over the two days, before fees?
 
@@ -72,20 +72,20 @@ Exam details can change. Check the current format with SCI before you book.
 7. A synthetic ETF tracks an index through a swap instead of holding the index shares. Compared with a physical ETF, what extra risk does the investor mainly carry?
 
    - A. Currency risk
-   - B. Counterparty risk
+   - B. No extra risk, because it tracks the same index
    - C. Interest rate risk
-   - D. No extra risk, because it tracks the same index
+   - D. Counterparty risk
 
-   Answer: B. Counterparty risk. The ETF depends on the swap counterparty paying the index return. If the counterparty fails, the ETF can fall short even if the index does fine; collateral reduces but does not remove this risk. The takeaway: two ETFs on the same index can carry quite different risks.
+   Answer: D. Counterparty risk. The ETF depends on the swap counterparty paying the index return. If the counterparty fails, the ETF can fall short even if the index does fine; collateral reduces but does not remove this risk. The takeaway: two ETFs on the same index can carry quite different risks.
 
 8. In a credit default swap, who pays a regular premium, and who pays out if the reference entity defaults?
 
-   - A. The protection seller pays the premium; the protection buyer pays on default
-   - B. The protection buyer pays the premium; the protection seller pays on default
+   - A. The protection buyer pays the premium; the protection seller pays on default
+   - B. The protection seller pays the premium; the protection buyer pays on default
    - C. Both pay premiums; the exchange pays on default
    - D. The reference entity pays both
 
-   Answer: B. The protection buyer pays the premium; the protection seller pays on default. The protection buyer pays a regular premium (the spread), much like insurance. The protection seller compensates the buyer if a credit event happens. The takeaway: a fund that sells CDS protection is taking on credit risk, much like holding the bond, even if it never buys the bond.
+   Answer: A. The protection buyer pays the premium; the protection seller pays on default. The protection buyer pays a regular premium (the spread), much like insurance. The protection seller compensates the buyer if a credit event happens. The takeaway: a fund that sells CDS protection is taking on credit risk, much like holding the bond, even if it never buys the bond.
 
 ## Full pack
 
