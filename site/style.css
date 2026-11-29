@@ -157,6 +157,20 @@ summary{font-weight:600;cursor:pointer}
 .tiles a:hover{border-color:var(--ink)}
 .tiles b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink)}
 .tiles .new{display:inline-block;font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;background:var(--accent);color:#fff;border-radius:999px;padding:1px 9px;margin-left:8px;vertical-align:3px}
+/* practice pages */
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 8px}
+.facts div{background:var(--card);padding:12px 14px}
+.facts dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-family:var(--serif);font-weight:700;font-size:19px}
+.quiz{list-style:none;padding:0;margin:18px 0;counter-reset:q;max-width:780px}
+.quiz>li{counter-increment:q;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:14px 0;scroll-margin-top:20px}
+.quiz .stem{margin:0 0 10px;font-size:17px}
+.quiz .stem::before{content:"Q" counter(q) ". ";font-family:var(--serif);font-weight:700;color:var(--accent)}
+.opts{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:6px}
+.opts li{border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.opts b{display:inline-block;width:22px;color:var(--accent)}
+.quiz details{margin:0;border:0;padding:0;background:transparent}
+.quiz summary{color:var(--accent);font-weight:600}
 /* footer */
 .site-foot{margin-top:80px;border-top:1px solid var(--line)}
 .site-foot .wrap{padding-top:36px;padding-bottom:44px}
