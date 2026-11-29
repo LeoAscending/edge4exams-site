@@ -2,7 +2,9 @@
 
 Ideas we've agreed are worth doing, parked until there are more credits or time. Newest first.
 
-## 1. "See it on a PSLE-level question" pages (owner's idea, 26 Nov 2026)
+## 1. "See it on a PSLE-level question" pages (owner's idea, 26 Nov 2026): BUILT 29 Nov 2026
+
+**Status:** live. https://edge4exams.com/remainder-concept/ and the hub https://edge4exams.com/try/. Built in `build_site.py` (not hand-built in `static/`): each method is one dict in `METHOD_PAGES` (question with `<mark>` clue words, steps, answer, forwards check, common mistake) plus a bar-model SVG function whose `<g data-step="n">` groups appear as the reader reaches step n. The build adds the `.md` copy, llms.txt entry, `_headers` line and sitemap entry automatically. Still open: whether the bio link moves to /try/ (owner's call), and one page per method as videos go out. The original plan is kept below.
 
 **The idea:** our videos and Lemon8 slides teach each method on a deliberately simple question. The call to action then sends parents to a page where the same method cracks a question at real PSLE Paper 2 difficulty. Funnel: simple question → proof on a hard question → free sample → S$29 pack.
 

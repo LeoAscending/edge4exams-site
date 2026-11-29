@@ -45,16 +45,18 @@ lemon8/
 ## Current state (29 Nov 2026)
 - **Live products:** P6 PSLE Math Heuristics Pack (S$29, Gumroad + Carousell); free PSLE sample (lead magnet, Gumroad); Math Island early-access list (free, Gumroad); SG CPF/SRS/Tax Planner 2026 (S$29, off-brand, not promoted). Professional packs (CMFAS, SCI, CEA, CAMS) are listed on Gumroad and the site. Details: `docs/product-catalog.md`.
 - **Website:** deploys from GitHub (merge to `main` = live in about a minute). Canonical domain edge4exams.com since 26 Nov 2026. Home page has two doors: PSLE Math (parents) and Licensing exams (professionals).
+- **PSLE-level question pages (workshop #1):** live since 29 Nov 2026. First page: https://edge4exams.com/remainder-concept/ (original Paper 2 standard question, "Next step" reveal, bar model that builds per step, CTA to the free sample then the pack). Hub: https://edge4exams.com/try/ lists them plus Math Island, the free sample and the pack. Pages are data in `METHOD_PAGES` in the site repo's `build_site.py`; add one dict per method.
 - **Math Island:** free first version is live; IG/TikTok bio link points straight to it. Promoted with the "comment SCORE" keyword. No promises yet about paid worlds.
 - **Social:** PSLE results-day videos 01-03 went out 25-27 Nov, 8pm, on TikTok and Instagram.
 - **Blocked until milestones:** Gumroad email workflow "Free PSLE sample follow-up" (3 emails, day 0/3/6) needs US$100 total earnings + one payout to publish. Gumroad Discover needs one sale + a risk review.
 
 ## Suggested next steps
-1. Build the first "See it on a PSLE-level question" page (Remainder Concept) from `docs/ideas-workshop.md` #1, then a `/try/` hub page for the single bio link.
-2. Keep pairing method videos with Math Island gameplay posts; follow the posting times in `docs/brand-and-rules.md`.
-3. Post Lemon8 carousels as TikTok photo posts on non-video days (workshop #2).
-4. Get the first paid sale to unlock the Gumroad workflow and Discover.
-5. January: update the CPF planner's Rates tab; consider a separate CMFAS TikTok in the new year.
+1. **Owner decision needed:** switch the IG/TikTok/Lemon8 bio link from Math Island to https://edge4exams.com/try/ (which links to Math Island too)? Until then, videos should not say "link in bio" for the PSLE-level pages; the page can be shared directly instead.
+2. Add the next PSLE-level page as each method video goes out (Before-After: Constant Total for video 01, Constant Difference for video 03), each with its own bar-model SVG.
+3. Keep pairing method videos with Math Island gameplay posts; follow the posting times in `docs/brand-and-rules.md`.
+4. Post Lemon8 carousels as TikTok photo posts on non-video days (workshop #2).
+5. Get the first paid sale to unlock the Gumroad workflow and Discover.
+6. January: update the CPF planner's Rates tab; consider a separate CMFAS TikTok in the new year.
 
 ## Running the generators
 Needs Python 3 with Pillow, ffmpeg/ffprobe, and the Inter font at `/usr/share/fonts/opentype/inter/`.

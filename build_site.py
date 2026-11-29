@@ -5,14 +5,14 @@ Run: python3 build_site.py   (standard library only, no installs needed)
 Everything in ./static/ is copied into the site as-is (images, extra files).
 The GitHub Action runs this on every push to main and deploys ./site/ to Cloudflare Pages.
 """
-import json, os, shutil, html
+import re, json, os, shutil, html
 
 BASE = "https://edge4exams.com"
 STORE = "https://edge4examsg.gumroad.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "site")
 STATIC = os.path.join(HERE, "static")
-TODAY = "2026-11-25"
+TODAY = "2026-11-29"
 
 def g(slug):
     return f"{STORE}/l/{slug}"
@@ -329,6 +329,25 @@ summary{font-weight:700;cursor:pointer}
 .psle .site-head{background:#0f2a2a}
 .bar-fig{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;max-width:560px}
 @media (prefers-color-scheme:dark){.bar-fig{background:#f7f3e8}}
+/* "PSLE-level question" method pages and the /try/ hub */
+.qcard{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:18px 20px;margin:18px 0;font-size:18px;max-width:720px}
+.qcard .tag{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-text);margin-bottom:6px}
+.qcard mark{background:#fbe7a6;color:#1f1a05;padding:0 3px;border-radius:4px}
+.tryfirst{background:var(--tint);border-radius:12px;padding:12px 16px;max-width:720px}
+[hidden]{display:none!important}
+.bar-live{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;max-width:440px;margin:18px 0}
+@media (prefers-color-scheme:dark){.bar-live{background:#f7f3e8}}
+.walk{list-style:none;padding:0;margin:0;max-width:720px;counter-reset:w}
+.walk li{counter-increment:w;position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px 12px 54px;margin:10px 0}
+.walk li::before{content:counter(w);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;text-align:center;line-height:28px}
+.walk li b{display:block}
+.walk li.ans{border:2px solid var(--gold)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.tiles{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;max-width:720px}
+.tiles a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.tiles a:hover{border-color:var(--teal)}
+.tiles b{display:block;font-size:18px;color:var(--teal-text)}
+.tiles .new{display:inline-block;font-size:12px;font-weight:800;background:var(--gold);color:var(--gold-ink);border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 /* footer */
 .site-foot{margin-top:72px;background:var(--card);border-top:1px solid var(--line)}
 .site-foot .wrap{padding-top:32px;padding-bottom:40px}
@@ -386,7 +405,7 @@ def foot(psle=False):
     if psle:
         return f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
 <div><h4>Edge 4 Exams · PSLE</h4><p class="note">Clear, worked methods for PSLE Math, drawn as bar models and diagrams. Checkout and instant PDF download on Gumroad.</p></div>
-<div><h4>PSLE</h4><ul><li><a href="/psle-math/">PSLE Math heuristics (P6)</a></li><li><a href="{g('p6-math-heuristics')}">Buy the pack</a></li></ul></div>
+<div><h4>PSLE</h4><ul><li><a href="/psle-math/">PSLE Math heuristics (P6)</a></li><li><a href="{g('p6-math-heuristics')}">Buy the pack</a></li><li><a href="/try/">Try a PSLE-level question</a></li></ul></div>
 <div><h4>Follow</h4><ul><li><a href="https://www.tiktok.com/@edge4exams">TikTok @edge4exams</a></li><li><a href="https://www.instagram.com/edge4exams/">Instagram @edge4exams</a></li><li><a href="/math-island/">Math Island: free game</a></li></ul></div>
 <div><h4>More</h4><ul><li><a href="/">Edge 4 Exams home</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li></ul></div></div>
 <p class="note">Questions? Email <a href="mailto:edge4exams@proton.me">edge4exams@proton.me</a></p>
@@ -490,7 +509,7 @@ def llms_txt():
         prices = ", ".join(f"{n} {pr}" for n, pr, s, i in p["products"])
         if p.get("free"): prices += f"; {p['free'][0]} free (S$0+), {g(p['free'][1])}"
         L.append(f"- [{p['title']}]({BASE}/{p['path']}.md): {prices}")
-    for path, title, blurb in EXTRA_PSLE:
+    for path, title, blurb in EXTRA_PSLE + GEN_PSLE:
         L.append(f"- [{title}]({BASE}/{path}.md): {blurb}")
     L += ["", "## Store", "", f"- [Edge 4 Exams on Gumroad]({STORE}/): all packs, instant PDF download", "- Contact: edge4exams@proton.me", ""]
     return "\n".join(L)
@@ -525,7 +544,8 @@ def exam_page(p):
                 f'<div><h2>{esc(p.get("topics_label", "Topics covered"))}</h2><ul class="ticks">' + "".join(f"<li>{esc(x)}</li>" for x in p["topics"]) + "</ul></div></div>")
     if psle:
         body.append('<h2>See how a method looks</h2><p class="sub">Every method comes with a bar model drawn to the exact numbers, like this one.</p>'
-                    '<div class="bar-fig"><img src="/img/psle-bar-model.svg" alt="Bar model: Ali has 3 units, Ben has 1 unit plus 24 dollars, together 360 dollars. How much does Ben have?" width="520" height="250" loading="lazy"></div>')
+                    '<div class="bar-fig"><img src="/img/psle-bar-model.svg" alt="Bar model: Ali has 3 units, Ben has 1 unit plus 24 dollars, together 360 dollars. How much does Ben have?" width="520" height="250" loading="lazy"></div>'
+                    + '<p><a href="/remainder-concept/">See a method crack a PSLE-level question →</a></p>')
     for key in ("maker", "how"):
         if p.get(key):
             body.append(f'<h2>{esc(p[key][0])}</h2><p class="lead">{esc(p[key][1])}</p>')
@@ -583,6 +603,175 @@ def home_page():
     body.append(foot(False))
     return "\n".join(body)
 
+# ---------------------------------------------------------------------------
+# "See it on a PSLE-level question" pages (workshop idea #1). One entry per method.
+# Each page: an original question written to PSLE Paper 2 standard, clue words marked,
+# working revealed one step at a time with a bar model that builds as you go.
+# Every step is in the HTML (bots and people see the same content); JavaScript only hides
+# later steps until the reader taps "Next step". Add a method by adding a dict here.
+def _remainder_svg():
+    x0, w = 20, 16
+    cells = "".join(f'<rect x="{x0 + i*w}" y="60" width="{w}" height="44" fill="none" stroke="#0f2a2a" stroke-width="1.2"/>' for i in range(20))
+    T = 'font-family="system-ui,sans-serif"'
+    C = T + ' text-anchor="middle"'
+    def seg(start, n, fill, ink):
+        cs = "".join(f'<rect x="{x0 + (start+i)*w}" y="60" width="{w}" height="44" fill="{fill}" stroke="#0f2a2a" stroke-width="1.2"/>' for i in range(n))
+        cx = x0 + (start + n/2) * w
+        return cs + f'<rect x="{cx-11}" y="70" width="22" height="24" rx="5" fill="{fill}"/><text x="{cx}" y="88" {C} font-size="18" font-weight="800" fill="{ink}">{n}</text>'
+    def key(y, fill, text, stroke=""):
+        st = f' stroke="{stroke}"' if stroke else ""
+        return f'<rect x="20" y="{y-13}" width="16" height="16" rx="3" fill="{fill}"{st}/><text x="44" y="{y}" {T} font-size="15" fill="#0f2a2a">{text}</text>'
+    return f'''<svg id="barfig" viewBox="0 0 360 290" width="360" height="290" role="img" aria-labelledby="bar-t bar-d" style="width:100%;height:auto;display:block">
+<title id="bar-t">Bar model for the Remainder Concept question</title>
+<desc id="bar-d">One bar of 20 equal units for all of Mrs Tan's money. Toaster 8 units, kettle 4 units, groceries 3 units worth $36, and 5 units left, which is a quarter of the 20 units. 1 unit is $12, so she had $240 at first.</desc>
+<g data-step="2">{cells}
+<path d="M20 112 v8 H340 v-8" fill="none" stroke="#0f2a2a" stroke-width="2"/>
+<text x="180" y="140" {C} font-size="15" fill="#0f2a2a">20 units = all her money at first</text></g>
+<g data-step="3">{seg(0, 8, "#0f6e6e", "#fff")}
+<path d="M148 50 v-8 H340 v8" fill="none" stroke="#0f6e6e" stroke-width="2"/>
+<text x="244" y="32" {C} font-size="15" font-weight="700" fill="#0f6e6e">Remainder = 12 units</text>
+{key(170, "#0f6e6e", "Toaster, 2/5 of all: 8 units")}</g>
+<g data-step="4">{seg(8, 4, "#f5c542", "#1f1a05")}
+{key(194, "#f5c542", "Kettle, 1/3 of 12 units: 4 units")}</g>
+<g data-step="5">{seg(12, 3, "#f08a24", "#1f1a05")}{seg(15, 5, "#fbe7a6", "#1f1a05")}
+{key(218, "#f08a24", "Groceries: 3 units = $36")}
+{key(242, "#fbe7a6", "Left at the end, 1/4 of 20: 5 units", "#c99a1a")}</g>
+
+<g data-step="6"><text x="180" y="278" {C} font-size="17" font-weight="800" fill="#0f6e6e">1 unit = $12, so 20 units = $240</text></g>
+</svg>'''
+
+METHOD_PAGES = [dict(
+    path="remainder-concept",
+    method="Remainder Concept",
+    title="Remainder Concept on a PSLE-level question (P6 Math, with bar model)",
+    h1="Remainder Concept: see it crack a PSLE-level question",
+    desc=("An original P6 Math question written to PSLE Paper 2 standard, solved step by step with the Remainder Concept "
+          "and a bar model in units. Try it with your child first, then reveal one step at a time."),
+    blurb="original Paper 2 standard question solved step by step with the Remainder Concept and a 20-unit bar model",
+    intro=("In our video, Mei spent half her money and then half of the rest. That one was simple on purpose. "
+           "Here is the same method on a harder question, the kind your child meets in Paper 2."),
+    question=('Mrs Tan had some money. She spent <mark>2/5 of it</mark> on a toaster and <mark>1/3 of the remainder</mark> on a kettle. '
+              'She then spent $36 on groceries and had <mark>1/4 of her money left</mark>. How much money did she have at first?'),
+    spot="Spot it when a fraction is taken “of the remainder”, “of the rest” or “of what was left”, not of the whole amount.",
+    steps=[
+        ("Spot the clue words.", "“1/3 of the remainder” tells you this is a Remainder Concept question: the kettle is a fraction of what was left after the toaster, not of all her money. “1/4 of her money left” compares the end amount with the amount at first."),
+        ("Choose the number of units.", "Her money is cut into fifths (2/5) and the end amount is a quarter (1/4) of it, so use a number that both 5 and 4 go into: 20 units for all her money at first. Quick check: after the toaster, 12 units are left, and 12 splits into thirds."),
+        ("Toaster.", "2/5 of 20 units = 8 units. The remainder is 20 − 8 = 12 units."),
+        ("Kettle.", "1/3 of the remainder = 1/3 of 12 units = 4 units. Now 12 − 4 = 8 units are left."),
+        ("Groceries.", "At the end she had 1/4 of 20 units = 5 units. So the groceries took 8 − 5 = 3 units, and those 3 units are the $36."),
+        ("Find 1 unit, then the whole.", "3 units = $36, so 1 unit = $36 ÷ 3 = $12. At first she had 20 × $12 = $240."),
+    ],
+    answer="$240",
+    check="$240 → toaster $96 → $144 left → kettle $48 → $96 left → groceries $36 → $60 left. $60 is 1/4 of $240. ✓",
+    mistake=("The usual slip is taking 1/3 of all her money for the kettle instead of 1/3 of the remainder. "
+             "That slip leads to an answer of $2,160, and the working forwards check fails. If the check fails, ask “1/3 of what?”"),
+)]
+
+TRY_PAGE = ("try", "Try a PSLE Math method: free questions, game and sample",
+            "free PSLE Math things to try: step-by-step PSLE-level questions, the Math Island game and a free 3-method sample")
+GEN_PSLE = [(m["path"], m["title"], m["blurb"]) for m in METHOD_PAGES] + [TRY_PAGE]
+
+ORIGINAL_NOTE = "An original question written to PSLE Paper 2 standard. Not a real PSLE question."
+METHOD_FAQ = [("Is this a real PSLE question?", "No. It is an original question written to PSLE Paper 2 standard. We never use real or copied PSLE papers."),
+              ("Where are the other methods?", "This is 1 of the 27 methods in the P6 PSLE Math Heuristics Pack (S$29). The free sample has 3 of them.")]
+
+WALK_JS = """<script>
+(function(){var w=document.getElementById('walk');if(!w)return;
+var st=[].slice.call(w.querySelectorAll('li')),fig=[].slice.call(document.querySelectorAll('#barfig [data-step]')),
+nx=document.getElementById('next'),al=document.getElementById('all'),bx=document.getElementById('barbox'),n=1;
+function show(){st.forEach(function(s,i){s.hidden=i>=n});
+fig.forEach(function(g){g.style.visibility=(+g.getAttribute('data-step')<=n)?'visible':'hidden'});
+if(bx)bx.hidden=n<2;nx.textContent=n<st.length?'Next step ('+(n+1)+' of '+st.length+')':'Start again';al.hidden=n>=st.length}
+document.getElementById('ctrl').hidden=false;show();
+nx.onclick=function(){n=n<st.length?n+1:1;show()};al.onclick=function(){n=st.length;show()}})();
+</script>"""
+
+def psle_crumbs(name, url):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "PSLE Math", "item": BASE + "/psle-math/"},
+        {"@type": "ListItem", "position": 2, "name": name, "item": url}]}
+
+def method_page(m):
+    url = f"{BASE}/{m['path']}/"
+    hero = (f'<section class="phero"><div class="wrap"><div><h1>{esc(m["h1"])}</h1><p class="lead">{esc(m["intro"])}</p></div></div></section>')
+    body = [head(m["title"] + " | Edge 4 Exams", m["desc"], url, [ORG, psle_crumbs(m["method"], url), faq_ld(METHOD_FAQ)],
+                 md=f"/{m['path']}.md", og="og-psle.jpg", psle=True, hero=hero)]
+    body.append(f'<div class="qcard"><span class="tag">The question</span>{m["question"]}</div>'
+                f'<p class="note">{esc(ORIGINAL_NOTE)} The highlighted words are the clues.</p>')
+    body.append('<p class="tryfirst"><strong>Try it first.</strong> Give your child a few minutes with paper and a pencil, then go through the working together, one step at a time.</p>')
+    body.append(f'<h2>The working</h2><p class="sub">{esc(m["spot"])}</p>')
+    body.append(f'<div class="bar-live" id="barbox">{_remainder_svg() if m["path"] == "remainder-concept" else ""}</div>')
+    lis = "".join(f'<li><b>{esc(t)}</b>{esc(x)}</li>' for t, x in m["steps"])
+    lis += f'<li class="ans"><b>Answer: {esc(m["answer"])}</b>Check by working forwards: {esc(m["check"])}</li>'
+    body.append(f'<ol class="walk" id="walk" aria-live="polite">{lis}</ol>'
+                '<div class="ctrl" id="ctrl" hidden><button class="btn" id="next" type="button">Next step</button>'
+                '<button class="btn btn-outline" id="all" type="button">Show all steps</button></div>')
+    body.append(f'<h2>The common mistake</h2><p>{esc(m["mistake"])}</p>')
+    body.append(f'<div class="free"><p><strong>That\'s 1 of 27 methods. Get 3 free.</strong><br>The free sample has 3 methods, each with a worked example, a bar model and a practice question. Free 4-page PDF.</p>'
+                f'<a class="btn btn-gold" href="{g("free-psle-math-sample")}">Get 3 methods free</a></div>')
+    body.append(f'<p>Want all 27? The <a href="/psle-math/">P6 PSLE Math Heuristics Pack</a> (S$29) teaches the {esc(m["method"])} and 26 more methods, '
+                f'each with a worked example, a bar model drawn to the exact numbers and a practice question. '
+                f'<a href="{g("p6-math-heuristics")}">Get the pack on Gumroad</a>.</p>')
+    body.append('<p>For daily practice, <a href="/math-island/">Math Island</a> is our free 15-minute bar-model game.</p>')
+    body.append("<h2>Questions parents ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in METHOD_FAQ))
+    body.append(f'<p class="note" style="margin-top:36px">More PSLE-level questions: <a href="/try/">edge4exams.com/try</a> · Plain-text version: <a href="/{m["path"]}.md">{m["path"]}.md</a></p>')
+    body.append(WALK_JS)
+    body.append(foot(True))
+    return "\n".join(body)
+
+def method_md(m):
+    L = [f"# {m['h1']}", "", f"Web page: {BASE}/{m['path']}/", "", m["intro"], "", "## The question", "",
+         re.sub(r"</?mark>", "**", m["question"]), "", ORIGINAL_NOTE + " The bold words are the clues.", "",
+         "## The working", "", m["spot"], ""]
+    L += [f"{i}. **{t}** {x}" for i, (t, x) in enumerate(m["steps"], 1)]
+    L += ["", f"**Answer: {m['answer']}**", "", f"Check by working forwards: {m['check']}", "",
+          "## The common mistake", "", m["mistake"], "", "## More", "",
+          f"- Free sample, 3 of the 27 methods (free, S$0+): {g('free-psle-math-sample')}",
+          f"- P6 PSLE Math Heuristics Pack, 27 methods (S$29): {g('p6-math-heuristics')}",
+          f"- Math Island, free daily bar-model game: {BASE}/math-island/", f"- More PSLE-level questions: {BASE}/try/", "",
+          "## Questions parents ask", ""]
+    for q, a in METHOD_FAQ: L += [f"**{q}**", "", a, ""]
+    L += ["## About", "", ABOUT_PSLE, ""]
+    return "\n".join(L)
+
+def try_items():
+    items = [(f"/{m['path']}/", f"{m['method']}: a PSLE-level question", "Solved one step at a time, with a bar model that builds as you go.", i == len(METHOD_PAGES) - 1)
+             for i, m in enumerate(METHOD_PAGES)][::-1]
+    return items, [
+        ("/math-island/", "Math Island: free daily game", "15 minutes a day of bar-model practice for P5 and P6. Plays in the browser, no sign-up."),
+        (g("free-psle-math-sample"), "Free sample: 3 methods", "3 of our 27 methods, each with a worked example, bar model and practice question. Free 4-page PDF."),
+        ("/psle-math/", "The full pack: 27 methods, S$29", "Every method with a worked example, a bar model drawn to the exact numbers and a practice question.")]
+
+def try_page():
+    url = f"{BASE}/try/"
+    qs, more = try_items()
+    hero = ('<section class="phero"><div class="wrap"><div><h1>Try a PSLE Math method</h1>'
+            '<p class="lead">Free things to try with your child. Our videos teach each method on a simple question; '
+            'these pages show the same method on a harder, PSLE-level one.</p></div></div></section>')
+    body = [head("Try a PSLE Math method: free questions, game and sample | Edge 4 Exams",
+                 "Free PSLE Math practice from Edge 4 Exams: original PSLE-level questions solved step by step with bar models, the Math Island game and a free 3-method sample.",
+                 url, [ORG, psle_crumbs("Try a method", url)], md="/try.md", og="og-psle.jpg", psle=True, hero=hero)]
+    body.append('<h2>See it on a PSLE-level question</h2><ul class="tiles">' + "".join(
+        f'<li><a href="{h}"><b>{esc(t)}{"<span class=\"new\">New</span>" if new else ""}</b>{esc(d)}</a></li>' for h, t, d, new in qs) + "</ul>"
+        '<p class="note">Every question is original, written to PSLE Paper 2 standard. Not real PSLE questions. New methods are added as each video goes out.</p>')
+    body.append('<h2>More free things to try</h2><ul class="tiles">' + "".join(
+        f'<li><a href="{h}"><b>{esc(t)}</b>{esc(d)}</a></li>' for h, t, d in more) + "</ul>")
+    body.append('<p class="note" style="margin-top:36px">Plain-text version: <a href="/try.md">try.md</a></p>')
+    body.append(foot(True))
+    return "\n".join(body)
+
+def try_md():
+    qs, more = try_items()
+    full = lambda h: h if h.startswith("http") else BASE + h
+    L = ["# Try a PSLE Math method", "", f"Web page: {BASE}/try/", "",
+         "Free PSLE Math things to try with your child. Our videos teach each method on a simple question; these pages show the same method on a harder, PSLE-level one.", "",
+         "## See it on a PSLE-level question", ""]
+    L += [f"- [{t}]({full(h)}): {d}" for h, t, d, _ in qs]
+    L += ["", "Every question is original, written to PSLE Paper 2 standard. Not real PSLE questions.", "", "## More free things to try", ""]
+    L += [f"- [{t}]({full(h)}): {d}" for h, t, d in more]
+    L += ["", "## About", "", ABOUT_PSLE, ""]
+    return "\n".join(L)
+
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     if os.path.isdir(STATIC):
@@ -594,19 +783,24 @@ def build():
         write(f"{OUT}/{p['path']}/index.html", exam_page(p))
         write(f"{OUT}/{p['path']}.md", md_page(p))
     write(OUT + "/index.html", home_page())
+    for m in METHOD_PAGES:
+        write(f"{OUT}/{m['path']}/index.html", method_page(m))
+        write(f"{OUT}/{m['path']}.md", method_md(m))
+    write(OUT + "/try/index.html", try_page())
+    write(OUT + "/try.md", try_md())
     write(OUT + "/404.html", head("Page not found | Edge 4 Exams", "Page not found.", BASE + "/", []) + '<h1 style="margin-top:40px">Page not found</h1><p><a href="/">Back to Edge 4 Exams</a></p>' + foot(False))
     write(OUT + "/google9b9b5686a32dca00.html", "google-site-verification: google9b9b5686a32dca00.html")
     write(OUT + "/llms.txt", llms_txt())
-    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join(md_page(p) for p in PAGES))
+    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [method_md(m) for m in METHOD_PAGES]))
     hdr = ["/*.md", "  Content-Type: text/markdown; charset=utf-8", "", "/llms*.txt", "  Content-Type: text/plain; charset=utf-8", "",
            "/img/*", "  Cache-Control: public, max-age=604800", ""]
     for p in PAGES:
         hdr += [f"/{p['path']}.md", f'  Link: <{BASE}/{p["path"]}/>; rel="canonical"', ""]
-    for path, _, _ in EXTRA_PSLE:
+    for path, _, _ in EXTRA_PSLE + GEN_PSLE:
         hdr += [f"/{path}.md", f'  Link: <{BASE}/{path}/>; rel="canonical"', ""]
     write(OUT + "/_headers", "\n".join(hdr))
     write(OUT + "/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
-    urls = [BASE + "/"] + [f"{BASE}/{p['path']}/" for p in PAGES] + [f"{BASE}/{path}/" for path, _, _ in EXTRA_PSLE]
+    urls = [BASE + "/"] + [f"{BASE}/{p['path']}/" for p in PAGES] + [f"{BASE}/{path}/" for path, _, _ in EXTRA_PSLE + GEN_PSLE]
     write(OUT + "/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 
