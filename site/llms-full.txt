@@ -37,6 +37,10 @@ Each page has a plain Markdown copy (same content as the web page).
 ## Free guides
 
 - [Which CMFAS modules do I need? A guide by role (2026)](https://edge4exams.com/which-cmfas-modules-do-i-need.md): Which CMFAS and SCI papers you need for life insurance, unit trusts, health insurance, general insurance and securities, under MAS Notice FAA-N26. With the combined papers CM-LIP, CM-CIS and CM-LIC explained.
+- [CMFAS M9 ILP calculations, explained with worked examples](https://edge4exams.com/cmfas-m9-ilp-calculations.md): The five ILP calculations in CMFAS M9, worked step by step: premium allocation, units bought, bid-offer spread, unit cancellation for charges and the death benefit. Original examples.
+- [How to pass CMFAS RES5: a study plan for the 75% and 80% rule](https://edge4exams.com/how-to-pass-cmfas-res5.md): How CMFAS RES5 is passed (75% on Part I and 80% on Part II, same sitting), why candidates fail, and a two-week study plan. Plus the topics that are worth the most marks.
+- [CMFAS M9 study plan: how to pass in three weeks](https://edge4exams.com/cmfas-m9-study-plan.md): A three-week CMFAS M9 study plan: which chapters to start with, where the marks are, the ILP sums to drill, and when you are ready to book. Plus how M9A fits in (CM-LIP).
+- [BCP, PGI and ComGI explained: which SCI general insurance papers you need](https://edge4exams.com/bcp-pgi-comgi-guide.md): What the SCI BCP, PGI and ComGI papers cover, which ones you need to register as a general insurance agent, the order to take them in and the topics that trip people up.
 
 ## PSLE (primary school)
 
@@ -2168,6 +2172,341 @@ RES5 lapses if you don't start (or restart) giving advice within three years. Fo
 - MAS Notice FAA-N26: Competency Requirements for Representatives of Financial Advisers (in force 1 April 2024): https://www.mas.gov.sg/regulation/notices/notice-faa-n26
 - General Insurance Association of Singapore: Agents' Registration Regulations, Appendix A (Fit and Proper Criteria): https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-A---Fit--Proper-Criteria.pdf
 - MAS FAQs on Competency Requirements for Representatives of Financial Advisers: https://www.mas.gov.sg/regulation/faqs/faqs-on-competency-requirements-for-representatives-of-financial-advisers
+
+Independent study aid, not affiliated with SCI, IBF or MAS.
+
+
+---
+
+# CMFAS M9 ILP calculations, explained with worked examples
+
+Web page: https://edge4exams.com/cmfas-m9-ilp-calculations/
+Updated: 2026-11-30
+
+Investment-linked policy (ILP) sums are where many M9 candidates drop marks, because each one has a trap built in. Here are the five that come up, each worked through with one set of numbers so you can see how they connect.
+
+## The numbers we'll use
+
+One policyholder, one year: a regular premium of S$3,000, a premium allocation rate of 90%, and a fund with an offer (buying) price of S$1.50. Every example below follows from these numbers.
+
+## 1. How much of the premium is invested
+
+Only the allocated part of a premium buys units. The rest pays for distribution and other costs.
+
+- Amount invested = premium × allocation rate
+- S$3,000 × 90% = S$2,700
+
+The trap: allocation rates in the early years of a regular-premium ILP can be well below 100%, so the first years invest less than you pay. Some products allocate more than 100% later on, as a bonus allocation.
+
+## 2. How many units you get
+
+Units are always bought at the offer price, which is the higher of the two prices.
+
+- Units = amount invested ÷ offer price
+- S$2,700 ÷ S$1.50 = 1,800 units
+
+The trap: dividing the whole S$3,000 by the price gives 2,000 units. The exam always offers that answer.
+
+## 3. What the bid-offer spread costs you
+
+Units are sold back at the bid price, which is lower than the offer price. The gap is the bid-offer spread, a cost you pay up front.
+
+- Spread as a % of the offer price = (offer − bid) ÷ offer
+- With an offer of S$1.05 and a bid of S$1.00: S$0.05 ÷ S$1.05 = 4.76%
+- Selling our 1,800 units at a bid of S$1.60: 1,800 × S$1.60 = S$2,880
+
+Notice that even after the price rose from S$1.50 to a bid of S$1.60, the policyholder gets back S$2,880, less than the S$3,000 premium. The bid would have to reach S$3,000 ÷ 1,800 = S$1.67 just to break even. That is the allocation rate and the spread working together, and it's why ILPs are long-term products.
+
+## 4. Paying charges by cancelling units
+
+Insurance and policy charges in an ILP are usually paid by cancelling units at the bid price, not by asking for more money.
+
+- Units cancelled = charge ÷ bid price
+- A monthly charge of S$30 with a bid of S$1.20: S$30 ÷ S$1.20 = 25 units
+
+The trap: when prices fall, more units are cancelled for the same charge, and the cost of insurance usually rises with age. Both can drain the fund faster than a client expects.
+
+## 5. The death benefit
+
+ILPs pay one of two kinds of death benefit, and the exam tests the difference.
+
+| Type | Death benefit | With a S$100,000 sum assured and S$2,880 in units |
+|---|---|---|
+| Higher of sum assured or account value | Whichever is larger | S$100,000 |
+| Sum assured plus account value | Both added together | S$102,880 |
+
+Read the question for the word "plus" or "higher of" before you calculate anything.
+
+## A 20-minute drill
+
+1. Write the five formulas above on one card from memory.
+2. Make up your own numbers (premium, allocation, two prices) and run all five.
+3. Check every answer against the trap listed for that step.
+4. Then try the free M9 practice questions, which include two ILP sums.
+
+## Packs
+
+- CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
+- CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
+
+Free practice questions: https://edge4exams.com/cmfas-m9-practice-questions/
+
+## Questions people ask
+
+**Is the offer price or the bid price used to buy ILP units?**
+
+The offer price. Units are bought at the offer price and sold or cancelled at the bid price.
+
+**Are ILP calculations a big part of M9?**
+
+The ILP chapter is one of the most calculation-heavy parts of M9, and it's where many candidates lose marks. The free M9 practice page and the M9 pack both include ILP sums.
+
+**Do I need a calculator for M9?**
+
+Check the current SCI rules for your sitting before exam day. Either way, practise these five sums until you can do them quickly.
+
+## Sources
+
+- MAS: Investment-linked policies (MoneySense guide for consumers): https://www.moneysense.gov.sg/
+
+Independent study aid, not affiliated with SCI, IBF or MAS.
+
+
+---
+
+# How to pass CMFAS RES5: a study plan for the 75% and 80% rule
+
+Web page: https://edge4exams.com/how-to-pass-cmfas-res5/
+Updated: 2026-11-30
+
+RES5 is the rules and ethics paper every financial adviser representative needs. It has no calculations, but it has the highest pass marks of the CMFAS papers, and you have to clear both parts in the same sitting. This guide is about how to study for that.
+
+## How RES5 is passed
+
+- 150 multiple-choice questions in 3 hours
+- Part I: you need 75%
+- Part II: you need 80%
+- Both in the same sitting. Fail either part and you resit the whole paper.
+
+That last rule is what makes RES5 hard. A strong Part I can't make up for a weak Part II, so you can't skip a topic and hope to win the marks back elsewhere.
+
+Formats and pass marks can change, so check the current details with SCI before you book.
+
+## Why people fail RES5
+
+- They read the notes once and book. RES5 tests exact rules (time limits, who must be told, what must be recorded), and close-enough recall loses marks.
+- They mix up similar rules: the cooling-off period for one product versus another, or which regulator a rule comes from.
+- They treat Part II as common sense. The ethics questions have one answer the regulations prefer, and it is often not the friendliest one for the client in the moment.
+- They practise without timing themselves. 150 questions in 3 hours is just over a minute each.
+
+## A two-week study plan
+
+| Days | What to do |
+|---|---|
+| 1 to 3 | Read through every chapter once, fast. Mark each rule that has a number in it: days, amounts, percentages. |
+| 4 to 6 | Turn every marked rule into a flashcard: the number on one side, the rule on the other. |
+| 7 to 9 | Study the ethics and fair-dealing chapters as their own block. For each, write down what the representative must do, not what would be nice. |
+| 10 to 11 | Sit a full timed mock. Score Part I and Part II separately against 75% and 80%. |
+| 12 to 13 | Redo every wrong answer. Write one line on why the right answer is right. |
+| 14 | Light review of the flashcards only. Sleep. |
+
+## Topics worth your time
+
+- Know-your-client and needs analysis: what to collect, and what to do when a client won't give it (MAS Notice FAA-N16).
+- Fair Dealing: the outcomes MAS expects financial institutions to deliver to customers.
+- The balanced scorecard: how representatives are assessed on non-sales KPIs, and what a poor grade means.
+- Anti-money laundering: suspicious transaction reports, and why you must never tell the client a report was made.
+- Dispute resolution: where clients go when they disagree with an adviser (FIDReC) and its limits.
+
+Our free RES5 practice page has eight original questions on these topics, each with the source rule.
+
+## On exam day
+
+- Answer every question. A blank scores the same as a wrong answer.
+- In ethics questions, look for the option that protects the client and is documented.
+- If two options both look right, pick the one that follows the rule exactly, not the one that sounds most helpful.
+
+## Packs
+
+- CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+
+Free practice questions: https://edge4exams.com/cmfas-res5-practice-questions/
+
+## Questions people ask
+
+**What is the pass mark for RES5?**
+
+75% on Part I and 80% on Part II, both in the same sitting.
+
+**Is RES5 harder than M9?**
+
+They are hard in different ways. M9 has calculations and more product detail; RES5 has no sums but needs exact recall and higher pass marks.
+
+**How long should I study for RES5?**
+
+Many candidates plan for two to three weeks of steady study. Book the exam when you can score above the pass marks on a timed mock, not before.
+
+**Was RES5 called M5 before?**
+
+You will still see M5 in older notes and forum posts for the rules paper. The current paper is RES5; check the SCI website for the current syllabus.
+
+## Sources
+
+- MAS Notice FAA-N26: Competency Requirements for Representatives of Financial Advisers (in force 1 April 2024): https://www.mas.gov.sg/regulation/notices/notice-faa-n26
+- MAS Notice FAA-N16 on Recommendations on Investment Products: https://www.mas.gov.sg/regulation/notices/notice-faa-n16
+
+Independent study aid, not affiliated with SCI, IBF or MAS.
+
+
+---
+
+# CMFAS M9 study plan: how to pass in three weeks
+
+Web page: https://edge4exams.com/cmfas-m9-study-plan/
+Updated: 2026-11-30
+
+M9 (Life Insurance and Investment-Linked Policies) is the longest product paper most new agents sit: 100 questions in 2 hours, and you need 70%. This is a three-week plan that works around a full-time job.
+
+## What M9 covers, in plain words
+
+- How life insurance works: term, whole life, endowment and how premiums are set
+- Policy terms: nominations, free-look, surrender, lapse and reinstatement
+- Participating policies and bonuses
+- Investment-linked policies (ILPs): units, prices, charges and the sums that go with them
+- Protection for policyholders when an insurer fails
+
+If you have only a little time, ILPs and nominations are the two areas to get solid first. ILPs have the sums; nominations have the trap questions.
+
+## Week 1: read for understanding
+
+- An hour a day on weekdays, two hours on each weekend day.
+- Read one chapter a day. At the end of each, write five lines on what a client would need to know.
+- Start a list of every number you meet: days, percentages, limits. That list becomes your flashcards.
+
+## Week 2: the hard parts
+
+- Drill the five ILP calculations until you can do each in under a minute (see our worked guide).
+- Nominations: learn the difference between a revocable nomination and a trust (irrevocable) nomination, and what the policyholder can and can't do after each.
+- Do the free M9 practice questions and note which ones you got wrong and why.
+
+## Week 3: test yourself
+
+- Sit one full 100-question timed mock early in the week.
+- Spend the next two days only on what you got wrong.
+- Sit a second mock. If you are above 75% on both, you have a margin over the 70% pass mark. Book.
+- If you are below 70%, give it one more week rather than paying for a resit.
+
+## Should you take M9A together with M9 (CM-LIP)?
+
+To advise on life policies you need M9 and M9A, or CM-LIP, which combines them in one sitting. M9A is the shorter paper on structured ILPs, options and futures. If maths and derivatives are your weak spot, take them separately so you can focus. If you are comfortable with both, CM-LIP saves a booking.
+
+## Packs
+
+- CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
+- CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
+- CMFAS M9A Complete Pack (S$24): https://edge4examsg.gumroad.com/l/m9a
+- CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
+
+Free practice questions: https://edge4exams.com/cmfas-m9-practice-questions/, https://edge4exams.com/cmfas-m9a-practice-questions/
+
+## Questions people ask
+
+**How many questions are in M9?**
+
+100 multiple-choice questions in 2 hours. The pass mark is 70%.
+
+**Can I pass M9 in one week?**
+
+Some people do, especially with a finance background, but most candidates need two to four weeks alongside work. Book when you can score above 70% on a timed mock.
+
+**Is M9 harder than M9A?**
+
+M9 is longer and broader. M9A is shorter but has more derivatives and maths, so if numbers are your weak spot it can feel harder per question.
+
+## Sources
+
+- MAS Notice FAA-N26: Competency Requirements for Representatives of Financial Advisers (in force 1 April 2024): https://www.mas.gov.sg/regulation/notices/notice-faa-n26
+
+Independent study aid, not affiliated with SCI, IBF or MAS.
+
+
+---
+
+# BCP, PGI and ComGI explained: which SCI general insurance papers you need
+
+Web page: https://edge4exams.com/bcp-pgi-comgi-guide/
+Updated: 2026-11-30
+
+If you will sell motor, home, travel or business insurance in Singapore, you need SCI's general insurance papers, not just the CMFAS ones. Here is what each paper covers and which combination you need.
+
+## Which papers you need
+
+The General Insurance Association's registration rules ask for the Certificate in General Insurance (CGI). The combination depends on what you will sell:
+
+| You will sell | Papers |
+|---|---|
+| Personal insurance only (motor, home, travel, personal accident) | BCP + PGI |
+| Commercial insurance only (fire, business interruption, marine, liability) | BCP + ComGI |
+| Both | BCP + PGI + ComGI |
+
+If you are a life agent adding general insurance, your agency will tell you which combination it wants.
+
+## BCP: the principles paper
+
+BCP (Basic Insurance Concepts and Principles) is 40 questions in 45 minutes, closed book. It covers the rules every policy runs on:
+
+- Insurable interest: you must stand to lose if the loss happens, and for property it must exist at the time of the loss
+- Utmost good faith: what must be disclosed, and what makes a fact material
+- Indemnity: putting you back where you were, and how average, excess and franchise change the payout
+- Contribution and subrogation: what happens with two insurers, or when someone else caused the loss
+- Proximate cause: which cause counts when one event leads to another
+
+Take BCP first. PGI and ComGI both assume you know these principles.
+
+## PGI: personal insurance
+
+PGI (Personal General Insurance) is 50 questions in 75 minutes. It covers the policies individuals buy: motor (including what's compulsory by law), home and contents, travel, personal accident and domestic helper cover. Expect questions on what each type of motor policy covers and on how under-insurance cuts a home claim.
+
+## ComGI: commercial insurance
+
+ComGI (Commercial General Insurance) is 50 questions in 75 minutes. It covers what businesses buy: fire and business interruption, work injury compensation, marine cargo, liability and professional indemnity, and fidelity guarantee. The traps are usually about which policy covers which loss, and about claims-made versus losses-occurring wording.
+
+## The sums you will meet
+
+- Average (under-insurance): claim × sum insured ÷ value at risk
+- Rateable proportion between two insurers: each pays its share of the total cover
+- Excess: always taken off the claim. Franchise: nothing paid below it, the whole claim paid above it.
+- First-loss cover: paid in full up to the first-loss sum, with no average
+
+The free BCP, PGI and ComGI practice pages each have worked examples of these.
+
+## Packs
+
+- CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
+- SCI BCP Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/bcp
+- SCI PGI Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/pgi
+- SCI ComGI Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/comgi
+
+Free practice questions: https://edge4exams.com/sci-bcp-practice-questions/, https://edge4exams.com/sci-pgi-practice-questions/, https://edge4exams.com/sci-comgi-practice-questions/
+
+## Questions people ask
+
+**Is BCP part of CMFAS?**
+
+No. BCP, PGI and ComGI are SCI's general insurance exams. CMFAS covers the financial advisory and capital markets papers such as RES5, M9 and M8.
+
+**How many questions are in BCP?**
+
+40 multiple-choice questions in 45 minutes, closed book.
+
+**Do I need HI for general insurance?**
+
+HI is the health insurance paper. If you will also sell health products, check with your principal insurer whether it is required.
+
+## Sources
+
+- General Insurance Association of Singapore: Agents' Registration Regulations, Appendix A (Fit and Proper Criteria): https://mail.gia.org.sg/images/resources/For-Agents/GIARR-2025---Appendix-A---Fit--Proper-Criteria.pdf
+- Singapore College of Insurance (exam details and booking): https://www.scicollege.org.sg/
 
 Independent study aid, not affiliated with SCI, IBF or MAS.
 
