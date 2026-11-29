@@ -892,7 +892,7 @@ def practice_faqs(pr):
     f = dict(pr["facts"])
     return [("Are these real " + pr["short"] + " exam questions?", "No. Every question here is original, written for this page in the style of the exam. We never use real or leaked exam questions."),
             ("What is the " + pr["short"] + " exam format?", f"{f.get('Questions', '')} questions, {f.get('Time', '').lower()}, pass mark {f.get('Pass mark', '')}. {pr['facts_note']}"),
-            ("Where can I get a full " + pr["short"] + " mock exam?", "The " + pr["short"] + " pack on this site includes " + pr.get("pack_line", "shortcut notes, a trap list and a full-length original mock, every answer explained") + ".")]
+            (pr.get("cta_q", "Where can I get a full " + pr["short"] + " mock exam?"), "The " + pr["short"] + " pack on this site includes " + pr.get("pack_line", "shortcut notes, a trap list and a full-length original mock, every answer explained") + ".")]
 
 def practice_page(pr):
     url = f"{BASE}/{pr['path']}/"; ex = BY[pr["exam_path"]]
@@ -915,10 +915,11 @@ def practice_page(pr):
                     f'<details><summary>Show answer</summary><p><strong>Answer: {LETTERS[ok]}. {esc(opts[ok])}</strong></p><p>{esc(expl)}</p></details></li>')
     body.append("</ol>")
     prods = [x for x in ex["products"] if x[2] in pr["products"]]
-    body.append(f'<h2>Want the full {esc(pr["short"])} mock?</h2><p class="sub">These {len(pr["questions"])} are a taster. The pack has {esc(pr.get("pack_line", "the full-length original mock, shortcut notes and a trap list, every answer explained"))}.</p>' + cards(prods))
+    body.append(f'<h2>{esc(pr.get("cta_h", "Want the full " + pr["short"] + " mock?"))}</h2><p class="sub">These {len(pr["questions"])} are a taster. The pack has {esc(pr.get("pack_line", "the full-length original mock, shortcut notes and a trap list, every answer explained"))}.</p>' + cards(prods))
     body.append(f'<h2>A simple {esc(pr["short"])} study plan</h2><ol class="steps">' + "".join(f"<li><span>{esc(s)}</span></li>" for s in pr["plan"]) + "</ol>")
     body.append(f"<h2>{esc(pr['short'])} practice: questions people ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs))
-    body.append('<h2>Sources for the rules in these questions</h2><ul class="ticks">' + "".join(f'<li><a href="{u}" rel="nofollow">{esc(t)}</a></li>' for t, u in pr["sources"]) + "</ul>")
+    if pr["sources"]:
+        body.append('<h2>Sources for the rules in these questions</h2><ul class="ticks">' + "".join(f'<li><a href="{u}" rel="nofollow">{esc(t)}</a></li>' for t, u in pr["sources"]) + "</ul>")
     body.append(f'<p class="note" style="margin-top:36px">Independent study aid, not affiliated with SCI, IBF or MAS. Plain-text version: <a href="/{pr["path"]}.md">{pr["path"]}.md</a></p>')
     body.append(foot(False))
     return "\n".join(body)
@@ -930,7 +931,7 @@ def practice_md(pr):
     for n, (stem, opts, ok, expl) in enumerate(pr["questions"], 1):
         L += [f"{n}. {stem}", ""] + [f"   - {LETTERS[i]}. {o}" for i, o in enumerate(opts)] + ["", f"   Answer: {LETTERS[ok]}. {opts[ok]}. {expl}", ""]
     L += ["## Full pack", ""] + [f"- {n} ({pr_}): {g(s)}" for n, pr_, s, i in ex["products"] if s in pr["products"]]
-    L += ["", "## Study plan", ""] + [f"- {s}" for s in pr["plan"]] + ["", "## Sources", ""] + [f"- {t}: {u}" for t, u in pr["sources"]]
+    L += ["", "## Study plan", ""] + [f"- {s}" for s in pr["plan"]] + (["", "## Sources", ""] + [f"- {t}: {u}" for t, u in pr["sources"]] if pr["sources"] else [])
     L += ["", "Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.", "", "## About", "", ABOUT_PRO, ""]
     return "\n".join(L)
 
