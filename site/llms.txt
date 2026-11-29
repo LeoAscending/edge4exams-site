@@ -32,6 +32,7 @@ Each page has a plain Markdown copy (same content as the web page).
 - [CMFAS HI practice questions, free with answers](https://edge4exams.com/cmfas-hi-practice-questions.md)
 - [CMFAS RES1B practice questions, free with answers](https://edge4exams.com/cmfas-res1b-practice-questions.md)
 - [CMFAS CM-EIP practice questions, free with answers](https://edge4exams.com/cmfas-cm-eip-practice-questions.md)
+- [Free CMFAS sample quiz: 10 questions, scored](https://edge4exams.com/cmfas-sample-quiz.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP
 
 ## PSLE (primary school)
 

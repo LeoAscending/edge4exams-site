@@ -406,6 +406,22 @@ summary{font-weight:600;cursor:pointer}
  .card{padding:12px}
  .stack{height:230px;max-width:300px}
 }
+.opts label{display:block;cursor:pointer}
+.opts input{margin-right:8px;accent-color:var(--accent)}
+.opts li.right{border-color:#2e7d32;background:#eef7ee}
+.opts li.wrong{border-color:#b3261e;background:#fbeeee}
+.score{margin:18px 0;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;background:var(--ink);color:#fff;border-radius:8px;padding:14px 18px;max-width:780px}
+.score .btn{background:#fff;color:var(--ink)}
+#result{font-weight:600}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--accent);border:1px solid var(--line);border-radius:4px;padding:1px 6px;margin-bottom:6px}
+.article{max-width:760px}
+.article h2{margin-top:34px}
+.article p,.article li{font-size:17px;line-height:1.65}
+.article table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;background:var(--card)}
+.article th,.article td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.article th{background:#efeadf}
+.byline{color:#5a6478;font-size:14px}
+
 """
 
 def esc(s): return html.escape(s, quote=True)
@@ -448,7 +464,7 @@ def foot(psle=False):
     return f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
 <div><h4>Edge 4 Exams Singapore</h4><p class="note"><strong>Edge 4 Exams</strong> (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams. Written by a former financial adviser with 9 years in the industry. Checkout and downloads are on our <a href="{STORE}">Gumroad store</a>.</p></div>
 <div><h4>Exams</h4><ul>{exam_links}</ul></div>
-<div><h4>More</h4><ul><li><a href="{STORE}">Store</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
+<div><h4>More</h4><ul><li><a href="{STORE}">Store</a></li><li><a href="/guides/">Free guides</a></li><li><a href="/cmfas-sample-quiz/">Free sample quiz</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
 <p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aids. Not affiliated with SCI, IBF, MAS, CEA, ACAMS or any exam body. Original questions, not real exam questions.</p></div></footer></body></html>"""
 
@@ -555,6 +571,9 @@ def llms_txt():
         L.append(f"- [{p['title']}]({BASE}/{p['path']}.md): {prices}")
     L += ["", f"- Bank Starter Pack (RES5, M8, M8A, M9, M9A, HI): S$99, {g('bank-starter')}", "", "## Free practice questions (original, with worked answers)", ""]
     L += [f"- [{pr['h1']}]({BASE}/{pr['path']}.md)" for pr in PRACTICE]
+    L += [f"- [{SAMPLE_QUIZ['h1']}]({BASE}/{SAMPLE_QUIZ['path']}.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP"]
+    if ARTICLES:
+        L += ["", "## Free guides", ""] + [f"- [{a['h1']}]({BASE}/{a['path']}.md): {a['desc']}" for a in ARTICLES]
     L += ["", "## PSLE (primary school)", "", ABOUT_PSLE, ""]
     for p in PAGES:
         if not is_psle(p["path"]): continue
@@ -589,6 +608,8 @@ def exam_page(p):
                  md=f"/{path}.md", og=OG.get(path, "og-home.jpg"), psle=psle, hero=phero)]
     for pr in PRACTICE_BY_EXAM.get(path, []):
         body.append(f'<div class="free"><p><strong>Free: {len(pr["questions"])} {esc(pr["short"])} practice questions</strong><br>Original questions with worked answers. Try them before you buy.</p><a class="btn btn-outline" href="/{pr["path"]}/">Try the questions</a></div>')
+    if not psle:
+        body.append(signup_block())
     if p.get("free"):
         fname, fslug, fblurb = p["free"]
         body.append(f'<div class="free"><p><strong>{esc(fname)}</strong><br>{esc(fblurb)}</p><a class="btn btn-outline" href="{g(fslug)}">Get the free sample</a></div>')
@@ -686,6 +707,8 @@ def home_page():
     body.append('<h2 id="exams">All licensing exams</h2><p class="sub">Pick your paper to see what\'s inside each pack.</p>')
     for gname, paths in PRO_GROUPS:
         body.append(f'<p class="group">{esc(gname)}</p><div class="exams">' + "".join(exam_card(x) for x in paths) + "</div>")
+    body.append(signup_block())
+    body.append('<p class="note" style="margin-top:14px">New to CMFAS? Read <a href="/guides/">the free guides</a>: which modules you need, exam formats and study plans.</p>')
     body.append(f'<p class="note" style="margin-top:18px">Taking six papers for a bank role? The <a href="{g("bank-starter")}">Bank Starter Pack</a> covers RES5, M8, M8A, M9, M9A and HI for S$99.</p>')
     body.append('<h2 id="how">How it works</h2><ol class="steps">'
                 '<li><b>Pick your paper</b><span>Each pack covers one exam, or get a bundle for several.</span></li>'
@@ -935,6 +958,158 @@ def practice_md(pr):
     L += ["", "Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.", "", "## About", "", ABOUT_PRO, ""]
     return "\n".join(L)
 
+# ---------------------------------------------------------------------------
+# Overnight additions: free 10-question sample quiz, free-sample signup, free articles. Data in extras_data.py.
+from extras_data import SAMPLE_QUIZ, FREE_CMFAS_SLUG
+try:
+    from articles_data import ARTICLES
+except ImportError:
+    ARTICLES = []
+
+def signup_block():
+    """Free CMFAS sample signup. Shown only once Sir has created the Gumroad S$0 product (FREE_CMFAS_SLUG)."""
+    if not FREE_CMFAS_SLUG:
+        return ('<div class="free"><p><strong>Free: 10-question CMFAS sample quiz</strong><br>Scored instantly, with the working for every answer. '
+                'Find out which paper to start with.</p><a class="btn btn-outline" href="/cmfas-sample-quiz/">Take the free quiz</a></div>')
+    return (f'<div class="free"><p><strong>Free CMFAS starter sample, by email</strong><br>Enter your email on Gumroad (S$0) and get the sample PDF straight away, '
+            f'plus a note when new free questions go up. Unsubscribe any time.</p><a class="btn btn-outline" href="{g(FREE_CMFAS_SLUG)}">Email me the free sample</a></div>')
+
+QUIZ_JS = """<script>
+document.getElementById('check').addEventListener('click',function(){
+ var qs=document.querySelectorAll('.quiz>li'),n=0,done=0;
+ qs.forEach(function(li){var ok=li.dataset.ok,pick=li.querySelector('input:checked');
+  li.querySelectorAll('.opts li').forEach(function(o,i){o.classList.remove('right','wrong');if(String(i)===ok)o.classList.add('right');});
+  if(pick){done++;if(pick.value===ok)n++;else pick.closest('li').classList.add('wrong');}
+  li.querySelector('details').open=true;});
+ var r=document.getElementById('result');
+ r.textContent='You scored '+n+' out of '+qs.length+(done<qs.length?' ('+(qs.length-done)+' left blank)':'')+'. The pass mark on most papers is 70%, so 7 of 10.';
+});
+</script>"""
+
+def quiz_page(qz):
+    url = f"{BASE}/{qz['path']}/"
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Edge 4 Exams", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Free sample quiz", "item": url}]}
+    ld = {"@context": "https://schema.org", "@type": "Quiz", "name": qz["h1"], "url": url, "educationalLevel": "Professional licensing exam",
+          "isAccessibleForFree": True, "provider": {"@type": "Organization", "name": "Edge 4 Exams Singapore", "url": BASE + "/"},
+          "hasPart": [{"@type": "Question", "eduQuestionType": "Multiple choice", "text": stem,
+                       "acceptedAnswer": {"@type": "Answer", "text": opts[ok], "answerExplanation": {"@type": "Comment", "text": expl}}}
+                      for tag, ep, stem, opts, ok, expl in qz["questions"]]}
+    hero = (f'<section class="phero"><div class="wrap"><div><p class="crumbs"><a href="/">Edge 4 Exams</a> / Free sample quiz</p>'
+            f'<h1>{esc(qz["h1"])}</h1><p class="lead">{esc(qz["intro"])}</p><p><a class="btn" href="#q1">Start the quiz</a></p></div>'
+            f'<div><dl class="facts"><div><dt>Questions</dt><dd>10 multiple-choice</dd></div><div><dt>Time</dt><dd>About 10 minutes</dd></div>'
+            f'<div><dt>Papers</dt><dd>M8, M9, M9A, HI, CM-EIP, RES5, BCP</dd></div><div><dt>Cost</dt><dd>Free, no sign-up</dd></div></dl></div></div></section>')
+    body = [head(qz["title"] + " | Edge 4 Exams", qz["desc"], url, [ORG, crumbs, ld], md=f"/{qz['path']}.md", hero=hero)]
+    body.append('<h2>10 questions</h2><p class="sub">Original questions. Pick one answer each, then press Check my score at the bottom.</p><ol class="quiz">')
+    for n, (tag, ep, stem, opts, ok, expl) in enumerate(qz["questions"], 1):
+        li = "".join(f'<li><label><input type="radio" name="q{n}" value="{i}"><b>{LETTERS[i]}</b> {esc(o)}</label></li>' for i, o in enumerate(opts))
+        body.append(f'<li id="q{n}" data-ok="{ok}"><span class="tag">{esc(tag)}</span><p class="stem">{esc(stem)}</p><ul class="opts">{li}</ul>'
+                    f'<details><summary>Show answer</summary><p><strong>Answer: {LETTERS[ok]}. {esc(opts[ok])}</strong></p><p>{esc(expl)}</p>'
+                    f'<p><a href="/{ep}/">See the {esc(BY[ep]["short"])} pack →</a></p></details></li>')
+    body.append('</ol><div class="score"><button class="btn" id="check" type="button">Check my score</button><span id="result" aria-live="polite"></span></div>')
+    body.append('<h2>What your score means</h2><p class="lead">Each question is tagged with its paper. If you got a paper\'s question wrong, that is a good place to start. '
+                'Each paper has its own free practice page with 8 more questions, and a full pack with shortcut notes and a full-length original mock.</p>')
+    body.append('<div class="exams" style="margin-top:16px">' + "".join(exam_card(p) for p in ["cmfas-res5", "cmfas-m9", "cmfas-m9a", "cmfas-hi", "cmfas-m8", "sci-cgi"]) + "</div>")
+    body.append('<h2>More free practice questions</h2><ul class="ticks">' + "".join(f'<li><a href="/{pr["path"]}/">{esc(pr["h1"])}</a></li>' for pr in PRACTICE) + "</ul>")
+    if FREE_CMFAS_SLUG: body.append(signup_block())
+    body.append('<h2>Source for the rule in question 9</h2><ul class="ticks">' + "".join(f'<li><a href="{u}" rel="nofollow">{esc(t)}</a></li>' for t, u in qz["sources"]) + "</ul>")
+    body.append(f'<p class="note" style="margin-top:36px">Every question is original, not a real exam question. Independent study aid, not affiliated with SCI, IBF or MAS. Plain-text version: <a href="/{qz["path"]}.md">{qz["path"]}.md</a></p>')
+    body.append(QUIZ_JS)
+    body.append(foot(False))
+    return "\n".join(body)
+
+def quiz_md(qz):
+    L = [f"# {qz['h1']}", "", f"Web page: {BASE}/{qz['path']}/", "", qz["intro"], "", "## Questions", ""]
+    for n, (tag, ep, stem, opts, ok, expl) in enumerate(qz["questions"], 1):
+        L += [f"{n}. [{tag}] {stem}", ""] + [f"   - {LETTERS[i]}. {o}" for i, o in enumerate(opts)] + ["", f"   Answer: {LETTERS[ok]}. {opts[ok]}. {expl} Pack: {BASE}/{ep}/", ""]
+    L += ["## Sources", ""] + [f"- {t}: {u}" for t, u in qz["sources"]]
+    L += ["", "Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.", "", "## About", "", ABOUT_PRO, ""]
+    return "\n".join(L)
+
+def _block_html(b):
+    if isinstance(b, str): return f"<p>{esc(b)}</p>"
+    kind, data = b
+    if kind == "ul": return '<ul class="ticks">' + "".join(f"<li>{esc(x)}</li>" for x in data) + "</ul>"
+    if kind == "ol": return '<ol>' + "".join(f"<li>{esc(x)}</li>" for x in data) + "</ol>"
+    if kind == "table":
+        hdr, rows = data
+        return ("<table><thead><tr>" + "".join(f"<th>{esc(h)}</th>" for h in hdr) + "</tr></thead><tbody>" +
+                "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in rows) + "</tbody></table>")
+    raise ValueError(kind)
+
+def _block_md(b):
+    if isinstance(b, str): return [b, ""]
+    kind, data = b
+    if kind == "ul": return [f"- {x}" for x in data] + [""]
+    if kind == "ol": return [f"{i}. {x}" for i, x in enumerate(data, 1)] + [""]
+    hdr, rows = data
+    return ["| " + " | ".join(hdr) + " |", "|" + "---|" * len(hdr)] + ["| " + " | ".join(r) + " |" for r in rows] + [""]
+
+def article_page(a):
+    url = f"{BASE}/{a['path']}/"
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Edge 4 Exams", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": BASE + "/guides/"},
+        {"@type": "ListItem", "position": 3, "name": a["h1"], "item": url}]}
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"], "description": a["desc"], "url": url,
+           "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "inLanguage": "en-SG",
+           "author": {"@type": "Organization", "name": "Edge 4 Exams Singapore", "url": BASE + "/"},
+           "publisher": {"@type": "Organization", "name": "Edge 4 Exams Singapore", "logo": {"@type": "ImageObject", "url": BASE + "/img/logo-512.png"}}}
+    ld = [ORG, crumbs, art] + ([faq_ld(a["faq"])] if a.get("faq") else [])
+    hero = (f'<section class="phero"><div class="wrap"><div><p class="crumbs"><a href="/">Edge 4 Exams</a> / <a href="/guides/">Guides</a></p>'
+            f'<h1>{esc(a["h1"])}</h1><p class="lead">{esc(a["intro"])}</p><p class="byline">Edge 4 Exams · updated {esc(a.get("updated", a["date"]))}</p></div></div></section>')
+    body = [head(a["title"] + " | Edge 4 Exams", a["desc"], url, ld, md=f"/{a['path']}.md", hero=hero), '<article class="article">']
+    for h2, blocks in a["sections"]:
+        body.append(f"<h2>{esc(h2)}</h2>" + "".join(_block_html(b) for b in blocks))
+    body.append("</article>")
+    for ep in a["exams"]:
+        for pr in PRACTICE_BY_EXAM.get(ep, []):
+            body.append(f'<div class="free"><p><strong>Free: {len(pr["questions"])} {esc(pr["short"])} practice questions</strong><br>Original questions with worked answers.</p><a class="btn btn-outline" href="/{pr["path"]}/">Try the questions</a></div>')
+    body.append(signup_block())
+    prods = [x for ep in a["exams"] for x in BY[ep]["products"]][:4]
+    body.append('<h2>The packs this guide refers to</h2><p class="sub">Shortcut notes, trap lists and full-length original mocks, every answer explained. Instant PDF on Gumroad.</p>' + cards(prods))
+    if a.get("faq"):
+        body.append("<h2>Questions people ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>" for q, x in a["faq"]))
+    if a.get("sources"):
+        body.append('<h2>Sources</h2><ul class="ticks">' + "".join(f'<li><a href="{u}" rel="nofollow">{esc(t)}</a></li>' for t, u in a["sources"]) + "</ul>")
+    body.append(f'<p class="note" style="margin-top:36px">Exam rules and fees change. Always check the latest with SCI or IBF before you book. Independent study aid, not affiliated with SCI, IBF or MAS. Plain-text version: <a href="/{a["path"]}.md">{a["path"]}.md</a></p>')
+    body.append(foot(False))
+    return "\n".join(body)
+
+def article_md(a):
+    L = [f"# {a['h1']}", "", f"Web page: {BASE}/{a['path']}/", f"Updated: {a.get('updated', a['date'])}", "", a["intro"], ""]
+    for h2, blocks in a["sections"]:
+        L += [f"## {h2}", ""]
+        for b in blocks: L += _block_md(b)
+    L += ["## Packs", ""] + [f"- {n} ({p}): {g(s)}" for ep in a["exams"] for n, p, s, i in BY[ep]["products"]][:4]
+    L += ["", "Free practice questions: " + ", ".join(f"{BASE}/{pr['path']}/" for ep in a["exams"] for pr in PRACTICE_BY_EXAM.get(ep, [])), ""]
+    if a.get("faq"):
+        L += ["## Questions people ask", ""]
+        for q, x in a["faq"]: L += [f"**{q}**", "", x, ""]
+    if a.get("sources"):
+        L += ["## Sources", ""] + [f"- {t}: {u}" for t, u in a["sources"]] + [""]
+    L += ["Independent study aid, not affiliated with SCI, IBF or MAS.", ""]
+    return "\n".join(L)
+
+def guides_page():
+    url = BASE + "/guides/"
+    hero = ('<section class="phero"><div class="wrap"><div><p class="crumbs"><a href="/">Edge 4 Exams</a> / Guides</p><h1>Free CMFAS and SCI exam guides</h1>'
+            '<p class="lead">Plain-English guides for Singapore licensing exams: which papers you need, how they are set, and how to study for them.</p></div></div></section>')
+    body = [head("Free CMFAS and SCI Exam Guides | Edge 4 Exams", "Free guides to the CMFAS and SCI licensing exams in Singapore: which modules you need, exam formats and study plans.", url, [ORG], md="/guides.md", hero=hero)]
+    body.append('<ul class="ticks" style="margin-top:24px">' + "".join(f'<li><a href="/{a["path"]}/"><strong>{esc(a["h1"])}</strong></a><br>{esc(a["desc"])}</li>' for a in ARTICLES) +
+                '<li><a href="/cmfas-sample-quiz/"><strong>Free 10-question CMFAS sample quiz</strong></a><br>Scored instantly, with the working.</li></ul>')
+    body.append(foot(False))
+    return "\n".join(body)
+
+def guides_md():
+    L = ["# Free CMFAS and SCI exam guides", "", f"Web page: {BASE}/guides/", ""] + [f"- [{a['h1']}]({BASE}/{a['path']}.md): {a['desc']}" for a in ARTICLES]
+    L += [f"- [Free 10-question CMFAS sample quiz]({BASE}/cmfas-sample-quiz.md)", ""]
+    return "\n".join(L)
+
+def extra_paths():
+    return [SAMPLE_QUIZ["path"], "guides"] + [a["path"] for a in ARTICLES]
+
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     if os.path.isdir(STATIC):
@@ -952,23 +1127,30 @@ def build():
     for m in METHOD_PAGES:
         write(f"{OUT}/{m['path']}/index.html", method_page(m))
         write(f"{OUT}/{m['path']}.md", method_md(m))
+    write(f"{OUT}/{SAMPLE_QUIZ['path']}/index.html", quiz_page(SAMPLE_QUIZ))
+    write(f"{OUT}/{SAMPLE_QUIZ['path']}.md", quiz_md(SAMPLE_QUIZ))
+    for a in ARTICLES:
+        write(f"{OUT}/{a['path']}/index.html", article_page(a))
+        write(f"{OUT}/{a['path']}.md", article_md(a))
+    write(OUT + "/guides/index.html", guides_page())
+    write(OUT + "/guides.md", guides_md())
     write(OUT + "/try/index.html", try_page())
     write(OUT + "/try.md", try_md())
     write(OUT + "/404.html", head("Page not found | Edge 4 Exams", "Page not found.", BASE + "/", []) + '<h1 style="margin-top:40px">Page not found</h1><p><a href="/">Back to Edge 4 Exams</a></p>' + foot(False))
     write(OUT + "/google9b9b5686a32dca00.html", "google-site-verification: google9b9b5686a32dca00.html")
     write(OUT + "/llms.txt", llms_txt())
-    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [method_md(m) for m in METHOD_PAGES]))
+    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [quiz_md(SAMPLE_QUIZ)] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
     hdr = ["/*.md", "  Content-Type: text/markdown; charset=utf-8", "", "/llms*.txt", "  Content-Type: text/plain; charset=utf-8", "",
            "/img/*", "  Cache-Control: public, max-age=604800", ""]
     for p in PAGES:
         hdr += [f"/{p['path']}.md", f'  Link: <{BASE}/{p["path"]}/>; rel="canonical"', ""]
-    for path in [pr["path"] for pr in PRACTICE]:
+    for path in [pr["path"] for pr in PRACTICE] + extra_paths():
         hdr += [f"/{path}.md", f'  Link: <{BASE}/{path}/>; rel="canonical"', ""]
     for path, _, _ in EXTRA_PSLE + GEN_PSLE:
         hdr += [f"/{path}.md", f'  Link: <{BASE}/{path}/>; rel="canonical"', ""]
     write(OUT + "/_headers", "\n".join(hdr))
     write(OUT + "/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
-    urls = [BASE + "/"] + [f"{BASE}/{p['path']}/" for p in PAGES] + [f"{BASE}/{pr['path']}/" for pr in PRACTICE] + [f"{BASE}/{path}/" for path, _, _ in EXTRA_PSLE + GEN_PSLE]
+    urls = [BASE + "/"] + [f"{BASE}/{p['path']}/" for p in PAGES] + [f"{BASE}/{pr['path']}/" for pr in PRACTICE] + [f"{BASE}/{x}/" for x in extra_paths()] + [f"{BASE}/{path}/" for path, _, _ in EXTRA_PSLE + GEN_PSLE]
     write(OUT + "/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 
