@@ -997,7 +997,8 @@ def quiz_page(qz):
     ld = {"@context": "https://schema.org", "@type": "Quiz", "name": qz["h1"], "url": url, "educationalLevel": "Professional licensing exam",
           "isAccessibleForFree": True, "provider": {"@type": "Organization", "name": "Edge 4 Exams Singapore", "url": BASE + "/"},
           "hasPart": [{"@type": "Question", "eduQuestionType": "Multiple choice", "text": stem,
-                       "acceptedAnswer": {"@type": "Answer", "text": opts[ok], "answerExplanation": {"@type": "Comment", "text": expl}}}
+                       "suggestedAnswer": [{"@type": "Answer", "text": o, "position": i} for i, o in enumerate(opts) if i != ok],
+                       "acceptedAnswer": {"@type": "Answer", "text": opts[ok], "position": ok, "answerExplanation": {"@type": "Comment", "text": expl}}}
                       for tag, ep, stem, opts, ok, expl in qz["questions"]]}
     hero = (f'<section class="phero"><div class="wrap"><div><p class="crumbs"><a href="/">Edge 4 Exams</a> / Free sample quiz</p>'
             f'<h1>{esc(qz["h1"])}</h1><p class="lead">{esc(qz["intro"])}</p><p><a class="btn" href="#q1">Start the quiz</a></p></div>'
