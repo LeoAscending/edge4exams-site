@@ -50,7 +50,7 @@ A former financial adviser with 9 years in the Singapore industry.
 
 - [SCI BCP, PGI and ComGI Notes and Mock Exams (2026)](https://edge4exams.com/sci-cgi.md)
 - [CAMS Exam Notes and 100-Question Practice Exam (2026)](https://edge4exams.com/cams-exam.md)
-- [CMFAS RES5 Notes and 150-Question Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md)
+- [CMFAS RES5 (formerly M5) Notes and 150-Q Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md)
 
 ## About
 

@@ -1,4 +1,4 @@
-# CMFAS RES1B and CM-EIP exam notes and mock exams (2026)
+# CMFAS RES1B and CM-EIP (formerly M1B and M6) exam notes and mock exams
 
 Web page: https://edge4exams.com/cmfas-res1b-cm-eip/
 
@@ -46,7 +46,7 @@ A former financial adviser with 9 years in the Singapore industry.
 
 ## Other exams
 
-- [CMFAS RES5 Notes and 150-Question Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md)
+- [CMFAS RES5 (formerly M5) Notes and 150-Q Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md)
 - [CMFAS M9 Notes and 100-Question Mock Exam (2026)](https://edge4exams.com/cmfas-m9.md)
 - [CAMS Exam Notes and 100-Question Practice Exam (2026)](https://edge4exams.com/cams-exam.md)
 
