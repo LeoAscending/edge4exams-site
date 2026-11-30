@@ -4,7 +4,7 @@ Scope: individual candidates buying our PDF packs (S$24 to S$59, Bank Starter S$
 Method: public pages only. Every hard number below has a source URL and a date. Anything without an official number is marked **ESTIMATE**, with the method and inputs.
 
 Research limits, stated up front:
-- The SCI website (scicollege.edu.sg), the CEA annual report PDFs (isomer-user-content.by.gov.sg) and the ACAMS Singapore chapter page could not be read. Two of these were blocked by a permission prompt, and later the fetch tool hit its usage limit.
+- The SCI website (scicollege.edu.sg), the CEA annual report PDFs (isomer-user-content.by.gov.sg) and the ACAMS Singapore chapter page could not be read. The SCI site and the CEA PDFs were blocked by a permission prompt, and were still blocked when retried after the usage limit reset. The ACAMS chapter page loaded on the retry but publishes no Singapore member numbers.
 - So SCI exam fees, SCI pass rates, CEA's yearly RES exam statistics and any ACAMS Singapore numbers are **not** in this file.
 - Those three gaps are the first things to re-check by hand: the SCI fee page, CEA Annual Report 2025/26 and 2024/25, and the ACAMS SG chapter.
 
@@ -14,7 +14,7 @@ Research limits, stated up front:
 2. At realistic capture rates, yearly revenue is about **S$14k (1%), S$68k (5%) or S$136k (10%)** across CMFAS + SCI + CEA + CAMS. For CMFAS + SCI alone it is S$11k, S$53k and S$106k.
 3. That means S$1,000,000 takes about **15 years at 5% share** or **7 years at 10% share** on all four markets. With CMFAS + SCI alone it takes 19 years at 5% or 9.5 years at 10%. A 10% share of a niche exam-prep market is a strong result for any single seller, and we are at about 3 sales today.
 4. The biggest pools are RES5 (every new FA-side representative), CM-LIP (M9/M9A), HI, and CEA RES. CEA RES is the best next market because Singapore has 36,816 property agents (1 Jan 2026) and exam seats for up to about 9,000 sittings a year. The general insurance papers (BCP/PGI/ComGI) and CAMS are small pools.
-5. Selling single packs to individuals in Singapore cannot reach S$1M on any reasonable timeline. Getting there needs one or more of three things: B2B or agency licences (tied forces, FA firms, banks, property agencies), new countries (for example Hong Kong's agent and insurance exams), or a higher-value product such as a subscription or question bank.
+5. Selling single packs to individuals in Singapore cannot reach S$1M on any reasonable timeline. Getting there needs more individual buyers or more spend per buyer: new countries (for example Hong Kong's agent and insurance exams), new exams (CACS and others), and a higher-value product such as bundles, a subscription or a question bank. Selling to organisations is off the table under the owner's rule (edgeforexams/CLAUDE.md: "No selling to organisations"), so it is not counted here.
 
 ## 1. What modules exist now (CMFAS changed on 1 April 2024)
 
@@ -203,12 +203,11 @@ Years to a cumulative S$1M, with flat pools and prices:
 
 ## 5. Next markets that add the most
 
-Ranked by realistic size, with numbers where sourced.
+Ranked by realistic size, with numbers where sourced. Only individual buyers count: the owner's rule bans selling to organisations (agencies, firms, bulk licences).
 
-1. **B2B licences to firms that recruit in volume.** These are the same candidates, but you sell once per firm.
-   - CEA (1 Jan 2026): PropNex has 13,945 agents, ERA 8,427 and Huttons 5,760.
-   - There are 12,389 tied insurance reps (LIA, 2025) and 71 licensed FA firms (Insurance Business Asia, 2026).
-   - ESTIMATE: 10 agency or FA-firm licences at S$5k–20k a year = S$50k–200k a year. That is more than 10% of the whole individual market from a handful of deals. The inputs (deal count and price) are assumptions, not sourced.
+1. **CEA RES, already live (S$49 bundle).** This is the largest single addition: a S$270k pool, worth about S$13.5k a year at 5%. Where the buyers are:
+   - Most candidates join a big agency, so recruitment-season content aimed at individual candidates is the lever. Agent counts at 1 Jan 2026 ([CEA](https://www.cea.gov.sg/about-cea/newsroom-publications/industry-statistics/)): PropNex 13,945, ERA 8,427, Huttons 5,760.
+   - This is marketing to individuals, not a sale to the agencies.
 2. **Hong Kong licensing exams.** The insurance exam (IIQE) and the property agent exams (EAA) have large pools, and EAA publishes its exam statistics monthly (eaa.org.hk/Portals/0/Sections/Exam/…). These were not fetched this session, so there are no numbers here. This should be the next research task: an English-speaking market with the same product model.
 3. **IBF CACS (Paper 1 and 2).** The fee is S$1,438.80 per paper (IBF member, online), so candidates are high-stakes and price-insensitive. Pool size was not found. It suits a S$79–99 pack.
 4. **CEA RES exam add-ons** (resit packs, Paper 2 only). With a ~30% historic pass rate, most candidates sit more than once, and each resit is another buying moment. There are three sittings a year (NTUC LHUB, 2025).
