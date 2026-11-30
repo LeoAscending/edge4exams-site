@@ -1,0 +1,128 @@
+[
+ {
+  "key": "7-m8a",
+  "tag": "CMFAS M8A",
+  "fox": "cards",
+  "org": "SCI, IBF or MAS",
+  "q": "You buy a call: strike S$50, premium S$2. At expiry the share is S$51. Profit or loss?",
+  "options": [
+   "S$1 profit",
+   "S$1 loss"
+  ],
+  "ok": 1,
+  "most": "Most people say S$1 profit.",
+  "why": "The option is S$1 in the money, but you paid S$2 for it. Net: S$1 − S$2 = a S$1 loss. A call only breaks even at strike + premium: S$52.",
+  "more_h": "Options traps",
+  "more": [
+   "A put breaks even at strike minus premium.",
+   "The most a call buyer can lose is the premium paid."
+  ],
+  "cta": "8 free M8A questions, with full working.",
+  "page": "cmfas-m8a-practice-questions"
+ },
+ {
+  "key": "8-m9a",
+  "tag": "CMFAS M9A",
+  "fox": "watch",
+  "org": "SCI, IBF or MAS",
+  "q": "Initial margin S$5,000, maintenance margin S$4,000. Losses take your account to S$3,800. How much must you top up?",
+  "options": [
+   "S$1,200",
+   "S$200"
+  ],
+  "ok": 0,
+  "most": "Most people say S$200.",
+  "why": "A margin call tops you back up to the initial margin, not the maintenance margin: S$5,000 − S$3,800 = S$1,200.",
+  "more_h": "Futures traps",
+  "more": [
+   "Futures are marked to market every day, so gains and losses settle daily.",
+   "Between initial and maintenance margin there's no call, even though you're below the initial margin."
+  ],
+  "cta": "8 free M9A questions, with full working.",
+  "page": "cmfas-m9a-practice-questions"
+ },
+ {
+  "key": "9-pgi",
+  "tag": "SCI PGI",
+  "fox": "carhouse",
+  "org": "SCI",
+  "q": "Home contents worth S$100,000 are insured for S$50,000, with average. A S$20,000 theft. What's paid?",
+  "options": [
+   "S$20,000",
+   "S$10,000"
+  ],
+  "ok": 1,
+  "most": "Most people say S$20,000: it's under the sum insured.",
+  "why": "Under average you carry the shortfall yourself: 20,000 × 50,000 ÷ 100,000 = S$10,000. Half insured, half paid.",
+  "more_h": "Home and motor traps",
+  "more": [
+   "An excess comes off every claim; a franchise pays in full once the loss is above it.",
+   "First-loss cover pays up to its limit with no average."
+  ],
+  "cta": "8 free PGI questions, with worked answers.",
+  "page": "sci-pgi-practice-questions"
+ },
+ {
+  "key": "10-comgi",
+  "tag": "SCI ComGI",
+  "fox": "shop",
+  "org": "SCI",
+  "q": "A fire shuts your shop for two months. You have business interruption cover, but no fire policy. Does the BI cover pay?",
+  "options": [
+   "Usually no",
+   "Yes"
+  ],
+  "ok": 0,
+  "most": "Most people say yes: that's what BI is for.",
+  "why": "Most BI policies have a material damage proviso: there must first be a valid insurance claim for the physical damage. No damage cover, usually no BI claim.",
+  "more_h": "Business insurance traps",
+  "more": [
+   "BI pays lost gross profit for the indemnity period only, not for ever.",
+   "Proximate cause decides cover when one event leads to another."
+  ],
+  "cta": "8 free ComGI questions, with worked answers.",
+  "page": "sci-comgi-practice-questions"
+ },
+ {
+  "key": "11-eip",
+  "tag": "CMFAS CM-EIP",
+  "fox": "paper",
+  "org": "SCI, IBF or MAS",
+  "q": "A share trades at S$10. The company makes a 1-for-1 bonus issue. What's the theoretical price after?",
+  "options": [
+   "S$10",
+   "S$5"
+  ],
+  "ok": 1,
+  "most": "Most people say S$10: you got free shares.",
+  "why": "A bonus issue adds shares, not value. Twice the shares, same company: S$10 ÷ 2 = S$5. Your holding is worth the same.",
+  "more_h": "Shares and bonds traps",
+  "more": [
+   "When market interest rates rise, existing bond prices fall.",
+   "A rights issue costs money to take up; a bonus issue doesn't."
+  ],
+  "cta": "8 free CM-EIP questions, with full working.",
+  "page": "cmfas-cm-eip-practice-questions"
+ },
+ {
+  "key": "12-cea",
+  "tag": "CEA RES",
+  "fox": "key",
+  "org": "CEA",
+  "q": "A couple own their flat as joint tenants. The husband's will leaves his share to his brother. He dies. Who gets his share?",
+  "options": [
+   "His wife",
+   "His brother"
+  ],
+  "ok": 0,
+  "most": "Most people say the brother: it's in the will.",
+  "why": "Joint tenants have the right of survivorship: the survivor takes the whole property, and a will can't pass on a joint tenant's share.",
+  "more_h": "Property law traps",
+  "more": [
+   "Tenants in common hold separate shares, which pass under a will.",
+   "A joint tenancy can be severed into a tenancy in common while both are alive."
+  ],
+  "cta": "Free guide to the 2027 RES exam: format, fees, dates and syllabus.",
+  "page": "cea-res-exam-2027-guide"
+ }
+]
