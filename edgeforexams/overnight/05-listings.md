@@ -10,6 +10,9 @@ Every fact below is taken from the live Gumroad listing or the website (whose co
 
 ## A. Fix first (about 30 minutes, biggest trust gain)
 
+**Correction, 30 Nov evening: items 1 and 2 were wrong.** Rechecked on the live pages: m9a, cmlip, res5, hi2 and bcp show only info@edge4exams.com, and the RES5 listing does describe the 150-question mock (110 Part I + 40 Part II) plus 40 practice questions. No action needed on either.
+
+
 | # | Listing | Fix | Why |
 |---|---|---|---|
 | 1 | m9a, cmlip, res5, hi2, bcp | Replace **48hourbuilds@proton.me** with **info@edge4exams.com** in the description and the guarantee fine print | The live pages still show the other business's address (01-diagnosis.md). Brand rule: never use it for Edge 4 Exams. In a refund promise it looks like a scam. |
