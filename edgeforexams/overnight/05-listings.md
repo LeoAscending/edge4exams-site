@@ -1,5 +1,7 @@
 # 05 · Listing upgrades (Gumroad). READY FOR SIR TO APPROVE
 
+**Gumroad only.** Nothing here is for Carousell: new listings and edits there re-trigger its duplicate and counterfeit checks (M9 and M8 were taken down). Existing Carousell listings stay frozen.
+
 Written 30 Nov 2026. Nothing here has been changed on Gumroad. Sir edits the listings himself.
 
 Every fact below is taken from the live Gumroad listing or the website (whose contents mirror the listings). **Rule: if a line doesn't match the file the buyer gets, cut it.** Where the two sources disagree, the item is marked **CHECK** and Sir decides from the actual file.

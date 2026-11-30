@@ -22,6 +22,8 @@ Other gaps were considered and not chosen:
 
 ## The product
 
+- **Where:** Gumroad and the website only. Not Carousell (its duplicate check takes down packs that overlap existing listings).
+
 - **Name:** CMFAS RES5 (formerly M5) Mock Exam Pack: 2 Full 150-Question Mocks
 - **Price:** S$29 on its own. Folded into the RES5 pack (making it "Notes + 3 mocks") at S$49, or into the Life Agent Starter.
 - **Format:** PDF. Each mock has its questions first, then an answer key and an explanation for every option.
