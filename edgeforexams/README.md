@@ -2,7 +2,7 @@
 
 **Read this first, then `CLAUDE.md`, then everything in `docs/`.** This folder lives at `edgeforexams/` in the public `LeoAscending/edge4exams-site` repo, outside `site/`, so it is not deployed to the website. Because the repo is public, never add anything private here (secrets, customer data, paid material, the owner's real name or links to the owner's other accounts). This folder is how a new Claude agent picks up the Edge 4 Exams mission without the earlier chats.
 
-Last updated: 29 Nov 2026
+Last updated: 2 Dec 2026
 
 ## The mission
 Create and sell digital study products on Gumroad and Carousell under the **Edge 4 Exams SG** brand, aiming for **S$1,000,000** in sales. Current focus: cornering the academic market for primary (PSLE) and tertiary/professional (CMFAS, SCI, CEA, CAMS) exams, selling to **individual buyers only**.
@@ -29,6 +29,7 @@ docs/
   brand-and-rules.md       brand, voice, audience, owner's standing decisions
   product-catalog.md       live products, prices, offers, delivery, social schedule
   ideas-workshop.md        parked ideas ("the workshop"), waiting for credits/time
+  pack-rebuild.md          pack-by-pack rebuild to real-exam difficulty: status, question-writing rules
   history/
     site-upgrade-2026-11-25.md   already applied; kept for reference only
 video-generator/           Python (Pillow + ffmpeg) generator for 1080x1920 short videos
@@ -42,7 +43,16 @@ lemon8/
   make_l8.py               helpers for 1080x1440 Lemon8 carousel slides
 ```
 
-## Current state (30 Nov 2026)
+## Current state (2 Dec 2026)
+- **Brand focus (2 Dec 2026, owner leaning):** CMFAS/SCI licensing exams are the main brand. PSLE is a crowded market (MOE, schools, tuition centres, tutors), so keep PSLE to niche, gamified things like Math Island rather than more teaching content. Confirm with the owner before starting new PSLE teaching products.
+- **Pack rebuild (started 29 Nov 2026):** every exam pack is being redone at real-exam difficulty. RES5 (mock, notes, Paper 2 add-on) and RES1B notes are done and live on Gumroad. Status, order and question-writing rules: `docs/pack-rebuild.md`.
+- **New product (2 Dec 2026): CMFAS RES5 Paper 2 Rescue Set,** S$25, https://edge4examsg.gumroad.com/l/res5-paper-2-rescue. Two PDFs (Rescue Set + Paper 2 add-on), for candidates who pass Part I and fail Part II. Gumroad only (no new Carousell listings). Open items: its description has no money-back guarantee line yet (CMFAS packs carry it; ask the owner), and its cover/thumbnail are navy but not in the Ledger "CAMS format" template the other products use; redo them to match.
+- **Rescue sets are the next product idea:** one per module for retakers, built from each rebuilt pack's hardest material.
+- **One-off custom products:** for a single buyer, a hidden Gumroad product capped at 1 sale works well (create, send link, archive after they've downloaded). Archiving takes the product page offline; remind the buyer to use their receipt email or gumroad.com/library.
+- **CPF planner (1 Dec 2026):** added a self-employed mode and a "Tax reliefs" helper tab; new file and description on Gumroad. Details in `docs/product-catalog.md`.
+- **Gumroad checkout:** Gumroad adds 9% GST for Singapore buyers (it is merchant of record; can't be switched off). Code PASS10 = 10% off everything until 11 Dec 2026.
+
+## Earlier state (30 Nov 2026)
 - **Social automation (30 Nov 2026): Buffer** (free plan, account edge4exams@proton.me) is connected to Instagram @edge4exams (Business) and TikTok @edge4exams. Free plan limits: 3 channels and 10 scheduled posts per channel at a time. Lemon8 isn't supported, so it stays manual. Fox carousels are scheduled at 8:30pm SGT: batch 1 (CGI, M8, M9, HI, RES5, RES1B) on TikTok via TikTok Studio to 5 Dec and on Instagram via Buffer 1 to 6 Dec; batch 2 (M8A, M9A, PGI, ComGI, CM-EIP, CEA RES) on TikTok via Buffer 7 to 12 Dec and on Instagram via Buffer 7 to 10 Dec. Instagram 11 and 12 Dec are added on 2 Dec, when the queue has room. Images are served from the site: `static/social/fox/` (batch 1, 1080x1350) and `static/social/fox2/ig|tt/` (batch 2), because `build_site.py` wipes `site/`. Post data and the generator are in `edgeforexams/lemon8/fox/` (batch2/, captions.md). New fox poses come from ChatGPT: always check their colours in code. They drift to grey-black ink and an electric blue, and get corrected to navy ink `#13233f` and blue ≈ `#2d4987`.
 - **Search Console (30 Nov 2026):** all 7 guides, /guides/ and /cmfas-sample-quiz/ are indexed or requested. The quiz's Practice Problems structured data was fixed (suggestedAnswer, PR #30) and passes the live test.
 - **Overnight run (30 Nov 2026), branch `overnight-edge4exams`:** research and plans are in `edgeforexams/overnight/` (01 diagnosis: traffic is the bottleneck; 02 market sizing: S$1M is not reachable from Singapore packs alone; 03 SEO plan; 04 outreach drafts; 05 listing upgrades; 06 RES5 mock-pack proposal; DECISIONS.md). Site additions: `/cmfas-sample-quiz/` (free 10-question quiz), `/guides/` with 7 articles (`articles_data.py`), old module names in titles, and a free-sample signup that stays off until `FREE_CMFAS_SLUG` in `extras_data.py` is set to a Gumroad S$0 product. (Corrected 30 Nov evening: the audit's claims that m9a, cmlip, res5, hi2 and bcp still showed 48hourbuilds@proton.me, and that the RES5 listing had no mock, were wrong. Rechecked live: all five show only info@edge4exams.com, and RES5 lists the 150-question mock, 110 Part I + 40 Part II.)
@@ -61,6 +71,7 @@ lemon8/
 - **Blocked until milestones:** Gumroad email workflow "Free PSLE sample follow-up" (3 emails, day 0/3/6) needs US$100 total earnings + one payout to publish. Gumroad Discover needs one sale + a risk review.
 
 ## Suggested next steps
+0. **Pack rebuild:** next is CM-CIS (M8 + M8A), then the SCI CGI bundle; also harden RES5 Part I and rebuild the RES1B mock. See `docs/pack-rebuild.md`.
 1. **Owner decision needed:** switch the IG/TikTok/Lemon8 bio link from Math Island to https://edge4exams.com/try/ (which links to Math Island too)? Until then, videos should not say "link in bio" for the PSLE-level pages; the page can be shared directly instead.
 2. Add the next PSLE-level page as each method video goes out (Before-After: Constant Total for video 01, Constant Difference for video 03), each with its own bar-model SVG.
 3. Keep pairing method videos with Math Island gameplay posts; follow the posting times in `docs/brand-and-rules.md`.
