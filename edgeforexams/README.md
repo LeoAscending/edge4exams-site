@@ -43,6 +43,16 @@ lemon8/
   make_l8.py               helpers for 1080x1440 Lemon8 carousel slides
 ```
 
+## Status check (3 Dec 2026, 12:00)
+- **Site:** PRs #28 to #34 are all merged; the last deploy succeeded; the required files are in `site/`; the sitemap has 35 URLs; running `build_site.py` on `main` gives no diff. Live: /guides/ (7 guides plus the quiz), /cmfas-sample-quiz/ and llms.txt (7 guides, 11 practice pages plus the quiz).
+- **Social (Buffer):** Instagram 1 and 2 Dec sent, no errors. Queued with no errors: Instagram 3 to 12 Dec (10 posts, so the free plan's 10-per-channel limit is reached) and TikTok 7 to 12 Dec via Buffer. TikTok 30 Nov to 5 Dec went through TikTok Studio, which was not rechecked today. Instagram runs one day behind TikTok until 6 Dec (owner's choice: leave it). Every slot runs out after 12 Dec, so batch 3 is needed before then.
+- **Scheduled check-in:** 7 Dec, 9pm SGT: are the hashtags on the first Buffer-posted TikTok real tags? (In TikTok Studio, typed or pasted hashtags stay plain text.) If not, fix the 8 to 12 Dec TikTok posts.
+- **Open items:**
+  1. The website doesn't mention the new **RES5 Paper 2 Rescue Set** (S$25). Add it to the RES5 page products and `LABELS` once its guarantee line and Ledger cover are settled (see above).
+  2. The **free CMFAS Starter Sample** Gumroad product (S$0) doesn't exist yet. The PDF is ready at `edgeforexams/overnight/free-sample/`. When it's created, set `FREE_CMFAS_SLUG` in `extras_data.py` and rebuild to switch the signup slots on.
+  3. **Outreach drafts** (`overnight/04-outreach-plan.md`) aren't posted yet; Sir posts them himself.
+  4. **Lemon8** stays manual (Buffer doesn't support it).
+
 ## Current state (2 Dec 2026)
 - **Brand focus (2 Dec 2026, owner leaning):** CMFAS/SCI licensing exams are the main brand. PSLE is a crowded market (MOE, schools, tuition centres, tutors), so keep PSLE to niche, gamified things like Math Island rather than more teaching content. Confirm with the owner before starting new PSLE teaching products.
 - **Pack rebuild (started 29 Nov 2026):** every exam pack is being redone at real-exam difficulty. RES5 (mock, notes, Paper 2 add-on) and RES1B notes are done and live on Gumroad. Status, order and question-writing rules: `docs/pack-rebuild.md`.
