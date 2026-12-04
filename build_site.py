@@ -1143,7 +1143,7 @@ FIND_RESULTS = {
 FIND_FLOW = {
     "start": ("Hi! Which exam are you preparing for?", [
         ("RES5", "res5-try"), ("M8 / M8A", "cis"), ("M9 / M9A", "lip"), ("HI", "hi"), ("RES1B / CM-EIP", "=trading"),
-        ("SCI BCP / PGI / ComGI", "sci"), ("CEA RES", "cea"), ("CAMS", "=cams"), ("Several CMFAS papers", "multi")]),
+        ("SCI BCP / PGI / ComGI", "sci"), ("CEA RES", "cea"), ("CAMS", "=cams"), ("Several CMFAS papers", "multi"), ("My exam isn't here", "!ask")]),
     "res5-try": ("Is this your first attempt, or a retake?", [("First attempt", "=res5"), ("Retake", "res5-fail")]),
     "res5-fail": ("Which part didn't you pass?", [("Only Part II", "=res5-paper-2-rescue"), ("Part I, or both", "=res5")]),
     "cis": ("Which papers do you need?", [("M8 only", "=m8"), ("M8A only", "=m8a"), ("Both (CM-CIS)", "=cmcis")]),
@@ -1153,6 +1153,10 @@ FIND_FLOW = {
     "cea": ("Which paper?", [("Paper 1", "=res-p1"), ("Paper 2", "=res-p2"), ("Both", "=res-cea")]),
     "multi": ("Are you taking all six: RES5, M8, M8A, M9, M9A and HI?", [("Yes, all six", "=bank-starter"), ("No, some of them", "start")]),
 }
+FIND_TYPED = {"res5": "res5-try", "m5": "res5-try", "m8": "cis", "m8a": "cis", "cmcis": "cis", "m9": "lip", "m9a": "lip", "cmlip": "lip",
+              "hi": "hi", "healthinsurance": "hi", "res1b": "=trading", "cmeip": "=trading", "eip": "=trading", "m6": "=trading",
+              "bcp": "sci", "pgi": "sci", "comgi": "sci", "cgi": "sci", "sci": "sci", "cea": "cea", "res": "cea", "ceares": "cea",
+              "cams": "=cams", "aml": "=cams", "bank": "multi", "bankstarter": "multi"}
 FIND_CSS = """<style>
 .chat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;max-width:720px;box-shadow:var(--shadow);margin:18px 0 8px}
 .msg{max-width:85%;padding:10px 14px;border-radius:14px;margin:8px 0;line-height:1.45}
@@ -1165,6 +1169,7 @@ FIND_CSS = """<style>
 .rec h3{margin:0 0 4px;font-size:20px}.rec .price{font-weight:700;margin:0 0 6px}
 .rec .row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:10px}
 .restart{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:14px Inter,system-ui,sans-serif;padding:0;margin-top:6px}
+.ask{display:flex;gap:8px;margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.ask input{flex:1;min-width:0;font:15px Inter,system-ui,sans-serif;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}.ask input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
 .guide td,.guide th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.guide{border-collapse:collapse;width:100%;max-width:900px;font-size:15px}
 </style>"""
 
@@ -1174,20 +1179,22 @@ def _find_paths():
     def walk(node, trail, seen):
         q, opts = FIND_FLOW[node]
         for label, nxt in opts:
+            if nxt.startswith("!"): continue
             if nxt.startswith("="): out.append((trail + [label], nxt[1:]))
             elif nxt not in seen: walk(nxt, trail + [label], seen | {nxt})
     walk("start", [], {"start"})
     return out
 
 def finder_page():
-    data = {"flow": FIND_FLOW, "res": {k: {"name": n, "price": p, "page": pg, "why": w, "buy": g(k)} for k, (n, p, pg, w) in FIND_RESULTS.items()}}
+    data = {"typed": FIND_TYPED, "flow": FIND_FLOW, "res": {k: {"name": n, "price": p, "page": pg, "why": w, "buy": g(k)} for k, (n, p, pg, w) in FIND_RESULTS.items()}}
     rows = "".join(f'<tr><td>{esc(" → ".join(t))}</td><td><a href="{g(k)}">{esc(FIND_RESULTS[k][0])}</a> · {FIND_RESULTS[k][1]}</td></tr>' for t, k in _find_paths())
     desc = "Not sure which CMFAS, SCI, CEA or CAMS pack you need? Answer two quick questions and get the right study pack, with a direct Gumroad link."
     body = [head("Find my pack | Edge 4 Exams Singapore", desc, BASE + "/find/", [ORG], md="/find.md")]
     body.append(FIND_CSS + '<h1 style="margin-top:36px">Find my pack</h1><p class="lead">Tell us which exam you\'re taking, and whether it\'s a first attempt or a retake. We\'ll point you to the right pack.</p>'
-                '<div class="chat" id="chat" aria-live="polite"><noscript><p>The quick guide below lists every answer.</p></noscript></div>')
+                '<div class="chat"><div id="chat" aria-live="polite"><noscript><p>The quick guide below lists every answer.</p></noscript></div>'
+                '<form class="ask" id="ask"><label class="sr" for="askq">Type your exam or question</label><input id="askq" autocomplete="off" placeholder="Don\'t see your exam? Type what you need…"><button class="btn" type="submit">Send</button></form></div>')
     body.append(f'<h2 id="guide">Quick guide</h2><p class="sub">Every answer the chat can give, in one table.</p><table class="guide"><tr><th>Your situation</th><th>Pack</th></tr>{rows}</table>')
-    body.append('<p class="note" style="margin-top:18px">Still unsure? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a> with your exam and we\'ll reply.</p>')
+    body.append('<p class="note" style="margin-top:18px">Don\'t see your exam, or still unsure? Type it in the box above, or email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a> with your exam and we\'ll reply.</p>')
     body.append(f'<script type="application/json" id="find-data">{json.dumps(data, ensure_ascii=False)}</script>' + FIND_JS)
     body.append(foot(False))
     return "\n".join(body)
@@ -1197,7 +1204,7 @@ def finder_md():
     for t, k in _find_paths():
         n, p, pg, w = FIND_RESULTS[k]
         L.append(f"- {' → '.join(t)}: [{n}]({g(k)}), {p}. {w}")
-    L += ["", f"Web page: {BASE}/find/"]
+    L += ["", "Don't see your exam? Email info@edge4exams.com and tell us what you need.", "", f"Web page: {BASE}/find/"]
     return "\n".join(L)
 
 FIND_JS = """<script>
@@ -1205,10 +1212,12 @@ FIND_JS = """<script>
 var D=JSON.parse(document.getElementById('find-data').textContent),box=document.getElementById('chat');
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
 function say(t,who){box.appendChild(el('div','msg '+(who||'bot'),t))}
+function mail(t){var NL=String.fromCharCode(10),a=el('a','btn','Email us');a.href='mailto:info@edge4exams.com?subject='+encodeURIComponent('Exam pack request')+'&body='+encodeURIComponent((t?'Looking for: '+t+NL+NL:'')+'Exam / paper:'+NL+'Exam date:'+NL);var d=el('div','row');d.style.margin='6px 0 10px';d.appendChild(a);box.appendChild(d)}
+function go(n){if(n==='!ask'){say("Tell us which exam you need in the box below, and tap Send. We'll pass it to our email so you can send it to us.");document.getElementById('askq').focus();return}
+  if(n.charAt(0)==='=')show(n.slice(1));else ask(n)}
 function ask(node){
   var n=D.flow[node];say(n[0]);var c=el('div','chips');
-  n[1].forEach(function(o){var b=el('button',null,o[0]);b.type='button';b.onclick=function(){c.remove();say(o[0],'me');
-    if(o[1].charAt(0)==='=')show(o[1].slice(1));else ask(o[1]);};c.appendChild(b)});
+  n[1].forEach(function(o){var b=el('button',null,o[0]);b.type='button';b.onclick=function(){c.remove();say(o[0],'me');go(o[1]);};c.appendChild(b)});
   box.appendChild(c);
 }
 function show(k){
@@ -1220,6 +1229,12 @@ function show(k){
   var again=el('button','restart','Start over');again.type='button';again.onclick=function(){box.innerHTML='';ask('start')};box.appendChild(again);
 }
 box.innerHTML='';ask('start');
+document.getElementById('ask').onsubmit=function(e){e.preventDefault();var i=document.getElementById('askq'),t=i.value.trim();if(!t)return;i.value='';
+  box.querySelectorAll('.chips').forEach(function(c){c.remove()});say(t,'me');
+  var k=t.toLowerCase().replace(/[^a-z0-9]/g,''),hit=D.typed[k];
+  if(!hit){for(var w in D.typed){if(new RegExp('(^|[^a-z0-9])'+w+'([^a-z0-9]|$)').test(t.toLowerCase().replace(/[-\\s]+/g,function(m){return m.indexOf('-')>-1?'':' '}))){hit=D.typed[w];break}}}
+  if(hit){go(hit)}else{say("We don't have a pack for that yet, but tell us! Tap the button to send this to us by email, and we'll reply.");mail(t)}
+  box.scrollTop=box.scrollHeight;};
 })();
 </script>"""
 
