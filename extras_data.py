@@ -4,9 +4,9 @@ Rules (see CLAUDE.md): every question original, every calculation checked in cod
 no "guaranteed pass", every rule-based claim backed by a public source in `sources`.
 """
 
-# Gumroad slug of the free CMFAS sample (S$0+). It does NOT exist yet: Sir creates it on Gumroad (see
+# Gumroad slug of the free CMFAS sample (S$0+). Live since 4 Dec 2026 (product id xwpcpz). (Earlier note: see
 # edgeforexams/overnight/05-listings.md). While this is None the site shows no signup button, so no link breaks.
-FREE_CMFAS_SLUG = None
+FREE_CMFAS_SLUG = "free-cmfas-starter-sample"
 
 SAMPLE_QUIZ = dict(
     path="cmfas-sample-quiz",
