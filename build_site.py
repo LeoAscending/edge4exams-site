@@ -452,7 +452,7 @@ def head(title, desc, canonical, jsonld, md=None, og="og-home.jpg", psle=False, 
 <link rel="stylesheet" href="/style.css">{ld}</head><body{' class="psle"' if psle else ''}>
 <header class="site-head"><div class="wrap"><a class="brand" href="{'/psle-math/' if psle else '/'}">{MARK_SVG}Edge 4 Exams{chip}</a><nav>{nav}</nav></div></header>{hero}<main>"""
 
-def foot(psle=False):
+def foot(psle=False, chat=True):
     if psle:
         return f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
 <div><h4>Edge 4 Exams · PSLE</h4><p class="note">Clear, worked methods for PSLE Math, drawn as bar models and diagrams. Checkout and instant PDF download on Gumroad.</p></div>
@@ -462,7 +462,8 @@ def foot(psle=False):
 <p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aid. Not affiliated with MOE or SEAB. Original questions, not real exam questions.</p></div></footer></body></html>"""
     exam_links = "".join(f'<li><a href="/{p}/">{esc(BY[p]["short"])}</a></li>' for _, ps in PRO_GROUPS for p in ps)
-    return f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
+    w = widget() if chat else ""
+    return w + f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
 <div><h4>Edge 4 Exams Singapore</h4><p class="note"><strong>Edge 4 Exams</strong> (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams. Written by a former financial adviser with 9 years in the industry. Checkout and downloads are on our <a href="{STORE}">Gumroad store</a>.</p></div>
 <div><h4>Exams</h4><ul>{exam_links}</ul></div>
 <div><h4>More</h4><ul><li><a href="{STORE}">Store</a></li><li><a href="/guides/">Free guides</a></li><li><a href="/cmfas-sample-quiz/">Free sample quiz</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
@@ -1196,7 +1197,7 @@ def finder_page():
     body.append(f'<h2 id="guide">Quick guide</h2><p class="sub">Every answer the chat can give, in one table.</p><table class="guide"><tr><th>Your situation</th><th>Pack</th></tr>{rows}</table>')
     body.append('<p class="note" style="margin-top:18px">Don\'t see your exam, or still unsure? Type it in the box above, or email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a> with your exam and we\'ll reply.</p>')
     body.append(f'<script type="application/json" id="find-data">{json.dumps(data, ensure_ascii=False)}</script>' + FIND_JS)
-    body.append(foot(False))
+    body.append(foot(False, chat=False))
     return "\n".join(body)
 
 def finder_md():
@@ -1207,18 +1208,17 @@ def finder_md():
     L += ["", "Don't see your exam? Email info@edge4exams.com and tell us what you need.", "", f"Web page: {BASE}/find/"]
     return "\n".join(L)
 
-FIND_JS = """<script>
-(function(){
-var D=JSON.parse(document.getElementById('find-data').textContent),box=document.getElementById('chat');
+FIND_CORE = """function E4F(D,box,form,inp){
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
-function say(t,who){box.appendChild(el('div','msg '+(who||'bot'),t))}
+function down(){box.scrollTop=box.scrollHeight}
+function say(t,who){box.appendChild(el('div','msg '+(who||'bot'),t));down()}
 function mail(t){var NL=String.fromCharCode(10),a=el('a','btn','Email us');a.href='mailto:info@edge4exams.com?subject='+encodeURIComponent('Exam pack request')+'&body='+encodeURIComponent((t?'Looking for: '+t+NL+NL:'')+'Exam / paper:'+NL+'Exam date:'+NL);var d=el('div','row');d.style.margin='6px 0 10px';d.appendChild(a);box.appendChild(d)}
-function go(n){if(n==='!ask'){say("Tell us which exam you need in the box below, and tap Send. We'll pass it to our email so you can send it to us.");document.getElementById('askq').focus();return}
+function go(n){if(n==='!ask'){say("Tell us which exam you need in the box below, and tap Send. We'll pass it to our email so you can send it to us.");inp.focus();return}
   if(n.charAt(0)==='=')show(n.slice(1));else ask(n)}
 function ask(node){
   var n=D.flow[node];say(n[0]);var c=el('div','chips');
   n[1].forEach(function(o){var b=el('button',null,o[0]);b.type='button';b.onclick=function(){c.remove();say(o[0],'me');go(o[1]);};c.appendChild(b)});
-  box.appendChild(c);
+  box.appendChild(c);down();
 }
 function show(k){
   var r=D.res[k];say('This is the one for you:');
@@ -1226,17 +1226,48 @@ function show(k){
   var row=el('div','row'),a=el('a','btn','Get it on Gumroad · '+r.price);a.href=r.buy;row.appendChild(a);
   if(r.page){var s=el('a',null,'See what\\'s inside');s.href='/'+r.page+'/';row.appendChild(s)}
   d.appendChild(row);box.appendChild(d);
-  var again=el('button','restart','Start over');again.type='button';again.onclick=function(){box.innerHTML='';ask('start')};box.appendChild(again);
+  box.querySelectorAll('.restart').forEach(function(x){x.remove()});var again=el('button','restart','Start over');again.type='button';again.onclick=function(){box.innerHTML='';ask('start')};box.appendChild(again);down();
 }
 box.innerHTML='';ask('start');
-document.getElementById('ask').onsubmit=function(e){e.preventDefault();var i=document.getElementById('askq'),t=i.value.trim();if(!t)return;i.value='';
+form.onsubmit=function(e){e.preventDefault();var i=inp,t=i.value.trim();if(!t)return;i.value='';
   box.querySelectorAll('.chips').forEach(function(c){c.remove()});say(t,'me');
   var k=t.toLowerCase().replace(/[^a-z0-9]/g,''),hit=D.typed[k];
   if(!hit){for(var w in D.typed){if(new RegExp('(^|[^a-z0-9])'+w+'([^a-z0-9]|$)').test(t.toLowerCase().replace(/[-\\s]+/g,function(m){return m.indexOf('-')>-1?'':' '}))){hit=D.typed[w];break}}}
   if(hit){go(hit)}else{say("We don't have a pack for that yet, but tell us! Tap the button to send this to us by email, and we'll reply.");mail(t)}
   box.scrollTop=box.scrollHeight;};
-})();
-</script>"""
+}
+"""
+FIND_JS = ("<script>" + FIND_CORE + "E4F(JSON.parse(document.getElementById('find-data').textContent),document.getElementById('chat'),document.getElementById('ask'),document.getElementById('askq'));</script>")
+
+WIDGET_CSS = """<style>
+.e4w-btn{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:13px 18px;font:700 15px Inter,system-ui,sans-serif;box-shadow:0 8px 24px rgba(19,35,63,.28);cursor:pointer}
+.e4w-btn:hover{background:var(--accent)}
+.e4w-btn svg{width:20px;height:20px}
+.e4w-panel{position:fixed;right:18px;bottom:84px;z-index:51;width:370px;max-width:calc(100vw - 24px);height:min(560px,calc(100vh - 110px));background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 50px rgba(19,35,63,.25);display:flex;flex-direction:column;overflow:hidden}
+.e4w-panel[hidden]{display:none}
+.e4w-top{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:var(--ink);color:#fff;font-weight:700}
+.e4w-top small{display:block;font-weight:400;opacity:.8;font-size:12px}
+.e4w-x{background:none;border:0;color:#fff;font-size:26px;line-height:1;cursor:pointer;padding:0 4px}
+.e4w-body{flex:1;overflow-y:auto;padding:12px 14px}
+.e4w-panel .ask{margin:0;padding:10px 12px;border-top:1px solid var(--line)}
+.e4w-panel .rec h3{font-size:17px}
+@media (max-width:520px){.e4w-panel{right:12px;left:12px;width:auto;bottom:78px;height:calc(100vh - 100px)}.e4w-btn{right:12px;bottom:12px}}
+</style>"""
+
+def widget():
+    """Floating chat bubble (bottom right) on licensing pages. Same flow as /find/; opens on tap."""
+    data = {"typed": FIND_TYPED, "flow": FIND_FLOW, "res": {k: {"name": n, "price": p, "page": pg, "why": w, "buy": g(k)} for k, (n, p, pg, w) in FIND_RESULTS.items()}}
+    return (FIND_CSS + WIDGET_CSS +
+            '<button class="e4w-btn" id="e4w-open" type="button" aria-expanded="false" aria-controls="e4w"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Find my pack</button>'
+            '<div class="e4w-panel" id="e4w" role="dialog" aria-label="Find my pack" hidden><div class="e4w-top"><div>Find my pack<small>Tap an answer or type your exam</small></div><button class="e4w-x" id="e4w-x" type="button" aria-label="Close">×</button></div>'
+            '<div class="e4w-body" id="e4w-chat" aria-live="polite"></div>'
+            '<form class="ask" id="e4w-ask"><label class="sr" for="e4w-q">Type your exam or question</label><input id="e4w-q" autocomplete="off" placeholder="Don\'t see your exam? Type here…"><button class="btn" type="submit">Send</button></form></div>'
+            f'<script type="application/json" id="e4w-data">{json.dumps(data, ensure_ascii=False)}</script>'
+            "<script>" + FIND_CORE + """(function(){var b=document.getElementById('e4w-open'),p=document.getElementById('e4w'),started=false;
+function open(v){p.hidden=!v;b.setAttribute('aria-expanded',v);if(v&&!started){started=true;E4F(JSON.parse(document.getElementById('e4w-data').textContent),document.getElementById('e4w-chat'),document.getElementById('e4w-ask'),document.getElementById('e4w-q'))}}
+b.onclick=function(){open(p.hidden)};document.getElementById('e4w-x').onclick=function(){open(false)};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')open(false)});})();</script>""")
+
 
 def extra_paths():
     return [SAMPLE_QUIZ["path"], "guides", "find"] + [a["path"] for a in ARTICLES]
