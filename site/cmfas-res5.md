@@ -8,6 +8,7 @@ RES5 (Rules and Regulations for Financial Advisory Services) is one of the tough
 
 - **CMFAS RES5 Exam Notes and Mock**: S$39, instant PDF. Buy: https://edge4examsg.gumroad.com/l/res5
 - **RES5 Paper 2 Rescue Set (for Part II retakers)**: S$25, instant PDF. Buy: https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
+- **New Adviser Complete Set: RES5 + M9 + M9A + HI**: S$79, instant PDF. Buy: https://edge4examsg.gumroad.com/l/newadviser
 
 ## What's in the pack
 
