@@ -7,6 +7,7 @@ RES5 (Rules and Regulations for Financial Advisory Services) is one of the tough
 ## Packs and prices
 
 - **CMFAS RES5 Exam Notes and Mock**: S$39, instant PDF. Buy: https://edge4examsg.gumroad.com/l/res5
+- **RES5 Paper 2 Rescue Set (for Part II retakers)**: S$25, instant PDF. Buy: https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 
 ## What's in the pack
 
@@ -33,6 +34,10 @@ You need 75% on Part I and 80% on Part II, both in the same sitting.
 **Do I need a calculator for RES5?**
 
 No. RES5 has no calculation questions.
+
+**I passed Part I but failed Part II. What should I get?**
+
+The RES5 Paper 2 Rescue Set (S$25): a method for the "BEST action" questions, notes on all 14 Paper 2 chapters, a Part I refresher and 50 practice questions. Part I has to be passed again in the same sitting, so revise it too.
 
 **Are these real exam questions?**
 

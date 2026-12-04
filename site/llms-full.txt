@@ -10,7 +10,7 @@ Each page has a plain Markdown copy (same content as the web page).
 - [CMFAS M8A Notes and 50-Question Mock Exam (2026)](https://edge4exams.com/cmfas-m8a.md): CMFAS M8A Complete Pack S$29, CM-CIS Bundle: M8 + M8A S$49
 - [CMFAS M9 Notes and 100-Question Mock Exam (2026)](https://edge4exams.com/cmfas-m9.md): CMFAS M9 Complete Pack S$34, CM-LIP Bundle: M9 + M9A S$45
 - [CMFAS M9A Notes and 50-Question Mock Exam (2026)](https://edge4exams.com/cmfas-m9a.md): CMFAS M9A Complete Pack S$24, CM-LIP Bundle: M9 + M9A S$45
-- [CMFAS RES5 (formerly M5) Notes and 150-Q Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md): CMFAS RES5 Exam Notes and Mock S$39
+- [CMFAS RES5 (formerly M5) Notes and 150-Q Mock Exam (2026)](https://edge4exams.com/cmfas-res5.md): CMFAS RES5 Exam Notes and Mock S$39, RES5 Paper 2 Rescue Set (for Part II retakers) S$25
 - [CMFAS HI Health Insurance Exam Notes and Questions (2026)](https://edge4exams.com/cmfas-hi.md): HI Complete Bundle: Parts 1 and 2 + Trap List S$25, HI Exam Notes Part 1 S$16, HI Exam Notes Part 2 S$16, HI Exam Trap List S$8
 - [CMFAS RES1B and CM-EIP (formerly M1B, M6) Notes and Mocks](https://edge4exams.com/cmfas-res1b-cm-eip.md): Trading Licence Bundle: RES1B + CM-EIP S$59
 - [SCI BCP, PGI and ComGI Notes and Mock Exams (2026)](https://edge4exams.com/sci-cgi.md): CGI Complete Bundle: BCP + PGI + ComGI S$59, SCI BCP Notes + 50-Question Mock S$24, SCI PGI Notes + 50-Question Mock S$24, SCI ComGI Notes + 50-Question Mock S$24
@@ -33,6 +33,10 @@ Each page has a plain Markdown copy (same content as the web page).
 - [CMFAS RES1B practice questions, free with answers](https://edge4exams.com/cmfas-res1b-practice-questions.md)
 - [CMFAS CM-EIP practice questions, free with answers](https://edge4exams.com/cmfas-cm-eip-practice-questions.md)
 - [Free CMFAS sample quiz: 10 questions, scored](https://edge4exams.com/cmfas-sample-quiz.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP
+
+## Find the right pack
+
+- [Find my pack](https://edge4exams.com/find.md): which pack to buy for each exam, first attempt or retake
 
 ## Free guides
 
@@ -374,6 +378,7 @@ RES5 (Rules and Regulations for Financial Advisory Services) is one of the tough
 ## Packs and prices
 
 - **CMFAS RES5 Exam Notes and Mock**: S$39, instant PDF. Buy: https://edge4examsg.gumroad.com/l/res5
+- **RES5 Paper 2 Rescue Set (for Part II retakers)**: S$25, instant PDF. Buy: https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 
 ## What's in the pack
 
@@ -400,6 +405,10 @@ You need 75% on Part I and 80% on Part II, both in the same sitting.
 **Do I need a calculator for RES5?**
 
 No. RES5 has no calculation questions.
+
+**I passed Part I but failed Part II. What should I get?**
+
+The RES5 Paper 2 Rescue Set (S$25): a method for the "BEST action" questions, notes on all 14 Paper 2 chapters, a Part I refresher and 50 practice questions. Part I has to be passed again in the same sitting, so revise it too.
 
 **Are these real exam questions?**
 
@@ -2078,6 +2087,36 @@ Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists a
 
 ---
 
+# Find my pack
+
+Which Edge 4 Exams pack to buy for each exam. Every pack is an instant PDF download on Gumroad.
+
+- RES5 → First attempt: [CMFAS RES5 Exam Notes and Mock](https://edge4examsg.gumroad.com/l/res5), S$39. 21 pages of notes, a trap list and a full 150-question mock (110 Part I + 40 Part II), every answer explained.
+- RES5 → Retake → Only Part II: [RES5 Paper 2 Rescue Set](https://edge4examsg.gumroad.com/l/res5-paper-2-rescue), S$25. For candidates who keep failing Part II: a method for the "BEST action" questions, notes on all 14 Paper 2 chapters, a Part I refresher and 50 practice questions.
+- RES5 → Retake → Part I, or both: [CMFAS RES5 Exam Notes and Mock](https://edge4examsg.gumroad.com/l/res5), S$39. 21 pages of notes, a trap list and a full 150-question mock (110 Part I + 40 Part II), every answer explained.
+- M8 / M8A → M8 only: [CMFAS M8 Complete Pack](https://edge4examsg.gumroad.com/l/m8), S$34. Shortcut notes, a calculation decoder, a 20-item trap list and a 50-question mock.
+- M8 / M8A → M8A only: [CMFAS M8A Complete Pack](https://edge4examsg.gumroad.com/l/m8a), S$29. Notes and a 50-question mock.
+- M8 / M8A → Both (CM-CIS): [CM-CIS Bundle: M8 + M8A](https://edge4examsg.gumroad.com/l/cmcis), S$49. Both complete packs, 100 practice questions, for less than buying them separately.
+- M9 / M9A → M9 only: [CMFAS M9 Complete Pack](https://edge4examsg.gumroad.com/l/m9), S$34. Notes and a 100-question mock.
+- M9 / M9A → M9A only: [CMFAS M9A Complete Pack](https://edge4examsg.gumroad.com/l/m9a), S$24. Notes and a 50-question mock.
+- M9 / M9A → Both (CM-LIP): [CM-LIP Bundle: M9 + M9A](https://edge4examsg.gumroad.com/l/cmlip), S$45. Both complete packs, 150 practice questions.
+- HI → Full notes: [HI Complete Bundle: Parts 1 and 2 + Trap List](https://edge4examsg.gumroad.com/l/hibundle), S$25. Both parts of the notes, 80 practice questions and the 25-item trap list.
+- HI → Just the trap list: [HI Exam Trap List](https://edge4examsg.gumroad.com/l/hitraps), S$8. 25 wrong answers that look right, with the truth beside each. Good for the last few days.
+- RES1B / CM-EIP: [Trading Licence Bundle: RES1B + CM-EIP](https://edge4examsg.gumroad.com/l/trading), S$59. RES1B and CM-EIP in one download, 150 practice questions.
+- SCI BCP / PGI / ComGI → BCP: [SCI BCP Notes + 50-Question Mock](https://edge4examsg.gumroad.com/l/bcp), S$24. Notes and a 50-question mock.
+- SCI BCP / PGI / ComGI → PGI: [SCI PGI Notes + 50-Question Mock](https://edge4examsg.gumroad.com/l/pgi), S$24. Notes and a 50-question mock.
+- SCI BCP / PGI / ComGI → ComGI: [SCI ComGI Notes + 50-Question Mock](https://edge4examsg.gumroad.com/l/comgi), S$24. Notes and a 50-question mock.
+- SCI BCP / PGI / ComGI → All three: [CGI Complete Bundle: BCP + PGI + ComGI](https://edge4examsg.gumroad.com/l/cgi), S$59. All three SCI general insurance papers: notes and a 50-question mock for each.
+- CEA RES → Paper 1: [CEA RES Paper 1 Notes + 80-Question Mock](https://edge4examsg.gumroad.com/l/res-p1), S$29. Notes and an 80-question mock for Paper 1.
+- CEA RES → Paper 2: [CEA RES Paper 2 Notes + 80-Question Mock](https://edge4examsg.gumroad.com/l/res-p2), S$29. Notes and an 80-question mock for Paper 2.
+- CEA RES → Both: [CEA RES Complete Bundle: Paper 1 + 2](https://edge4examsg.gumroad.com/l/res-cea), S$49. Both papers: notes and an 80-question mock for each.
+- CAMS: [CAMS Exam Notes + 100-Question Practice Exam](https://edge4examsg.gumroad.com/l/cams), S$59. Notes and a 100-question practice exam.
+- Several CMFAS papers → Yes, all six: [Bank Starter Pack](https://edge4examsg.gumroad.com/l/bank-starter), S$99. RES5, M8, M8A, M9, M9A and HI in one download, 480 practice questions.
+
+Web page: https://edge4exams.com/find/
+
+---
+
 # Which CMFAS modules do I need? A guide by role (2026)
 
 Web page: https://edge4exams.com/which-cmfas-modules-do-i-need/
@@ -2145,9 +2184,9 @@ Try the free 10-question sample quiz: it covers RES5, M8, M9, M9A, HI and BCP, s
 ## Packs
 
 - CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+- RES5 Paper 2 Rescue Set (for Part II retakers) (S$25): https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 - CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
 - CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
-- HI Complete Bundle: Parts 1 and 2 + Trap List (S$25): https://edge4examsg.gumroad.com/l/hibundle
 
 Free practice questions: https://edge4exams.com/cmfas-res5-practice-questions/, https://edge4exams.com/cmfas-m9-practice-questions/, https://edge4exams.com/cmfas-hi-practice-questions/
 
@@ -2332,6 +2371,7 @@ Our free RES5 practice page has eight original questions on these topics, each w
 ## Packs
 
 - CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+- RES5 Paper 2 Rescue Set (for Part II retakers) (S$25): https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 
 Free practice questions: https://edge4exams.com/cmfas-res5-practice-questions/
 
@@ -2567,9 +2607,9 @@ In most cases, yes. A pass in an old module generally counts towards the paper t
 ## Packs
 
 - CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+- RES5 Paper 2 Rescue Set (for Part II retakers) (S$25): https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 - Trading Licence Bundle: RES1B + CM-EIP (S$59): https://edge4examsg.gumroad.com/l/trading
 - CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
-- CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
 
 Free practice questions: https://edge4exams.com/cmfas-res5-practice-questions/, https://edge4exams.com/cmfas-res1b-practice-questions/, https://edge4exams.com/cmfas-cm-eip-practice-questions/, https://edge4exams.com/cmfas-m9-practice-questions/
 

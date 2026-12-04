@@ -104,9 +104,10 @@ PAGES = [
         intro="RES5 (Rules and Regulations for Financial Advisory Services) is one of the toughest CMFAS papers. You need 75% on Part I and 80% on Part II in the same sitting, or you resit everything. There are no calculation questions.",
         topics=["The Financial Advisers Act (FAA) framework", "Representative rules, disclosure and recommendations", "Balanced scorecard and fair dealing", "FIDReC, AML/CFT and PDPA", "Market misconduct, ethics and skills"],
         inside=["21 pages of shortcut notes in 6 chapters", "RES5 Trap List: 20 wrong answers that look right", "Full 150-question mock exam: 110 Part I and 40 Part II questions, with answers and explanations", "40 extra practice questions inside the notes", "One-page numbers sheet"],
-        products=[("CMFAS RES5 Exam Notes and Mock", "S$39", "res5", "res5-thumb.png")],
+        products=[("CMFAS RES5 Exam Notes and Mock", "S$39", "res5", "res5-thumb.png"), ("RES5 Paper 2 Rescue Set (for Part II retakers)", "S$25", "res5-paper-2-rescue", "res5-rescue-thumb.png")],
         faq=[("What is the pass mark for CMFAS RES5?", "You need 75% on Part I and 80% on Part II, both in the same sitting."),
-             ("Do I need a calculator for RES5?", "No. RES5 has no calculation questions.")],
+             ("Do I need a calculator for RES5?", "No. RES5 has no calculation questions."),
+             ("I passed Part I but failed Part II. What should I get?", "The RES5 Paper 2 Rescue Set (S$25): a method for the \"BEST action\" questions, notes on all 14 Paper 2 chapters, a Part I refresher and 50 practice questions. Part I has to be passed again in the same sitting, so revise it too.")],
         related=["cmfas-m9", "cmfas-hi", "cmfas-res1b-cm-eip"],
     ),
     dict(
@@ -194,7 +195,7 @@ PRO_GROUPS = [("CMFAS insurance and financial advisory", ["cmfas-m8", "cmfas-m8a
               ("Property and compliance", ["cea-res-exam", "cams-exam"])]
 
 # Images live in static/img (copied to /img/). Product thumbnails are the real Gumroad thumbnails.
-SLUG_IMG = {"p6-math-heuristics": "psle-math-thumb.webp"}
+SLUG_IMG = {"p6-math-heuristics": "psle-math-thumb.webp", "res5-paper-2-rescue": "res5-rescue-thumb.webp"}
 def img_for(slug, img):
     return "/img/" + (SLUG_IMG.get(slug) or (img or "").replace(".png", ".webp"))
 
@@ -434,7 +435,7 @@ def head(title, desc, canonical, jsonld, md=None, og="og-home.jpg", psle=False, 
         nav = f'<a href="/psle-math/">PSLE Math</a><a href="/psle-math/#inside">What\'s inside</a><a href="/math-island/">Free game</a><a href="{g("p6-math-heuristics")}">Buy the pack</a>'
         chip = '<span class="chip">PSLE</span>'
     else:
-        nav = f'<a href="/#exams">Licensing exams</a><a href="/#how">How it works</a><a href="/psle-math/">PSLE Math</a><a href="{STORE}">Store</a>'
+        nav = f'<a href="/#exams">Licensing exams</a><a href="/find/">Find my pack</a><a href="/#how">How it works</a><a href="/psle-math/">PSLE Math</a><a href="{STORE}">Store</a>'
         chip = ""
     return f"""<!doctype html><html lang="en-SG"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -475,7 +476,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "Edge 
 BUNDLES = {"cmcis", "bank-starter", "cmlip", "hibundle", "trading", "cgi", "res-cea"}
 LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 50-Q mock"),"cmcis":("CM-CIS","M8 + M8A","Bundle, 100 Qs"),"bank-starter":("BANK STARTER","6 papers","480 Qs"),
  "m9":("CMFAS","M9","Notes + 100-Q mock"),"m9a":("CMFAS","M9A","Notes + 50-Q mock"),"cmlip":("CM-LIP","M9 + M9A","Bundle, 150 Qs"),
- "res5":("CMFAS","RES5","Notes + 150-Q mock"),"hibundle":("CMFAS","HI","Notes + 80 Qs + traps"),"hi1":("CMFAS HI","Part 1","Notes + 40 Qs"),"hi2":("CMFAS HI","Part 2","Notes + 40 Qs"),
+ "res5":("CMFAS","RES5","Notes + 150-Q mock"),"res5-paper-2-rescue":("CMFAS RES5","Paper 2","Rescue set, 50 Qs"),"hibundle":("CMFAS","HI","Notes + 80 Qs + traps"),"hi1":("CMFAS HI","Part 1","Notes + 40 Qs"),"hi2":("CMFAS HI","Part 2","Notes + 40 Qs"),
  "hitraps":("CMFAS HI","Traps","25 trap answers"),"trading":("CMFAS","RES1B + EIP","Bundle, 150 Qs"),"cgi":("SCI CGI","BCP PGI ComGI","Bundle, 150 Qs"),
  "bcp":("SCI","BCP","Notes + 50-Q mock"),"pgi":("SCI","PGI","Notes + 50-Q mock"),"comgi":("SCI","ComGI","Notes + 50-Q mock"),
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
@@ -572,6 +573,7 @@ def llms_txt():
     L += ["", f"- Bank Starter Pack (RES5, M8, M8A, M9, M9A, HI): S$99, {g('bank-starter')}", "", "## Free practice questions (original, with worked answers)", ""]
     L += [f"- [{pr['h1']}]({BASE}/{pr['path']}.md)" for pr in PRACTICE]
     L += [f"- [{SAMPLE_QUIZ['h1']}]({BASE}/{SAMPLE_QUIZ['path']}.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP"]
+    L += ["", "## Find the right pack", "", f"- [Find my pack]({BASE}/find.md): which pack to buy for each exam, first attempt or retake"]
     if ARTICLES:
         L += ["", "## Free guides", ""] + [f"- [{a['h1']}]({BASE}/{a['path']}.md): {a['desc']}" for a in ARTICLES]
     L += ["", "## PSLE (primary school)", "", ABOUT_PSLE, ""]
@@ -691,6 +693,7 @@ def home_page():
             '<button class="btn" type="submit">Search</button></form>'
             '<p class="miss" id="miss" role="status" hidden></p>'
             '<p class="popular">Popular: <a href="/sci-cgi/">CGI bundle</a> · <a href="/cmfas-m8/">CM-CIS (M8 + M8A)</a> · <a href="/sci-cgi/#inside">ComGI</a> · <a href="/cmfas-res5/">RES5</a></p>'
+            '<p class="popular">Not sure which pack? <a href="/find/"><b>Find my pack in 2 taps →</b></a></p>'
             '</div></section>')
     body = [head("Edge 4 Exams Singapore | CMFAS, SCI, CEA and CAMS Study Packs, plus PSLE Math", home_desc, BASE + "/", [ORG, site_ld], og="og-home.jpg", hero=hero)]
     body.append('<section class="feature"><div>'
@@ -1111,8 +1114,117 @@ def guides_md():
     L += [f"- [Free 10-question CMFAS sample quiz]({BASE}/cmfas-sample-quiz.md)", ""]
     return "\n".join(L)
 
+# ---------------------------------------------------------------------------
+# "Find my pack": a guided chat (no AI). Tap answers, get the right pack and its Gumroad link.
+# Only facts true of the live Gumroad listings. Every recommendation is also listed in plain HTML
+# under the chat (same content for people and bots; JavaScript only runs the chat).
+FIND_RESULTS = {
+    "res5": ("CMFAS RES5 Exam Notes and Mock", "S$39", "cmfas-res5", "21 pages of notes, a trap list and a full 150-question mock (110 Part I + 40 Part II), every answer explained."),
+    "res5-paper-2-rescue": ("RES5 Paper 2 Rescue Set", "S$25", "cmfas-res5", "For candidates who keep failing Part II: a method for the \"BEST action\" questions, notes on all 14 Paper 2 chapters, a Part I refresher and 50 practice questions."),
+    "m8": ("CMFAS M8 Complete Pack", "S$34", "cmfas-m8", "Shortcut notes, a calculation decoder, a 20-item trap list and a 50-question mock."),
+    "m8a": ("CMFAS M8A Complete Pack", "S$29", "cmfas-m8a", "Notes and a 50-question mock."),
+    "cmcis": ("CM-CIS Bundle: M8 + M8A", "S$49", "cmfas-m8", "Both complete packs, 100 practice questions, for less than buying them separately."),
+    "m9": ("CMFAS M9 Complete Pack", "S$34", "cmfas-m9", "Notes and a 100-question mock."),
+    "m9a": ("CMFAS M9A Complete Pack", "S$24", "cmfas-m9a", "Notes and a 50-question mock."),
+    "cmlip": ("CM-LIP Bundle: M9 + M9A", "S$45", "cmfas-m9", "Both complete packs, 150 practice questions."),
+    "hibundle": ("HI Complete Bundle: Parts 1 and 2 + Trap List", "S$25", "cmfas-hi", "Both parts of the notes, 80 practice questions and the 25-item trap list."),
+    "hitraps": ("HI Exam Trap List", "S$8", "cmfas-hi", "25 wrong answers that look right, with the truth beside each. Good for the last few days."),
+    "trading": ("Trading Licence Bundle: RES1B + CM-EIP", "S$59", "cmfas-res1b-cm-eip", "RES1B and CM-EIP in one download, 150 practice questions."),
+    "cgi": ("CGI Complete Bundle: BCP + PGI + ComGI", "S$59", "sci-cgi", "All three SCI general insurance papers: notes and a 50-question mock for each."),
+    "bcp": ("SCI BCP Notes + 50-Question Mock", "S$24", "sci-cgi", "Notes and a 50-question mock."),
+    "pgi": ("SCI PGI Notes + 50-Question Mock", "S$24", "sci-cgi", "Notes and a 50-question mock."),
+    "comgi": ("SCI ComGI Notes + 50-Question Mock", "S$24", "sci-cgi", "Notes and a 50-question mock."),
+    "res-cea": ("CEA RES Complete Bundle: Paper 1 + 2", "S$49", "cea-res-exam", "Both papers: notes and an 80-question mock for each."),
+    "res-p1": ("CEA RES Paper 1 Notes + 80-Question Mock", "S$29", "cea-res-exam", "Notes and an 80-question mock for Paper 1."),
+    "res-p2": ("CEA RES Paper 2 Notes + 80-Question Mock", "S$29", "cea-res-exam", "Notes and an 80-question mock for Paper 2."),
+    "cams": ("CAMS Exam Notes + 100-Question Practice Exam", "S$59", "cams-exam", "Notes and a 100-question practice exam."),
+    "bank-starter": ("Bank Starter Pack", "S$99", "", "RES5, M8, M8A, M9, M9A and HI in one download, 480 practice questions."),
+}
+FIND_FLOW = {
+    "start": ("Hi! Which exam are you preparing for?", [
+        ("RES5", "res5-try"), ("M8 / M8A", "cis"), ("M9 / M9A", "lip"), ("HI", "hi"), ("RES1B / CM-EIP", "=trading"),
+        ("SCI BCP / PGI / ComGI", "sci"), ("CEA RES", "cea"), ("CAMS", "=cams"), ("Several CMFAS papers", "multi")]),
+    "res5-try": ("Is this your first attempt, or a retake?", [("First attempt", "=res5"), ("Retake", "res5-fail")]),
+    "res5-fail": ("Which part didn't you pass?", [("Only Part II", "=res5-paper-2-rescue"), ("Part I, or both", "=res5")]),
+    "cis": ("Which papers do you need?", [("M8 only", "=m8"), ("M8A only", "=m8a"), ("Both (CM-CIS)", "=cmcis")]),
+    "lip": ("Which papers do you need?", [("M9 only", "=m9"), ("M9A only", "=m9a"), ("Both (CM-LIP)", "=cmlip")]),
+    "hi": ("Full notes, or just the last-minute trap list?", [("Full notes", "=hibundle"), ("Just the trap list", "=hitraps")]),
+    "sci": ("Which SCI papers are you taking?", [("BCP", "=bcp"), ("PGI", "=pgi"), ("ComGI", "=comgi"), ("All three", "=cgi")]),
+    "cea": ("Which paper?", [("Paper 1", "=res-p1"), ("Paper 2", "=res-p2"), ("Both", "=res-cea")]),
+    "multi": ("Are you taking all six: RES5, M8, M8A, M9, M9A and HI?", [("Yes, all six", "=bank-starter"), ("No, some of them", "start")]),
+}
+FIND_CSS = """<style>
+.chat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;max-width:720px;box-shadow:var(--shadow);margin:18px 0 8px}
+.msg{max-width:85%;padding:10px 14px;border-radius:14px;margin:8px 0;line-height:1.45}
+.bot{background:var(--tint);border-top-left-radius:4px}
+.me{background:var(--accent);color:#fff;margin-left:auto;border-top-right-radius:4px;width:fit-content}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.chips button{font:600 15px Inter,system-ui,sans-serif;border:1.5px solid var(--accent);color:var(--accent);background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer}
+.chips button:hover{background:var(--accent);color:#fff}
+.rec{border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0;background:var(--bg)}
+.rec h3{margin:0 0 4px;font-size:20px}.rec .price{font-weight:700;margin:0 0 6px}
+.rec .row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:10px}
+.restart{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font:14px Inter,system-ui,sans-serif;padding:0;margin-top:6px}
+.guide td,.guide th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.guide{border-collapse:collapse;width:100%;max-width:900px;font-size:15px}
+</style>"""
+
+def _find_paths():
+    """Every route through the flow: (list of answers, result key)."""
+    out = []
+    def walk(node, trail, seen):
+        q, opts = FIND_FLOW[node]
+        for label, nxt in opts:
+            if nxt.startswith("="): out.append((trail + [label], nxt[1:]))
+            elif nxt not in seen: walk(nxt, trail + [label], seen | {nxt})
+    walk("start", [], {"start"})
+    return out
+
+def finder_page():
+    data = {"flow": FIND_FLOW, "res": {k: {"name": n, "price": p, "page": pg, "why": w, "buy": g(k)} for k, (n, p, pg, w) in FIND_RESULTS.items()}}
+    rows = "".join(f'<tr><td>{esc(" → ".join(t))}</td><td><a href="{g(k)}">{esc(FIND_RESULTS[k][0])}</a> · {FIND_RESULTS[k][1]}</td></tr>' for t, k in _find_paths())
+    desc = "Not sure which CMFAS, SCI, CEA or CAMS pack you need? Answer two quick questions and get the right study pack, with a direct Gumroad link."
+    body = [head("Find my pack | Edge 4 Exams Singapore", desc, BASE + "/find/", [ORG], md="/find.md")]
+    body.append(FIND_CSS + '<h1 style="margin-top:36px">Find my pack</h1><p class="lead">Tell us which exam you\'re taking, and whether it\'s a first attempt or a retake. We\'ll point you to the right pack.</p>'
+                '<div class="chat" id="chat" aria-live="polite"><noscript><p>The quick guide below lists every answer.</p></noscript></div>')
+    body.append(f'<h2 id="guide">Quick guide</h2><p class="sub">Every answer the chat can give, in one table.</p><table class="guide"><tr><th>Your situation</th><th>Pack</th></tr>{rows}</table>')
+    body.append('<p class="note" style="margin-top:18px">Still unsure? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a> with your exam and we\'ll reply.</p>')
+    body.append(f'<script type="application/json" id="find-data">{json.dumps(data, ensure_ascii=False)}</script>' + FIND_JS)
+    body.append(foot(False))
+    return "\n".join(body)
+
+def finder_md():
+    L = ["# Find my pack", "", "Which Edge 4 Exams pack to buy for each exam. Every pack is an instant PDF download on Gumroad.", ""]
+    for t, k in _find_paths():
+        n, p, pg, w = FIND_RESULTS[k]
+        L.append(f"- {' → '.join(t)}: [{n}]({g(k)}), {p}. {w}")
+    L += ["", f"Web page: {BASE}/find/"]
+    return "\n".join(L)
+
+FIND_JS = """<script>
+(function(){
+var D=JSON.parse(document.getElementById('find-data').textContent),box=document.getElementById('chat');
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e}
+function say(t,who){box.appendChild(el('div','msg '+(who||'bot'),t))}
+function ask(node){
+  var n=D.flow[node];say(n[0]);var c=el('div','chips');
+  n[1].forEach(function(o){var b=el('button',null,o[0]);b.type='button';b.onclick=function(){c.remove();say(o[0],'me');
+    if(o[1].charAt(0)==='=')show(o[1].slice(1));else ask(o[1]);};c.appendChild(b)});
+  box.appendChild(c);
+}
+function show(k){
+  var r=D.res[k];say('This is the one for you:');
+  var d=el('div','rec');d.appendChild(el('h3',null,r.name));d.appendChild(el('p','price',r.price));d.appendChild(el('p',null,r.why));
+  var row=el('div','row'),a=el('a','btn','Get it on Gumroad · '+r.price);a.href=r.buy;row.appendChild(a);
+  if(r.page){var s=el('a',null,'See what\\'s inside');s.href='/'+r.page+'/';row.appendChild(s)}
+  d.appendChild(row);box.appendChild(d);
+  var again=el('button','restart','Start over');again.type='button';again.onclick=function(){box.innerHTML='';ask('start')};box.appendChild(again);
+}
+box.innerHTML='';ask('start');
+})();
+</script>"""
+
 def extra_paths():
-    return [SAMPLE_QUIZ["path"], "guides"] + [a["path"] for a in ARTICLES]
+    return [SAMPLE_QUIZ["path"], "guides", "find"] + [a["path"] for a in ARTICLES]
 
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -1138,12 +1250,14 @@ def build():
         write(f"{OUT}/{a['path']}.md", article_md(a))
     write(OUT + "/guides/index.html", guides_page())
     write(OUT + "/guides.md", guides_md())
+    write(OUT + "/find/index.html", finder_page())
+    write(OUT + "/find.md", finder_md())
     write(OUT + "/try/index.html", try_page())
     write(OUT + "/try.md", try_md())
     write(OUT + "/404.html", head("Page not found | Edge 4 Exams", "Page not found.", BASE + "/", []) + '<h1 style="margin-top:40px">Page not found</h1><p><a href="/">Back to Edge 4 Exams</a></p>' + foot(False))
     write(OUT + "/google9b9b5686a32dca00.html", "google-site-verification: google9b9b5686a32dca00.html")
     write(OUT + "/llms.txt", llms_txt())
-    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [quiz_md(SAMPLE_QUIZ)] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
+    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [quiz_md(SAMPLE_QUIZ)] + [finder_md()] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
     hdr = ["/*.md", "  Content-Type: text/markdown; charset=utf-8", "", "/llms*.txt", "  Content-Type: text/plain; charset=utf-8", "",
            "/img/*", "  Cache-Control: public, max-age=604800", ""]
     for p in PAGES:

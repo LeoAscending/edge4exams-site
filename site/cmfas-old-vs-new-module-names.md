@@ -48,9 +48,9 @@ In most cases, yes. A pass in an old module generally counts towards the paper t
 ## Packs
 
 - CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+- RES5 Paper 2 Rescue Set (for Part II retakers) (S$25): https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 - Trading Licence Bundle: RES1B + CM-EIP (S$59): https://edge4examsg.gumroad.com/l/trading
 - CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
-- CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
 
 Free practice questions: https://edge4exams.com/cmfas-res5-practice-questions/, https://edge4exams.com/cmfas-res1b-practice-questions/, https://edge4exams.com/cmfas-cm-eip-practice-questions/, https://edge4exams.com/cmfas-m9-practice-questions/
 
