@@ -53,6 +53,7 @@ Our free RES5 practice page has eight original questions on these topics, each w
 ## Packs
 
 - CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+- RES5 Paper 2 Rescue Set (for Part II retakers) (S$25): https://edge4examsg.gumroad.com/l/res5-paper-2-rescue
 
 Free practice questions: https://edge4exams.com/cmfas-res5-practice-questions/
 
