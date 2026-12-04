@@ -13,6 +13,7 @@ Last updated: 2 Dec 2026
 | P6 PSLE Math Heuristics Pack (27 methods) | S$29 | Live (Books & Magazines > Assessment Books, Primary) | edge4examsg.gumroad.com/l/p6-math-heuristics | Doc: https://claude.ai/artifact/XC3jV1Y7ie4FJ5nCN8fJC4 · Images: https://claude.ai/artifact/L5LmgvXVYRTFsPoxaBkwwP |
 | FREE P6 PSLE Math Sample (3 methods, lead magnet) | S$0+ | Not listed | edge4examsg.gumroad.com/l/free-psle-math-sample | Doc: https://claude.ai/artifact/9wnVcHZBQzbKoQwAKibCnf |
 | Math Island early-access list (free signup, 1-page parent guide) | S$0+ | Not listed | edge4examsg.gumroad.com/l/math-island-early-access | Linked from edge4exams.com/math-island/ |
+| FREE CMFAS Starter Sample (lead magnet, email signup) | S$0+ | Not listed | edge4examsg.gumroad.com/l/free-cmfas-starter-sample | 7-page PDF: `edgeforexams/overnight/free-sample/` |
 | CMFAS RES5 Paper 2 Rescue Set (Part II retakers) | S$25 | Not listed | edge4examsg.gumroad.com/l/res5-paper-2-rescue | 2 PDFs (Rescue Set 20 pp + Paper 2 add-on 5 pp), owner keeps the files |
 | SG CPF, SRS & Tax Planner 2026 (off-brand, not promoted) | S$29 | Live (Office & Business Technology) | edge4examsg.gumroad.com/l/sg-cpf-tax-planner | Sheet: https://claude.ai/artifact/2oNqrDe8hDrgV5ufom2hSD · Images: https://claude.ai/artifact/UnBJ9TekJEcfVR1DfFjtVb |
 
