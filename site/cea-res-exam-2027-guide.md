@@ -16,6 +16,24 @@ A revised RES syllabus applies to every exam from 1 January 2027. Here is what t
 
 Each case-study question is worth two marks, twice a Section A question. Section B is 40 of the 100 marks, so practise case studies as hard as the MCQs.
 
+## What changed in the 2027 syllabus
+
+CEA last revised the RES syllabus in January 2017. Its FAQ lists the changes for 2027:
+
+- Three new competency units, all in Paper 2: CU3.2 Professional practice, ethics and conduct; CU3.4 Prevention of money laundering, proliferation financing and terrorism financing (PMLPFTF) obligations; CU3.9 Green buildings and leases
+- One unit removed: Foreign Worker Housing
+- Four units renamed: CU1.6 is now State Lands Act and Land Betterment Charge Act; CU2.4 Negligence is now Property torts; CU3.13 Marketing of special properties is now Marketing of conservation properties; CU4.5 Leasing of private properties is now Leasing of residential private properties
+- No change to the format or duration of either paper
+
+So most of the new material is in Paper 2. If you have old notes from a 2025 or 2026 course, add the three new units and drop foreign worker housing.
+
+## Resitting a paper in 2027
+
+- A paper you passed still counts if the pass is within two years of your course completion date. You only resit the paper you failed, within the same two-year window.
+- A resit from 1 January 2027 is set on the revised syllabus, so study the new topics for that paper.
+- You don't need to redo the course if your exam date is within two years of finishing it. Bridging and revision classes are optional, and self-study is allowed.
+- Attending a bridging course doesn't extend your two-year course certificate.
+
 ## Fees and 2027 dates
 
 - Full sitting (both papers): S$512.30, GST included
@@ -96,9 +114,18 @@ March (13 and 14), July (17 and 18) and October (30 and 31), Paper 1 on the Satu
 
 It applies to exams from 1 January 2027. The 2025 and 2026 exams use the previous syllabus.
 
+**I passed one paper in 2026. Do I resit it in 2027?**
+
+No, as long as the pass is within two years of your course completion date. You only resit the paper you failed, and that resit follows the 2027 syllabus.
+
+**What is new in the 2027 RES syllabus?**
+
+Three new Paper 2 units (professional ethics and conduct, anti-money laundering obligations, and green buildings and leases), one unit removed (foreign worker housing) and four units renamed. The format and duration are unchanged.
+
 ## Sources
 
 - CEA: Prepare for the Real Estate Salesperson Examination: https://www.cea.gov.sg/real-estate-professionals/for-aspiring-real-estate-salespersons/real-estate-salesperson-examination/prepare-for-the-real-estate-salesperson-examination/
 - CEA: RES Examination Syllabus 2027 (PDF): https://isomer-user-content.by.gov.sg/71/25d2fc43-4e98-400d-85bd-8ffde09d2cec/RES%20examination%20Syllabus%202027.pdf
+- CEA: Revised RES examination syllabus FAQs (version as at 27 Aug 2025, PDF): https://isomer-user-content.by.gov.sg/71/e331bb2c-1bcd-46d7-85f1-8f2d8c448c68/RES%20FAQs%20(Version%20as%20at%2027%20Aug%202025)v1.pdf
 
 Independent study aid, not affiliated with SCI, IBF or MAS.

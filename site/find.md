@@ -22,7 +22,8 @@ Which Edge 4 Exams pack to buy for each exam. Every pack is an instant PDF downl
 - CEA RES → Paper 2: [CEA RES Paper 2 Notes + 80-Question Mock](https://edge4examsg.gumroad.com/l/res-p2), S$29. Notes and an 80-question mock for Paper 2.
 - CEA RES → Both: [CEA RES Complete Bundle: Paper 1 + 2](https://edge4examsg.gumroad.com/l/res-cea), S$49. Both papers: notes and an 80-question mock for each.
 - CAMS: [CAMS Exam Notes + 100-Question Practice Exam](https://edge4examsg.gumroad.com/l/cams), S$59. Notes and a 100-question practice exam.
-- Several CMFAS papers → Yes, all six: [Bank Starter Pack](https://edge4examsg.gumroad.com/l/bank-starter), S$99. RES5, M8, M8A, M9, M9A and HI in one download, 480 practice questions.
+- Several CMFAS papers → RES5 + M9 + M9A + HI (new life adviser): [New Adviser Complete Set: RES5 + M9 + M9A + HI](https://edge4examsg.gumroad.com/l/newadviser), S$79. Every pack for the four papers most new life insurance advisers sit, for S$79 instead of S$122 bought separately.
+- Several CMFAS papers → All six: RES5, M8, M8A, M9, M9A, HI (bank role): [Bank Starter Pack](https://edge4examsg.gumroad.com/l/bank-starter), S$99. RES5, M8, M8A, M9, M9A and HI in one download, 480 practice questions.
 
 Don't see your exam? Email info@edge4exams.com and tell us what you need.
 
