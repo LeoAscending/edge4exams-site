@@ -223,7 +223,7 @@ h1{font-size:clamp(32px,4.6vw,50px);font-weight:600;line-height:1.08;margin:0 0 
 h2{font-size:clamp(25px,3vw,34px);font-weight:700;line-height:1.15;margin:60px 0 8px}
 h3{font-weight:700}
 .sub{color:var(--muted);margin:0 0 22px}
-.lead{font-size:18px;color:var(--muted);max-width:720px}
+.lead{font-size:18px;color:var(--muted);max-width:720px}.hero .tag{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-size:21px;margin:-4px 0 12px;color:var(--ink)}
 .note{font-size:14px;color:var(--muted)}
 .eyebrow{margin:0 0 12px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 /* header */
@@ -386,7 +386,7 @@ summary{font-weight:600;cursor:pointer}
 .site-foot{margin-top:80px;border-top:1px solid var(--line)}
 .site-foot .wrap{padding-top:36px;padding-bottom:44px}
 .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
-.fcols h4{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.fcols h4,h3.fh{margin:0 0 8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-family:Inter,system-ui,sans-serif;font-weight:700}
 .fcols ul{list-style:none;padding:0;margin:0}
 .fcols li{margin:4px 0;font-size:15px}
 .fcols a{color:var(--ink)}
@@ -455,18 +455,18 @@ def head(title, desc, canonical, jsonld, md=None, og="og-home.jpg", psle=False, 
 def foot(psle=False, chat=True):
     if psle:
         return f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
-<div><h4>Edge 4 Exams · PSLE</h4><p class="note">Clear, worked methods for PSLE Math, drawn as bar models and diagrams. Checkout and instant PDF download on Gumroad.</p></div>
-<div><h4>PSLE</h4><ul><li><a href="/psle-math/">PSLE Math heuristics (P6)</a></li><li><a href="{g('p6-math-heuristics')}">Buy the pack</a></li><li><a href="/try/">Try a PSLE-level question</a></li></ul></div>
-<div><h4>Follow</h4><ul><li><a href="https://www.tiktok.com/@edge4exams">TikTok @edge4exams</a></li><li><a href="https://www.instagram.com/edge4exams/">Instagram @edge4exams</a></li><li><a href="/math-island/">Math Island: free game</a></li></ul></div>
-<div><h4>More</h4><ul><li><a href="/">Edge 4 Exams home</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li></ul></div></div>
+<div><h3 class="fh">Edge 4 Exams · PSLE</h3><p class="note">Clear, worked methods for PSLE Math, drawn as bar models and diagrams. Checkout and instant PDF download on Gumroad.</p></div>
+<div><h3 class="fh">PSLE</h3><ul><li><a href="/psle-math/">PSLE Math heuristics (P6)</a></li><li><a href="{g('p6-math-heuristics')}">Buy the pack</a></li><li><a href="/try/">Try a PSLE-level question</a></li></ul></div>
+<div><h3 class="fh">Follow</h3><ul><li><a href="https://www.tiktok.com/@edge4exams">TikTok @edge4exams</a></li><li><a href="https://www.instagram.com/edge4exams/">Instagram @edge4exams</a></li><li><a href="/math-island/">Math Island: free game</a></li></ul></div>
+<div><h3 class="fh">More</h3><ul><li><a href="/">Edge 4 Exams home</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li></ul></div></div>
 <p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aid. Not affiliated with MOE or SEAB. Original questions, not real exam questions.</p></div></footer></body></html>"""
     exam_links = "".join(f'<li><a href="/{p}/">{esc(BY[p]["short"])}</a></li>' for _, ps in PRO_GROUPS for p in ps)
     w = widget() if chat else ""
     return w + f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
-<div><h4>Edge 4 Exams Singapore</h4><p class="note"><strong>Edge 4 Exams</strong> (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams. Written by a former financial adviser with 9 years in the industry. Checkout and downloads are on our <a href="{STORE}">Gumroad store</a>.</p></div>
-<div><h4>Exams</h4><ul>{exam_links}</ul></div>
-<div><h4>More</h4><ul><li><a href="{STORE}">Store</a></li><li><a href="/guides/">Free guides</a></li><li><a href="/cmfas-sample-quiz/">Free sample quiz</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
+<div><h3 class="fh">Edge 4 Exams Singapore</h3><p class="note"><strong>Edge 4 Exams</strong> (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams. Written by a former financial adviser with 9 years in the industry. Checkout and downloads are on our <a href="{STORE}">Gumroad store</a>.</p></div>
+<div><h3 class="fh">Exams</h3><ul>{exam_links}</ul></div>
+<div><h3 class="fh">More</h3><ul><li><a href="{STORE}">Store</a></li><li><a href="/guides/">Free guides</a></li><li><a href="/cmfas-sample-quiz/">Free sample quiz</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
 <p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aids. Not affiliated with SCI, IBF, MAS, CEA, ACAMS or any exam body. Original questions, not real exam questions.</p></div></footer></body></html>"""
 
@@ -477,7 +477,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "Edge 
 BUNDLES = {"newadviser", "cmcis", "bank-starter", "cmlip", "hibundle", "trading", "cgi", "res-cea"}
 LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 50-Q mock"),"cmcis":("CM-CIS","M8 + M8A","Bundle, 100 Qs"),"bank-starter":("BANK STARTER","6 papers","480 Qs"),
  "m9":("CMFAS","M9","Notes + 100-Q mock"),"m9a":("CMFAS","M9A","Notes + 50-Q mock"),"cmlip":("CM-LIP","M9 + M9A","Bundle, 150 Qs"),
- "res5":("CMFAS","RES5","Notes + 150-Q mock"),"res5-paper-2-rescue":("CMFAS RES5","Paper 2","Rescue set, 50 Qs"),"newadviser":("NEW ADVISER","4 papers","RES5 M9 M9A HI"),"hibundle":("CMFAS","HI","Notes + 80 Qs + traps"),"hi1":("CMFAS HI","Part 1","Notes + 40 Qs"),"hi2":("CMFAS HI","Part 2","Notes + 40 Qs"),
+ "res5":("CMFAS","RES5","Notes + 150-Q mock"),"res5-paper-2-rescue":("CMFAS RES5","Paper 2","Rescue set, 50 Qs"),"newadviser":("NEW ADVISER","4 papers","RES5 M9 M9A HI"),"all-exams":("ALL EXAMS","14 papers","CMFAS SCI CEA CAMS"),"hibundle":("CMFAS","HI","Notes + 80 Qs + traps"),"hi1":("CMFAS HI","Part 1","Notes + 40 Qs"),"hi2":("CMFAS HI","Part 2","Notes + 40 Qs"),
  "hitraps":("CMFAS HI","Traps","25 trap answers"),"trading":("CMFAS","RES1B + EIP","Bundle, 150 Qs"),"cgi":("SCI CGI","BCP PGI ComGI","Bundle, 150 Qs"),
  "bcp":("SCI","BCP","Notes + 50-Q mock"),"pgi":("SCI","PGI","Notes + 50-Q mock"),"comgi":("SCI","ComGI","Notes + 50-Q mock"),
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
@@ -514,6 +514,9 @@ def exam_card(path):
     p = BY[path]; name, price, slug, img = p["products"][0]
     low = min(int(x[1].replace("S$", "")) for x in p["products"])
     sub = LABELS[slug][2]
+    first = int(price.replace("S$", ""))
+    if low < first:  # several packs at different prices: don't pair the bundle's label with the cheapest price
+        sub = f"Notes + mocks · {len(p['products'])} packs"
     return (f'<a class="exam" href="/{path}/">{cover(slug, mini=True)}'
             f'<div><b>{esc(p["short"])}</b><span>{esc(sub)}</span><em>from S${low}</em></div></a>')
 
@@ -678,14 +681,14 @@ var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;go(p)}})();
 </script>"""
 
 def home_page():
-    home_desc = ("Edge 4 Exams Singapore: short, exam-focused study packs for Singapore licensing exams: notes, trap lists and full-length original mock exams "
-                 "for CMFAS (M8, M8A, M9, M9A, RES5, HI and more), SCI (BCP, PGI, ComGI), CEA RES and CAMS. Also PSLE Math for Primary 6. Instant PDF download.")
+    home_desc = ("Short CMFAS, SCI, CEA and CAMS study packs: notes and original mock exams, written by a former financial adviser. "
+                 "Instant PDF. Free practice questions.")
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Edge 4 Exams Singapore", "alternateName": "Edge4Exams", "url": BASE + "/",
                "potentialAction": {"@type": "SearchAction", "target": BASE + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}
     options = "".join(f'<option value="{esc(p["short"])}"></option>' for p in PAGES)
     hero = ('<section class="hero"><div class="wrap">'
             '<p class="eyebrow">Study packs for Singapore licensing exams</p>'
-            '<h1>Read less. Pass the paper on your first sitting.</h1>'
+            '<h1>CMFAS study notes and mock exams, made short</h1><p class="tag">Read less. Pass the paper on your first sitting.</p>'
             '<p class="lead">Short notes, trap lists and full-length original mock exams for CMFAS, SCI, CEA and CAMS, written by a former financial adviser with 9 years in the industry.</p>'
             '<form class="search" id="exam-search" role="search" action="/" method="get">'
             '<label class="sr" for="q">Search your exam</label>'
@@ -696,7 +699,7 @@ def home_page():
             '<p class="popular">Popular: <a href="/sci-cgi/">CGI bundle</a> · <a href="/cmfas-m8/">CM-CIS (M8 + M8A)</a> · <a href="/sci-cgi/#inside">ComGI</a> · <a href="/cmfas-res5/">RES5</a></p>'
             '<p class="popular">Not sure which pack? <a href="/find/"><b>Find my pack in 2 taps →</b></a></p>'
             '</div></section>')
-    body = [head("Edge 4 Exams Singapore | CMFAS, SCI, CEA and CAMS Study Packs, plus PSLE Math", home_desc, BASE + "/", [ORG, site_ld], og="og-home.jpg", hero=hero)]
+    body = [head("CMFAS Study Notes & Mock Exams Singapore | Edge 4 Exams", home_desc, BASE + "/", [ORG, site_ld], og="og-home.jpg", hero=hero)]
     body.append('<section class="feature"><div>'
                 '<p class="eyebrow" style="color:var(--accent)">Featured · SCI general insurance</p>'
                 '<h2>The CGI Complete Bundle</h2>'
@@ -706,7 +709,7 @@ def home_page():
     body.append('</main><section class="band"><div class="wrap"><h2>Most bought</h2><div class="picks">'
                 '<a class="pick" href="/cmfas-m8/">' + cover("cmcis") + '<p class="m">CMFAS · M8 + M8A</p><p class="t">CM-CIS Bundle</p><p class="d">Both complete packs, 100 practice questions · <strong>S$49</strong></p></a>'
                 '<a class="pick" href="/sci-cgi/">' + cover("comgi") + '<p class="m">SCI · ComGI</p><p class="t">Commercial General Insurance</p><p class="d">Notes and a 50-question mock · <strong>S$24</strong></p></a>'
-                '<a class="pick" href="#exams">' + cover("bank-starter") + '<p class="m">14 papers</p><p class="t">Sitting a different paper?</p><p class="d">See every exam we cover, from M8 to CAMS</p></a>'
+                '<a class="pick" href="#exams">' + cover("all-exams") + '<p class="m">All exams</p><p class="t">Sitting a different paper?</p><p class="d">See all 14 papers we cover, from M8 to CAMS</p></a>'
                 '</div></div></section><main>')
     body.append('<h2 id="exams">All licensing exams</h2><p class="sub">Pick your paper to see what\'s inside each pack.</p>')
     for gname, paths in PRO_GROUPS:
@@ -1317,7 +1320,35 @@ def build():
     write(OUT + "/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     urls = [BASE + "/"] + [f"{BASE}/{p['path']}/" for p in PAGES] + [f"{BASE}/{pr['path']}/" for pr in PRACTICE] + [f"{BASE}/{x}/" for x in extra_paths()] + [f"{BASE}/{path}/" for path, _, _ in EXTRA_PSLE + GEN_PSLE]
     write(OUT + "/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-          "".join(f"  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+          "".join(f"  <url><loc>{u}</loc><lastmod>{lastmod_for(u)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+    save_lastmods()
+
+# Sitemap <lastmod>: a page's date only moves when its content changes (Google stops trusting
+# lastmod if every page shows today's date). lastmod.json stores {url: [date, content hash]}.
+import hashlib as _hl
+_LM_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "lastmod.json")
+try:
+    _LM = json.load(open(_LM_FILE))
+except Exception:
+    _LM = {}
+
+def lastmod_for(u):
+    rel = u[len(BASE):].strip("/")
+    f = os.path.join(OUT, rel, "index.html") if rel else os.path.join(OUT, "index.html")
+    try:
+        txt = open(f, encoding="utf-8").read().replace(TODAY, "")
+    except FileNotFoundError:
+        return TODAY
+    h = _hl.sha1(txt.encode()).hexdigest()[:16]
+    old = _LM.get(u)
+    if old and old[1] == h:
+        return old[0]
+    _LM[u] = [TODAY, h]
+    return TODAY
+
+def save_lastmods():
+    with open(_LM_FILE, "w") as fh:
+        json.dump(_LM, fh, indent=0, sort_keys=True)
 
 if __name__ == "__main__":
     build(); print("built", OUT)
