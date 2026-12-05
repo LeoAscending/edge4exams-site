@@ -314,6 +314,7 @@ nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:
 .three b{display:block;font-family:var(--serif);font-size:22px;margin-bottom:6px}
 .three p{margin:0;color:var(--muted);line-height:1.55}
 /* doors / small PSLE strip */
+.bookart{display:block;width:100%;max-width:300px;height:auto;margin:0 auto;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px rgba(19,35,63,.28)}
 .bookcover{aspect-ratio:2/3;max-width:300px;margin:0 auto;background:#13233f;color:#f6f3ec;border-radius:4px 10px 10px 4px;padding:28px 26px;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(19,35,63,.28);border-left:10px solid #0c1830}
 .bookcover .bk{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 .bookcover .bt{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;margin:auto 0 14px}
@@ -1019,15 +1020,14 @@ BOOK = dict(
 )
 
 def book_cover_html():
-    return ('<div class="bookcover" role="img" aria-label="Spread Before You Stack by Jesse Lin, book cover">'
-            '<span class="bk">A Kindle book</span><span class="bt">Spread<br>before<br>you stack</span>'
-            '<span class="bs">How to buy insurance in the right order</span><span class="ba">Jesse Lin</span></div>')
+    return ('<img class="bookart" src="/img/spread-before-you-stack.webp" width="600" height="960" '
+            'alt="Cover of Spread Before You Stack by Jesse Lin: a stuntman falls past a tall, wobbly stack of mattresses towards a wide, even spread of them">')
 
 def book_ld():
     url = f"{BASE}/{BOOK['path']}/"
     return {"@context": "https://schema.org", "@type": "Book", "name": f"{BOOK['h1']}: {BOOK['subtitle']}", "url": url,
             "author": {"@type": "Person", "name": BOOK["author"]}, "inLanguage": "en", "bookFormat": "https://schema.org/EBook",
-            "description": BOOK["desc"], "sameAs": BOOK["amazon"],
+            "description": BOOK["desc"], "sameAs": BOOK["amazon"], "image": BASE + "/img/spread-before-you-stack.webp",
             "workExample": {"@type": "Book", "bookFormat": "https://schema.org/EBook", "url": BOOK["amazon"], "identifier": BOOK["asin"]}}
 
 def book_page():
@@ -1040,7 +1040,7 @@ def book_page():
             f'<p><a class="btn" href="{b["amazon"]}">Get it on Amazon Kindle</a> <a class="btn btn-outline" href="{g(b["checklist"])}">Free one-page checklist</a></p>'
             f'<small>By {esc(b["author"])} · {esc(b["price"])}</small></div>'
             f'<div>{book_cover_html()}</div></div></section>')
-    body = [head(b["title"] + " | Edge 4 Exams", b["desc"], url, [ORG, crumbs, book_ld(), faq_ld(b["faq"])], md=f"/{b['path']}.md", hero=hero)]
+    body = [head(b["title"] + " | Edge 4 Exams", b["desc"], url, [ORG, crumbs, book_ld(), faq_ld(b["faq"])], md=f"/{b['path']}.md", og="og-book.jpg", hero=hero)]
     body.append('<h2>The three stages, in order</h2><div class="three">' + "".join(f"<div><b>{esc(h)}</b><p>{esc(t)}</p></div>" for h, t in b["stages"]) + "</div>")
     body.append('<h2>Inside the book</h2><ul class="ticks">' + "".join(f"<li>{esc(x)}</li>" for x in b["inside"]) + "</ul>")
     body.append('<p>Written for readers in Singapore, with notes for readers everywhere else. This is general education, not financial advice, and it does not recommend any insurer or product.</p>')
