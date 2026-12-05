@@ -33,6 +33,10 @@ Each page has a plain Markdown copy (same content as the web page).
 - [CMFAS HI practice questions, free with answers](https://edge4exams.com/cmfas-hi-practice-questions.md)
 - [CMFAS RES1B practice questions, free with answers](https://edge4exams.com/cmfas-res1b-practice-questions.md)
 - [CMFAS CM-EIP practice questions, free with answers](https://edge4exams.com/cmfas-cm-eip-practice-questions.md)
+- [Is there a CMFAS M9 question bank?](https://edge4exams.com/cmfas-m9-question-bank.md): 10 exam-level questions and a night-before list
+- [Is there a CMFAS RES5 question bank?](https://edge4exams.com/cmfas-res5-question-bank.md): 10 exam-level questions and a night-before list
+- [Is there an SCI PGI question bank?](https://edge4exams.com/sci-pgi-question-bank.md): 10 exam-level questions and a night-before list
+- [Is there an SCI ComGI question bank?](https://edge4exams.com/sci-comgi-question-bank.md): 10 exam-level questions and a night-before list
 - [Free CMFAS sample quiz: 10 questions, scored](https://edge4exams.com/cmfas-sample-quiz.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP
 
 ## Find the right pack
@@ -819,6 +823,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: B. The trustee. The trustee holds the scheme's property on trust for unitholders and supervises the manager. The manager decides what to buy but never holds the assets. The trustor (or settlor) is the party who sets up a trust, not the one who holds its assets, so the -ee/-or names are easy to swap under time pressure. The takeaway: if the fund manager collapses, investors' assets are still safe with the trustee, which is the whole point of the structure.
 
+## The night before
+
+1. Read whether the charge comes off your money or goes on the price, because the exam uses both.
+2. With dollar-cost averaging, a fixed amount buys more units when prices are low, so your average cost always ends up at or below the average price.
+3. A fund's price chart understates what investors earned whenever it pays distributions.
+4. The Sharpe ratio only rewards return above what you could earn with no risk at all.
+5. The 7 days are calendar days, not business days, but a Sunday or public holiday at the end never cuts the window short.
+6. “Liquid” does not mean same-day cash. Clients who need money on a fixed date should redeem early.
+7. This is why an authorised fund can never be a concentrated bet on one company, however much the manager likes it.
+8. If the fund manager collapses, investors' assets are still safe with the trustee, which is the whole point of the structure.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CMFAS M8 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m8
@@ -934,6 +951,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. The protection buyer pays the premium; the protection seller pays on default. The protection buyer pays a regular premium (the spread), much like insurance. The protection seller compensates the buyer if a credit event happens. The takeaway: a fund that sells CDS protection is taking on credit risk, much like holding the bond, even if it never buys the bond.
 
+## The night before
+
+1. A call only makes money above strike + premium (here S$10.80), not above the strike.
+2. Time value shrinks to zero at expiry, so an option buyer is always fighting the clock.
+3. Always apply the participation rate first and the cap last. In a strong market, capped products quietly hand the upside to the issuer.
+4. CPPI sells the risky asset as prices fall and buys as they rise. After a sharp fall it can lock into cash for the rest of the term, which is called being cash-locked.
+5. Daily-reset leveraged products lose value in choppy markets even when the index barely moves, so they are unsuitable as long-term holdings.
+6. “Protected” is a strategy, “guaranteed” is a promise. Even then, the promise is only as good as the guarantor.
+7. Two ETFs on the same index can carry quite different risks.
+8. A fund that sells CDS protection is taking on credit risk, much like holding the bond, even if it never buys the bond.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CMFAS M8A Complete Pack (S$29): https://edge4examsg.gumroad.com/l/m8a
@@ -1047,6 +1077,21 @@ Exam details can change. Check the current format with SCI before you book.
    - D. Only the premiums paid in the last year
 
    Answer: C. 100% of the guaranteed benefits, subject to caps. The PPF Scheme, run by SDIC, protects 100% of the guaranteed benefits of life policies, subject to caps where applicable. Non-guaranteed bonuses and the investment value of ILP units are not guaranteed, so they are generally not covered. The takeaway: the safety net covers what the insurer promised, not what the illustration hoped for.
+
+## The night before
+
+1. In the early years of many ILPs, part of every premium never buys units at all.
+2. A 5% spread on the bid price costs 4.76% of the money invested, so you start in a hole before the market moves at all.
+3. As the account value falls or the rate rises with age, the cost of insurance grows and can eat the units until the policy lapses.
+4. Free-look on an ILP is not a guaranteed full refund.
+5. “Irrevocable” really means it, which is why the policy money is also generally protected from the owner's creditors.
+6. If a client wants to leave the money to a parent or sibling and keep creditor protection, a trust nomination is not available.
+7. Projected bonuses are a hope, declared reversionary bonuses are locked in.
+8. The safety net covers what the insurer promised, not what the illustration hoped for.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/cmfas-m9-question-bank/
 
 ## Full pack
 
@@ -1164,6 +1209,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. It would influence a prudent underwriter in deciding whether to accept the risk or on what terms. A material fact is one that would influence the judgement of a prudent underwriter in accepting the risk or setting the premium and terms. It does not matter whether the insured personally thought it important. The takeaway: “I didn't think it mattered” is not a defence for failing to disclose.
 
+## The night before
+
+1. Under-insuring doesn't just cap a total loss; it cuts every partial claim too.
+2. Two policies don't pay twice. Contribution splits one loss so the insured is indemnified, not enriched.
+3. An excess is always deducted; a franchise either pays nothing or pays everything.
+4. First-loss cover pays in full up to the limit, which is why it suits risks where a total loss is unlikely.
+5. Someone who sells his car the day before it is stolen cannot claim, even though his policy is still in force.
+6. Ask what started the unbroken chain, not what happened last.
+7. Subrogation stops the insured profiting twice from one loss, which is a corollary of indemnity.
+8. “I didn't think it mattered” is not a defence for failing to disclose.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
@@ -1276,6 +1334,21 @@ Exam details can change. Check the current format with SCI before you book.
    - D. The insurer pays only if she was hospitalised
 
    Answer: C. The claim is usually excluded as a pre-existing condition. Most standard travel policies exclude pre-existing medical conditions unless they were declared and specifically accepted, or the plan offers that cover. The takeaway: always check the pre-existing condition clause for older travellers or anyone under treatment.
+
+## The night before
+
+1. The legal minimum is narrower than the “third party only” policy sold at the counter.
+2. “Fire and theft” means exactly that, not crashes.
+3. Most flat owners need a separate home contents policy, because their biggest spend (renovation) isn't covered.
+4. When you renovate or buy expensive items, raise the sum insured, or every claim is scaled down.
+5. You can't put a price on a life, so fixed benefits stack.
+6. The PA minimum rose from S$40,000 to S$60,000 in 2017, and many old notes still show the old figure.
+7. Indemnity puts you back where you were, not where you started.
+8. Always check the pre-existing condition clause for older travellers or anyone under treatment.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/sci-pgi-question-bank/
 
 ## Full pack
 
@@ -1392,6 +1465,21 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. ICC (A) is an all-risks cover subject to exclusions; ICC (C) covers named perils only. ICC (A) covers all risks of loss or damage except those specifically excluded. ICC (B) and (C) cover named perils, with (C) the narrowest. The takeaway: A to C runs from widest to narrowest, so cheaper cargo cover usually means more uninsured perils.
 
+## The night before
+
+1. The employer is still liable under WICA for higher-paid office staff; the insurance just isn't compulsory for them.
+2. BI insurance follows physical damage; it is not a standalone loss-of-income policy.
+3. Under CIF the seller arranges the insurance, but it is the buyer who usually claims on it.
+4. Professionals must keep PI cover running (or buy run-off cover) long after the work is done.
+5. Businesses with stock that swings by season need a declaration or floating basis, or a peak-season loss will be scaled down.
+6. The biggest theft risk to a business is often on its own payroll.
+7. Always ask who was injured before picking the policy.
+8. A to C runs from widest to narrowest, so cheaper cargo cover usually means more uninsured perils.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/sci-comgi-question-bank/
+
 ## Full pack
 
 - CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
@@ -1505,6 +1593,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. She is repaid in the weaker alternate currency at the strike rate. In a DCI the investor has effectively sold a currency option. If the alternate currency weakens past the strike, she is repaid in that currency at the strike rate, which is now worth less than her original sum. The takeaway: the enhanced yield comes from taking currency risk you can't walk away from.
 
+## The night before
+
+1. A margin call restores you to the initial margin, which is why it is bigger than people expect.
+2. Daily marking to market is what makes futures safer to trade and more cash-hungry to hold.
+3. A protective put works like insurance, so you pay a premium to cap your downside.
+4. A covered call earns extra income by giving up the upside above the strike.
+5. The notional is only a measuring stick, so the cash at risk is far smaller than the headline amount.
+6. “Principal protected” still carries issuer credit risk and early-exit risk.
+7. The high coupon is the price of taking the share's downside.
+8. The enhanced yield comes from taking currency risk you can't walk away from.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CMFAS M9A Complete Pack (S$24): https://edge4examsg.gumroad.com/l/m9a
@@ -1613,6 +1714,21 @@ Both parts must be passed in the same sitting. Exam details can change, so check
    - D. Nothing, if sales targets were met
 
    Answer: C. Part of the representative's variable income is withheld. Under the balanced scorecard framework, representatives' variable income is determined with reference to their non-sales KPIs, so a poor grade means part of their variable income is withheld. The takeaway: the scorecard hits pay, which is what makes it bite.
+
+## The night before
+
+1. Poor non-sales grades cut a representative's variable pay, however much they sell.
+2. An old DNC check is no defence; recheck every 21 days.
+3. Larger claims can still go to FIDReC mediation for free.
+4. “My fund went down” is not a complaint; “I was mis-sold” is.
+5. CKA is for unlisted products, CAR is for listed ones.
+6. Once an STR is filed, silence towards the client is the law.
+7. Fair dealing is judged by outcomes for customers, not by whether a form was signed.
+8. The scorecard hits pay, which is what makes it bite.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/cmfas-res5-question-bank/
 
 ## Full pack
 
@@ -1728,6 +1844,19 @@ Exam details can change. Check the current format with SCI before you book.
    - D. Only her rider
 
    Answer: A. The MediShield Life component of her plan. The MediShield Life component of an Integrated Shield Plan covers pre-existing conditions. The private insurer's additional cover is assessed separately and generally excludes them. The takeaway: an IP on a pre-existing condition may pay out only at MediShield Life levels.
+
+## The night before
+
+1. Unlike private plans, MediShield Life never excludes a pre-existing condition.
+2. Many older notes still show the S$3,000 cap and deductible cover; both are out of date for new riders.
+3. Work out the deductible first, then the co-payment on what is left.
+4. It is long-term care insurance, so it pays for disability, not hospital bills or a diagnosis.
+5. Memorise the six; the exam likes to slip in an instrumental activity.
+6. “Accelerated” means the money comes out of the death cover.
+7. Never rely on group cover alone; it disappears exactly when you change jobs.
+8. An IP on a pre-existing condition may pay out only at MediShield Life levels.
+
+Every pack is an instant PDF download from Gumroad.
 
 ## Full pack
 
@@ -1846,6 +1975,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. Wednesday (T+2). SGX securities settle on T+2, two market days after the trade date. The cycle was shortened from T+3 to T+2 in 2018, so older materials may still say T+3. The takeaway: payment is due two market days after the trade.
 
+## The night before
+
+1. A big home alone won't make someone an accredited investor.
+2. Meeting a test is not enough; AI status is opt-in.
+3. “Listed” does not mean “simple”; leveraged and inverse products still need CAR.
+4. Experience counts only in the same kind of product, not just any investing.
+5. Insider trading is about possessing the information, not whose name is on the trade.
+6. Volume that only moves between your own pockets is market misconduct.
+7. Mixing client money with firm money is a serious breach, even if none of it goes missing.
+8. Payment is due two market days after the trade.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - Trading Licence Bundle: RES1B + CM-EIP (S$59): https://edge4examsg.gumroad.com/l/trading
@@ -1960,6 +2102,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. 1.4580. EUR/SGD = EUR/USD × USD/SGD = 1.0800 × 1.3500 = 1.4580, so one euro buys about S$1.458. The takeaway: chain the rates so the shared currency (USD) cancels out.
 
+## The night before
+
+1. When a bond trades below par, its yield is above its coupon.
+2. “Safe” bonds can still lose money before maturity.
+3. A high P/E means high expectations, not necessarily an expensive company.
+4. If the price falls and the dividend is unchanged, the yield rises, which can make a struggling share look attractive.
+5. A rights issue at a discount doesn't create value; it spreads the same company over more shares.
+6. Bonus issues and splits change the slices, not the cake.
+7. A REIT below book may be cheap, or the market may doubt its property valuations.
+8. Chain the rates so the shared currency (USD) cancels out.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - Trading Licence Bundle: RES1B + CM-EIP (S$59): https://edge4examsg.gumroad.com/l/trading
@@ -1969,6 +2124,663 @@ Exam details can change. Check the current format with SCI before you book.
 - Week 1: master the formulas (yields, P/E, dividend yield, TERP, bonus issues, NAV, cross rates) using the formula sheet until each takes under a minute.
 - Week 2: cover equities, bonds, unit trusts, ETFs, REITs and portfolio management, then sit the full 90-question mock under a 2.5-hour timer.
 - Last 3 days: redo every question you got wrong and read the trap list the night before.
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# Is there a CMFAS M9 question bank?
+
+Web page: https://edge4exams.com/cmfas-m9-question-bank/
+
+Short answer: no, not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up. What actually helps tonight is practising questions at the same level as the real paper. Here are 10.
+
+## Exam at a glance
+
+- Questions: 100 multiple-choice
+- Time: 2 hours
+- Pass mark: 70% (70 of 100)
+- Administered by: Singapore College of Insurance (SCI)
+
+Exam details can change. Check the current format with SCI before you book.
+
+## What the CMFAS M9 paper really tests
+
+- ILP unit maths: allocation rate, offer vs bid price, what a policy is worth if surrendered early
+- Nominations: trust vs revocable, who can be named, what revokes them
+- Needs analysis: adding up what a family needs and subtracting what they already have
+- Product features: convertible term, riders, bonuses, annuities, what happens when premiums stop
+
+## 10 exam-level questions
+
+1. Mr Lee buys a regular-premium ILP with an annual premium of S$3,600. The first-year allocation rate is 85%, the offer price is S$1.20 and the bid price is 5% below the offer price. If he surrendered straight after buying, what would his units be worth before any surrender charge?
+
+   - A. S$2,907
+   - B. S$3,060
+   - C. S$3,420
+   - D. S$3,249
+
+   Answer: A. S$2,907. Units bought = S$3,600 × 85% ÷ S$1.20 = 2,550. You sell at the bid price, S$1.20 × 95% = S$1.14, so 2,550 × S$1.14 = S$2,907. S$3,060 values the units at the offer price, which you never get when selling. S$3,420 applies only the 5% spread and forgets the allocation rate. The takeaway: an early ILP surrender loses money twice, once on the allocation rate and again on the bid-offer spread.
+
+2. Mr Tan made a revocable nomination on his life policy naming his brother. Three years later he signs a valid will that leaves the policy proceeds to his wife. He dies a year after that. Who receives the policy money?
+
+   - A. His brother, because a nomination always overrides a will
+   - B. It is split equally between his brother and his wife
+   - C. His estate, to be shared under intestacy rules
+   - D. His wife, because the later will revokes the earlier revocable nomination
+
+   Answer: D. His wife, because the later will revokes the earlier revocable nomination. A revocable nomination is revoked by a later will, so the insurer follows the most recent valid instrument. A trust nomination would be different: a will cannot touch it. The takeaway: trust nominations survive a later will, revocable nominations do not.
+
+3. A policy owner has a trust nomination in favour of his wife and two adult children. He now wants to assign the policy to a bank as security for a loan. What must happen first?
+
+   - A. Nothing; he can assign it because he is the policy owner
+   - B. The trust nomination must be revoked first, which needs the consent the law requires
+   - C. He must tell the insurer in writing, and the assignment takes effect
+   - D. The bank must become a trustee of the policy
+
+   Answer: B. The trust nomination must be revoked first, which needs the consent the law requires. A policy under a trust nomination cannot be assigned unless the nomination is revoked, and revoking it needs written consent (from every nominee, or from a trustee who is not the policy owner). Owning the policy does not let him act alone. The takeaway: under a trust nomination, surrender, loans, changes and revocation all need consent, and assignment is not possible until the nomination is revoked.
+
+4. Two years after buying a 10-year renewable and convertible term policy, a client is diagnosed with diabetes. He now wants whole life cover. What does the conversion option give him?
+
+   - A. Nothing, because the diabetes is a material change he must declare
+   - B. Whole life cover, but only after a fresh medical exam
+   - C. The right to convert to a permanent plan without new evidence of insurability, within the policy's conversion terms
+   - D. A refund of the term premiums paid so far
+
+   Answer: C. The right to convert to a permanent plan without new evidence of insurability, within the policy's conversion terms. The point of the convertible feature is that the insurer cannot ask for new medical evidence when the client converts within the terms. The new premium is usually based on his age at conversion, not on his health. The takeaway: convertibility protects insurability, not the old premium rate.
+
+5. A father owns a policy on his 8-year-old son's life with a payor benefit rider. The father dies. What does the rider do?
+
+   - A. Pays the sum assured on the son's policy straight away
+   - B. Cancels the son's policy and refunds the premiums
+   - C. Transfers the policy to the son's mother, who must keep paying
+   - D. Waives the future premiums on the son's policy, within the rider's terms
+
+   Answer: D. Waives the future premiums on the son's policy, within the rider's terms. A payor benefit protects the payer, not the child: if the payer dies (or suffers another covered event), the insurer waives the remaining premiums so the child's cover carries on. The tempting answer, paying the sum assured, mixes it up with a claim on the child's life. The takeaway: payor benefit waives premiums when the payer dies, the child's policy itself keeps running.
+
+6. A participating whole life policy shows reversionary bonuses and a terminal bonus on its latest statement. The owner asks which part is not guaranteed until it is paid out.
+
+   - A. The terminal bonus
+   - B. The reversionary bonuses
+   - C. Both bonuses
+   - D. Neither, because both are declared
+
+   Answer: A. The terminal bonus. Once declared, reversionary bonuses are added to the guaranteed benefits. A terminal bonus is only paid on a claim, maturity or surrender, and the insurer can change it until then. The takeaway: a terminal bonus shown on a statement is a projection, not money in the bank.
+
+7. A family needs S$48,000 a year for 12 years if the breadwinner dies, plus S$300,000 to clear the mortgage. He has S$250,000 of existing life cover and S$80,000 of liquid savings. Ignoring inflation and interest, how much more life cover does he need?
+
+   - A. S$576,000
+   - B. S$546,000
+   - C. S$246,000
+   - D. S$626,000
+
+   Answer: B. S$546,000. Total need = S$48,000 × 12 + S$300,000 = S$876,000. Existing resources = S$250,000 + S$80,000 = S$330,000. Shortfall = S$546,000. S$626,000 forgets the savings; S$246,000 forgets the mortgage. The takeaway: in needs analysis, list every need and every resource before you subtract, because the exam hides one of each.
+
+8. A client stops paying premiums on a regular-premium ILP and takes a premium holiday. What happens to the policy during the holiday?
+
+   - A. Cover stops until premiums restart
+   - B. Nothing is deducted while no premium is paid
+   - C. Insurance and policy charges keep being paid by cancelling units, and the policy can lapse if the units run out
+   - D. The insurer pays the premiums as an automatic loan
+
+   Answer: C. Insurance and policy charges keep being paid by cancelling units, and the policy can lapse if the units run out. During a premium holiday the charges do not stop. They are taken by cancelling units, so the account value falls and the policy can lapse when the units run out. Automatic premium loans belong to traditional policies with cash values, not ILPs. The takeaway: a premium holiday drains the units, it does not freeze the policy.
+
+9. A client buys a life annuity with a 10-year guaranteed payment period and dies after receiving 4 years of payments. What happens?
+
+   - A. Payments continue to his beneficiary for the remaining 6 years
+   - B. Payments stop at death
+   - C. The insurer refunds the premium less payments made
+   - D. His beneficiary receives the 6 years of payments as one lump sum by law
+
+   Answer: A. Payments continue to his beneficiary for the remaining 6 years. A guaranteed period means payments carry on to the beneficiary until the period ends, here for another 6 years, even though the annuitant has died. Without the guarantee, a pure life annuity stops at death. The takeaway: a guaranteed period protects against dying early, at the cost of slightly lower payments.
+
+10. A whole life policy has built up a cash value. The owner misses a premium and the grace period ends. The policy has an automatic premium loan provision. What happens?
+
+   - A. The policy lapses immediately
+   - B. The policy becomes paid-up with a lower sum assured
+   - C. The cash value is paid out to the owner
+   - D. The insurer pays the premium as a loan against the cash value, and the policy stays in force
+
+   Answer: D. The insurer pays the premium as a loan against the cash value, and the policy stays in force. With an automatic premium loan, the insurer advances the overdue premium from the cash value, with interest, and the policy stays in force while there is enough value. A reduced paid-up policy is a separate non-forfeiture option the owner must choose. The takeaway: an automatic premium loan keeps the policy alive, but the loan and interest are taken off the payout.
+
+## The night before
+
+1. An early ILP surrender loses money twice, once on the allocation rate and again on the bid-offer spread.
+2. Trust nominations survive a later will, revocable nominations do not.
+3. Under a trust nomination, surrender, loans, changes and revocation all need consent, and assignment is not possible until the nomination is revoked.
+4. Convertibility protects insurability, not the old premium rate.
+5. Payor benefit waives premiums when the payer dies, the child's policy itself keeps running.
+6. A terminal bonus shown on a statement is a projection, not money in the bank.
+7. In needs analysis, list every need and every resource before you subtract, because the exam hides one of each.
+8. A premium holiday drains the units, it does not freeze the policy.
+9. A guaranteed period protects against dying early, at the cost of slightly lower payments.
+10. An automatic premium loan keeps the policy alive, but the loan and interest are taken off the payout.
+
+Every pack is an instant PDF download from Gumroad.
+
+## Full pack
+
+- CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
+- CM-LIP Bundle: M9 + M9A (S$45): https://edge4examsg.gumroad.com/l/cmlip
+
+More free questions: https://edge4exams.com/cmfas-m9-practice-questions/
+
+## Questions people ask
+
+**Is there a real CMFAS M9 question bank?**
+
+Not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up.
+
+**Are these the real CMFAS M9 exam questions?**
+
+No. Every question here is original, written to the same standard and in the same style as the exam. We never use real or leaked exam questions.
+
+**What should I do the night before my CMFAS M9 paper?**
+
+Do a set of exam-level questions under time pressure, read the explanation for every one you got wrong, then read the one-line takeaways once. Then sleep.
+
+## Sources
+
+- LIA: Your Guide to Nomination of Insurance Nominees (2026): https://www.lia.org.sg/media/4815/ygtnin-english-2026.pdf
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# Is there a CMFAS RES5 question bank?
+
+Web page: https://edge4exams.com/cmfas-res5-question-bank/
+
+Short answer: no, not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up. What actually helps tonight is practising questions at the same level as the real paper. Here are 10.
+
+## Exam at a glance
+
+- Questions: 150 multiple-choice
+- Time: 3 hours
+- Pass mark: 75% Part I, 80% Part II
+- Administered by: Singapore College of Insurance (SCI)
+
+Both parts must be passed in the same sitting. Exam details can change, so check the current format with SCI before you book.
+
+## What the CMFAS RES5 paper really tests
+
+- Who may advise and on what: licensed vs exempt financial advisers, the Register of Representatives
+- Client categories: retail vs accredited investors, and the opt-in rule
+- Conduct: fit and proper criteria, CPD hours, complaints and FIDReC
+- Anti-money laundering: suspicious transaction reports and where they go
+
+## 10 exam-level questions
+
+1. Madam Ong has net personal assets of S$2.6 million, of which S$1.8 million is the net equity in the home she lives in. Her income last year was S$200,000 and her financial assets net of liabilities are S$700,000. Is she an accredited investor on these figures?
+
+   - A. Yes, because her net personal assets exceed S$2 million
+   - B. No, because only S$1 million of her home counts, leaving S$1.8 million
+   - C. Yes, because her income exceeds S$150,000
+   - D. No, because a home can never count towards the test
+
+   Answer: B. No, because only S$1 million of her home counts, leaving S$1.8 million. Her primary residence can count for at most S$1 million of the S$2 million test, so her countable net personal assets are S$0.8 million + S$1 million = S$1.8 million. Her income is under S$300,000 and her net financial assets are under S$1 million, so she meets none of the tests. The takeaway: always cap the home at S$1 million before comparing with S$2 million.
+
+2. A client meets the accredited investor criteria. His financial adviser wants to treat him as an accredited investor so he can be offered products not open to retail investors. What must happen first?
+
+   - A. He must be told in writing what it means and agree to be treated as an accredited investor (opt in)
+   - B. Nothing; meeting the criteria makes him an accredited investor automatically
+   - C. The adviser must notify MAS
+   - D. He must pass a Customer Knowledge Assessment
+
+   Answer: A. He must be told in writing what it means and agree to be treated as an accredited investor (opt in). Since 2019 the accredited investor regime is opt-in: the firm must explain the consequences in writing and the client must consent. He can also withdraw that consent later. The takeaway: qualifying is not enough, the client has to opt in.
+
+3. A representative advises on investment products and life policies. How many structured CPD hours must she complete in a calendar year?
+
+   - A. 6 hours in total
+   - B. 16 hours, of which 6 are core
+   - C. 30 hours, of which 6 are core (ethics, rules and regulations)
+   - D. 36 hours, of which 12 are core
+
+   Answer: C. 30 hours, of which 6 are core (ethics, rules and regulations). Representatives in this category need 6 core hours (ethics or rules and regulations, on accredited courses) plus 24 supplementary hours, 30 in all. 16 hours is the total for representatives who only handle MRTA or group term life. The takeaway: 6 core hours is the same for everyone, the supplementary hours depend on what you advise on.
+
+4. Which of these is NOT one of the fit and proper criteria MAS expects representatives to meet?
+
+   - A. Honesty, integrity and reputation
+   - B. Competence and capability
+   - C. Financial soundness
+   - D. A minimum record of sales in the past year
+
+   Answer: D. A minimum record of sales in the past year. MAS's fit and proper criteria cover integrity, competence and financial soundness. Sales volume is not a fit and proper test; under the balanced scorecard, chasing sales over conduct counts against a representative. The takeaway: fit and proper is about who you are, not how much you sell.
+
+5. A client is unhappy with how his adviser handled a policy switch and goes straight to FIDReC without first complaining to the adviser's firm. What will happen?
+
+   - A. FIDReC will ask him to raise the complaint with the financial institution first
+   - B. FIDReC will adjudicate straight away
+   - C. FIDReC will pass the case to MAS
+   - D. FIDReC will reject the claim permanently
+
+   Answer: A. FIDReC will ask him to raise the complaint with the financial institution first. FIDReC is the next step after the financial institution has had a chance to resolve the complaint. He must first complain to the firm and get its final reply. The takeaway: the firm first, then FIDReC.
+
+6. The firm sends the client its final reply rejecting his complaint. Within what time must he approach FIDReC so it can help him?
+
+   - A. 14 days
+   - B. 6 months
+   - C. 30 days
+   - D. 3 months
+
+   Answer: B. 6 months. He has 6 months from receiving the financial institution's final reply to bring the dispute to FIDReC. The takeaway: the 6-month clock starts from the firm's final reply, not from the original problem.
+
+7. Which of these may give financial advice in Singapore without holding a financial adviser's licence, as an exempt financial adviser?
+
+   - A. A tax agent
+   - B. A property agency
+   - C. A sole-proprietor financial blogger
+   - D. A bank licensed under the Banking Act
+
+   Answer: D. A bank licensed under the Banking Act. Banks, licensed insurers and certain other licensed financial institutions are exempt financial advisers: they can advise without a separate FA licence, but their representatives must still meet the rules. The takeaway: exempt means exempt from holding the licence, not exempt from the rules.
+
+8. A firm has lodged the notification to appoint a new representative and certified that he is fit and proper. When may he start giving advice?
+
+   - A. As soon as the form is submitted
+   - B. After 14 days, unless MAS objects
+   - C. Once his name has been entered in MAS's public register of representatives
+   - D. After he completes his first year of CPD
+
+   Answer: C. Once his name has been entered in MAS's public register of representatives. Only individuals whose names appear on the public register may carry out the regulated activities. Until then he must not advise clients. The takeaway: no name on the register, no advice.
+
+9. A representative suspects that a client's large single-premium payment is linked to money laundering. To whom is a suspicious transaction report made?
+
+   - A. The Suspicious Transaction Reporting Office (STRO) of the Commercial Affairs Department
+   - B. The Monetary Authority of Singapore
+   - C. FIDReC
+   - D. The client's bank
+
+   Answer: A. The Suspicious Transaction Reporting Office (STRO) of the Commercial Affairs Department. Suspicious transaction reports go to STRO, part of the Commercial Affairs Department of the Singapore Police Force, usually through the firm's compliance officer. MAS supervises firms' AML controls but does not receive the reports. The takeaway: STRO receives the report, MAS checks that firms have proper controls.
+
+10. A client's accredited investor status was confirmed last year. He now tells his adviser he no longer wants to be treated as an accredited investor. What happens?
+
+   - A. He cannot change it for 3 years
+   - B. He must ask MAS to remove his status
+   - C. He must sell all products bought as an accredited investor
+   - D. He can withdraw his consent, and the firm must then stop treating him as an accredited investor
+
+   Answer: D. He can withdraw his consent, and the firm must then stop treating him as an accredited investor. Consent to be treated as an accredited investor can be withdrawn at any time. After a short notice period, the firm must stop treating him as an accredited investor and give him the protections of a retail investor. The takeaway: opting in is voluntary, and so is opting out.
+
+## The night before
+
+1. Always cap the home at S$1 million before comparing with S$2 million.
+2. Qualifying is not enough, the client has to opt in.
+3. 6 Core hours is the same for everyone, the supplementary hours depend on what you advise on.
+4. Fit and proper is about who you are, not how much you sell.
+5. The firm first, then FIDReC.
+6. The 6-month clock starts from the firm's final reply, not from the original problem.
+7. Exempt means exempt from holding the licence, not exempt from the rules.
+8. No name on the register, no advice.
+9. STRO receives the report, MAS checks that firms have proper controls.
+10. Opting in is voluntary, and so is opting out.
+
+Every pack is an instant PDF download from Gumroad.
+
+## Full pack
+
+- CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5
+
+More free questions: https://edge4exams.com/cmfas-res5-practice-questions/
+
+## Questions people ask
+
+**Is there a real CMFAS RES5 question bank?**
+
+Not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up.
+
+**Are these the real CMFAS RES5 exam questions?**
+
+No. Every question here is original, written to the same standard and in the same style as the exam. We never use real or leaked exam questions.
+
+**What should I do the night before my CMFAS RES5 paper?**
+
+Do a set of exam-level questions under time pressure, read the explanation for every one you got wrong, then read the one-line takeaways once. Then sleep.
+
+## Sources
+
+- MAS FAQs on the definition of accredited investor and the opt-in process: https://www.mas.gov.sg/-/media/MAS/Regulations-and-Financial-Stability/Regulations-Guidance-and-Licensing/Securities-Futures-and-Fund-Management/IID-FAQs/FAQs-on-the-Definition-of-Accredited-Investor-and-Opt-In-Process_4-Feb-2019.pdf
+- IBF: CPD requirements for appointed representatives of financial advisers: https://www.ibf.org.sg/home/for-individuals/cpd-requirements/faa-cpd
+- MAS FAQs on minimum entry and examination requirements (fit and proper: integrity, competence, financial soundness): https://www.mas.gov.sg/-/media/MAS/Regulations-and-Financial-Stability/Regulations-Guidance-and-Licensing/Financial-Advisers/FAQ/FAQs-on-Minimum-Entry-and-Examination-Requirements-for-Representatives-of-Licensed-Financial-Adviser.pdf
+- MoneySense: resolving a dispute with a financial institution (FIDReC within 6 months): https://www.moneysense.gov.sg/resolving-a-dispute-with-a-financial-institution/
+- MAS: appointing a representative for licensed or exempt financial advisers: https://www.mas.gov.sg/regulation/capital-markets/appointing-a-representative-for-licensed-fas-or-exempt-fas
+- MAS Notice FAA-N06 on prevention of money laundering (financial advisers): https://www.mas.gov.sg/regulation/notices/notice-faa-n06
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# Is there an SCI PGI question bank?
+
+Web page: https://edge4exams.com/sci-pgi-question-bank/
+
+Short answer: no, not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up. What actually helps tonight is practising questions at the same level as the real paper. Here are 10.
+
+## Exam at a glance
+
+- Questions: 50 multiple-choice
+- Time: 75 minutes
+- Pass mark: 70% (35 of 50)
+- Administered by: Singapore College of Insurance (SCI)
+
+Exam details can change. Check the current format with SCI before you book.
+
+## What the SCI PGI paper really tests
+
+- Motor: what each cover pays, the Motor Claims Framework, excesses
+- Home: average, excess, contribution between two policies, indemnity vs new for old
+- Maid insurance: MOM's minimum medical and personal accident cover
+- Principles in a scenario: proximate cause, subrogation, contribution
+
+## 10 exam-level questions
+
+1. A driver has a minor accident late on Saturday night. There is no visible damage and he does not plan to claim. Under the GIA Motor Claims Framework, by when must he report it to his insurer?
+
+   - A. He doesn't need to, because there is no damage and no claim
+   - B. Within 72 hours
+   - C. Within 7 days
+   - D. Within 24 hours or by the next working day, so by the end of Monday
+
+   Answer: D. Within 24 hours or by the next working day, so by the end of Monday. Every accident must be reported within 24 hours or by the next working day, however minor and even if no one claims. For a Saturday-night accident the next working day is Monday. The takeaway: report every accident, claim or no claim.
+
+2. A migrant domestic worker's covered hospital bill is S$35,000. Her employer's medical insurance meets only MOM's minimum requirements for policies starting on or after 1 July 2023. How much does the employer pay?
+
+   - A. S$5,000
+   - B. S$0
+   - C. S$8,750
+   - D. S$20,000
+
+   Answer: A. S$5,000. The insurer pays the first S$15,000 in full. Above that, the insurer pays 75% and the employer 25%: 25% × S$20,000 = S$5,000. S$8,750 applies 25% to the whole bill. The takeaway: the 25% co-payment only applies to the part of the bill above S$15,000.
+
+3. A storm tears tiles off a house roof. An hour later rain pours through the gap and ruins a sofa. The home policy covers storm damage and has no relevant exclusion. Is the sofa covered?
+
+   - A. No, because rain is not a storm
+   - B. Yes, because the storm is the proximate cause of the damage
+   - C. No, because the sofa is contents, not building
+   - D. Only if the rain was heavier than normal
+
+   Answer: B. Yes, because the storm is the proximate cause of the damage. Proximate cause is the dominant, effective cause in an unbroken chain of events. The storm started the chain and the rain damage followed directly from it, so the loss is storm damage. The takeaway: look for the cause that set the chain going, not the last thing that touched the item.
+
+4. Home contents are insured with Insurer A for S$40,000 and Insurer B for S$60,000. Both policies cover the loss on the same terms and have a contribution clause. A burglary causes a S$15,000 loss. How much does Insurer A pay?
+
+   - A. S$15,000
+   - B. S$7,500
+   - C. S$6,000
+   - D. S$9,000
+
+   Answer: C. S$6,000. Under rateable proportion, each insurer pays in proportion to its sum insured: S$15,000 × 40,000 ÷ 100,000 = S$6,000 (and B pays S$9,000). S$7,500 splits it equally, which is not how contribution works when the sums insured differ. The takeaway: contribution stops you collecting twice, and the split follows the sums insured.
+
+5. Contents worth S$80,000 are insured for S$60,000 under a policy with an average clause and a S$500 excess. The policy applies average first and then the excess. A fire causes a S$12,000 loss. How much is paid?
+
+   - A. S$11,500
+   - B. S$8,500
+   - C. S$9,000
+   - D. S$8,625
+
+   Answer: B. S$8,500. Average: S$12,000 × 60,000 ÷ 80,000 = S$9,000. Then the excess: S$9,000 − S$500 = S$8,500. S$8,625 takes the excess off first. The takeaway: read which comes first, average or excess, because the order changes the answer.
+
+6. On day 3 of a 10-day trip, a traveller falls ill, is advised by a doctor to stop travelling and flies home early. Which travel benefit pays for the unused parts of the trip?
+
+   - A. Trip cancellation
+   - B. Travel delay
+   - C. Personal liability
+   - D. Trip curtailment
+
+   Answer: D. Trip curtailment. Cancellation applies before you leave. Cutting a trip short after it has started is curtailment. The takeaway: cancellation is before departure, curtailment is after.
+
+7. A car policy covers any authorised driver but adds an extra excess for drivers under 25. The owner's 22-year-old son, who is not named on the policy, drives with permission and damages the car. What happens to the own-damage claim?
+
+   - A. It is paid, less the normal excess plus the young-driver excess
+   - B. It is rejected because he is not named
+   - C. It is paid with no excess
+   - D. It is paid only if the son is found not at fault
+
+   Answer: A. It is paid, less the normal excess plus the young-driver excess. He is an authorised driver, so the policy responds, but the extra excess in the policy terms applies on top of the standard one. The takeaway: an extra excess reduces a claim, it doesn't cancel it.
+
+8. A neighbour's renovation contractor cracks a pipe, flooding a flat. The flat owner's insurer pays her claim and then takes action against the contractor to recover what it paid. Which principle is this?
+
+   - A. Contribution
+   - B. Average
+   - C. Subrogation
+   - D. Utmost good faith
+
+   Answer: C. Subrogation. Subrogation lets the insurer, after paying, step into the insured's shoes and recover from the party who caused the loss. Contribution is about sharing a loss between two insurers of the same risk. The takeaway: subrogation goes after the wrongdoer, contribution goes after the other insurer.
+
+9. A 5-year-old television is stolen. The home contents policy pays on an indemnity basis, not new for old. What is paid?
+
+   - A. The price of a new equivalent TV
+   - B. The cost of a new equivalent TV less a deduction for wear, tear and depreciation
+   - C. What the owner originally paid
+   - D. Nothing, because electronics are excluded
+
+   Answer: B. The cost of a new equivalent TV less a deduction for wear, tear and depreciation. Indemnity puts the insured back where they were just before the loss, so a deduction is made for age and wear. New for old pays the full replacement cost. The takeaway: indemnity means no better off than before the loss.
+
+10. A man with a personal accident policy collapses and dies of a heart attack while jogging. There was no fall, collision or other external event. Does the accidental death benefit pay?
+
+   - A. No, because death from an illness is not accidental bodily injury
+   - B. Yes, because he died while exercising
+   - C. Yes, because the death was sudden
+   - D. Only if he had declared his heart condition
+
+   Answer: A. No, because death from an illness is not accidental bodily injury. Personal accident cover pays for bodily injury caused solely by accidental, violent, external and visible means. A heart attack is an illness, not an accident, however suddenly it happens. The takeaway: sudden is not the same as accidental.
+
+## The night before
+
+1. Report every accident, claim or no claim.
+2. The 25% co-payment only applies to the part of the bill above S$15,000.
+3. Look for the cause that set the chain going, not the last thing that touched the item.
+4. Contribution stops you collecting twice, and the split follows the sums insured.
+5. Read which comes first, average or excess, because the order changes the answer.
+6. Cancellation is before departure, curtailment is after.
+7. An extra excess reduces a claim, it doesn't cancel it.
+8. Subrogation goes after the wrongdoer, contribution goes after the other insurer.
+9. Indemnity means no better off than before the loss.
+10. Sudden is not the same as accidental.
+
+Every pack is an instant PDF download from Gumroad.
+
+## Full pack
+
+- CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
+- SCI PGI Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/pgi
+
+More free questions: https://edge4exams.com/sci-pgi-practice-questions/
+
+## Questions people ask
+
+**Is there a real SCI PGI question bank?**
+
+Not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up.
+
+**Are these the real SCI PGI exam questions?**
+
+No. Every question here is original, written to the same standard and in the same style as the exam. We never use real or leaked exam questions.
+
+**What should I do the night before my SCI PGI paper?**
+
+Do a set of exam-level questions under time pressure, read the explanation for every one you got wrong, then read the one-line takeaways once. Then sleep.
+
+## Sources
+
+- GIA: Motor Claims Framework: https://gia.org.sg/motor-insurance/22-premium-renewal-of-policy/348-motor-claims-framewor
+- MOM: insurance requirements for migrant domestic workers: https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/eligibility-and-requirements/insurance-requirements
+
+Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
+
+## About
+
+Edge 4 Exams Singapore (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams: CMFAS, SCI, CEA RES and CAMS. Written by a former financial adviser with 9 years in the Singapore industry. Checkout and instant PDF downloads are on Gumroad: https://edge4examsg.gumroad.com/ . Independent study aids, not affiliated with SCI, IBF, MAS, CEA or ACAMS. Every question is original; no leaked or real exam questions.
+
+
+---
+
+# Is there an SCI ComGI question bank?
+
+Web page: https://edge4exams.com/sci-comgi-question-bank/
+
+Short answer: no, not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up. What actually helps tonight is practising questions at the same level as the real paper. Here are 10.
+
+## Exam at a glance
+
+- Questions: 50 multiple-choice
+- Time: 75 minutes
+- Pass mark: 70% (35 of 50)
+- Administered by: Singapore College of Insurance (SCI)
+
+Exam details can change. Check the current format with SCI before you book.
+
+## What the SCI ComGI paper really tests
+
+- Business interruption: gross profit, increased cost of working, the indemnity period
+- Marine: Institute Cargo Clauses, general average
+- Liability: public vs products liability, D&O, contractors' all risks
+- Property and crime: fire policy perils, burglary, money and fidelity
+
+## 10 exam-level questions
+
+1. After a fire, a shop's turnover during the indemnity period falls by S$400,000. Its rate of gross profit is 35%. It also spent S$30,000 on temporary premises, which saved S$100,000 of turnover. How much does the business interruption policy pay?
+
+   - A. S$170,000
+   - B. S$140,000
+   - C. S$175,000
+   - D. S$430,000
+
+   Answer: A. S$170,000. Loss of gross profit = 35% × S$400,000 = S$140,000. Increased cost of working is paid up to the gross profit it saved (35% × S$100,000 = S$35,000), so the full S$30,000 is paid. Total S$170,000. S$175,000 pays the economic limit instead of the actual cost. The takeaway: increased cost of working is capped at the gross profit it saves, and you pay the actual cost if it is lower.
+
+2. A ship worth S$3 million carries cargo worth S$1.5 million. To save the voyage, the master incurs S$180,000 of general average expenses. How much does the cargo owner contribute?
+
+   - A. S$90,000
+   - B. S$120,000
+   - C. S$60,000
+   - D. S$180,000
+
+   Answer: C. S$60,000. General average is shared in proportion to the values saved: S$180,000 × 1.5 ÷ 4.5 = S$60,000 (the shipowner pays S$120,000). S$90,000 splits it equally. The takeaway: everyone who benefits from the sacrifice shares it, in proportion to value.
+
+3. Goods insured on Institute Cargo Clauses (A) are discharged from the ocean vessel at the final port and left in the port area. Before reaching the consignee's warehouse they are damaged on day 70 after discharge. No extension was agreed. Are they covered?
+
+   - A. Yes, because ICC (A) covers all risks
+   - B. Yes, until the goods reach the final warehouse however long it takes
+   - C. No, because ICC (A) ends at the port
+   - D. No, because cover ended 60 days after discharge from the vessel
+
+   Answer: D. No, because cover ended 60 days after discharge from the vessel. Under the transit clause, cover ends at whichever comes first: delivery to the final warehouse, storage outside the ordinary course of transit, or 60 days after discharge from the ocean vessel at the final port. The takeaway: 'all risks' is about the perils, the transit clause decides how long cover lasts.
+
+4. During opening hours, a customer walks into a jewellery shop and slips a ring into her pocket. There is no forced entry. Will a standard burglary policy pay?
+
+   - A. Yes, because it is theft from the premises
+   - B. No, because burglary cover needs forcible and violent entry or exit
+   - C. Yes, if the police are told within 24 hours
+   - D. No, because jewellery is never covered
+
+   Answer: B. No, because burglary cover needs forcible and violent entry or exit. A standard burglary policy covers theft involving forcible and violent entry to or exit from the premises. Shoplifting during opening hours is not burglary. The takeaway: no forced entry or exit, no burglary claim.
+
+5. A company is insolvent and cannot indemnify its directors, who are being sued for wrongful acts. Which part of a directors' and officers' (D&O) policy responds?
+
+   - A. Side A, which pays the directors directly when the company cannot
+   - B. Side B, which reimburses the company
+   - C. Side C, which covers the company's own securities claims
+   - D. None, because insolvency is excluded
+
+   Answer: A. Side A, which pays the directors directly when the company cannot. Side A covers directors personally when the company cannot or may not indemnify them. Side B reimburses the company when it has indemnified them. The takeaway: Side A protects the director when the company can't.
+
+6. While building an office block, a contractor's crane swings and damages the building next door. The contractor has a contractors' all risks (CAR) policy. Which section responds?
+
+   - A. Section I, material damage to the works
+   - B. Neither, because crane damage is excluded
+   - C. Both sections share the loss equally
+   - D. Section II, third-party liability
+
+   Answer: D. Section II, third-party liability. Section I covers damage to the contract works themselves. Damage to someone else's property is third-party liability, which is Section II. The takeaway: your own works are Section I, other people's property is Section II.
+
+7. An employee carrying the day's takings to the bank is robbed on the way. Which policy is designed for this loss?
+
+   - A. Fidelity guarantee
+   - B. Public liability
+   - C. Money insurance
+   - D. Burglary
+
+   Answer: C. Money insurance. Money insurance covers cash in transit and cash on the premises. Fidelity guarantee covers dishonesty by employees, which this is not. The takeaway: theft by outsiders is money insurance, theft by your own staff is fidelity guarantee.
+
+8. A warehouse insured under a standard fire policy is damaged by flood water after heavy rain. The policy has no extensions. Is the flood damage covered?
+
+   - A. Yes, a fire policy covers all damage to the building
+   - B. No, flood needs to be added as an extension (special perils)
+   - C. Yes, because flood follows a storm
+   - D. Only the stock is covered
+
+   Answer: B. No, flood needs to be added as an extension (special perils). A standard fire policy covers fire, lightning and limited explosion risks. Flood, windstorm and similar perils need to be added as extensions. The takeaway: a fire policy is narrow until you add the perils you need.
+
+9. A food manufacturer's packaged snacks make customers ill in their own homes. They sue the manufacturer. Which liability cover responds?
+
+   - A. Public liability
+   - B. Employer's liability
+   - C. Professional indemnity
+   - D. Products liability
+
+   Answer: D. Products liability. Injury caused by a product after it has left the insured's premises falls under products liability. Public liability covers injury from the insured's premises or activities. The takeaway: on your premises is public liability, after the product leaves is products liability.
+
+10. A fire hits a factory on the last day of the period of insurance. Its business interruption cover has a 12-month indemnity period, and profits are affected for 9 months. How long are losses covered?
+
+   - A. For 9 months, because the indemnity period runs from the date of the damage
+   - B. Only for the last day of the policy
+   - C. For 12 months, whatever the actual loss
+   - D. Only if the policy is renewed
+
+   Answer: A. For 9 months, because the indemnity period runs from the date of the damage. The indemnity period starts on the date of the damage and lasts up to the period chosen, regardless of when the period of insurance ends. The insured recovers the 9 months of actual loss. The takeaway: the period of insurance is when the damage must happen, the indemnity period is how long the losses are paid.
+
+## The night before
+
+1. Increased cost of working is capped at the gross profit it saves, and you pay the actual cost if it is lower.
+2. Everyone who benefits from the sacrifice shares it, in proportion to value.
+3. 'All risks' is about the perils, the transit clause decides how long cover lasts.
+4. No forced entry or exit, no burglary claim.
+5. Side A protects the director when the company can't.
+6. Your own works are Section I, other people's property is Section II.
+7. Theft by outsiders is money insurance, theft by your own staff is fidelity guarantee.
+8. A fire policy is narrow until you add the perils you need.
+9. On your premises is public liability, after the product leaves is products liability.
+10. The period of insurance is when the damage must happen, the indemnity period is how long the losses are paid.
+
+Every pack is an instant PDF download from Gumroad.
+
+## Full pack
+
+- CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
+- SCI ComGI Notes + 50-Question Mock (S$24): https://edge4examsg.gumroad.com/l/comgi
+
+More free questions: https://edge4exams.com/sci-comgi-practice-questions/
+
+## Questions people ask
+
+**Is there a real SCI ComGI question bank?**
+
+Not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up.
+
+**Are these the real SCI ComGI exam questions?**
+
+No. Every question here is original, written to the same standard and in the same style as the exam. We never use real or leaked exam questions.
+
+**What should I do the night before my SCI ComGI paper?**
+
+Do a set of exam-level questions under time pressure, read the explanation for every one you got wrong, then read the one-line takeaways once. Then sleep.
+
+## Sources
+
+- Institute Cargo Clauses (A) 1/1/09, Clause 8 (Transit Clause): https://www.acerislaw.com/wp-content/uploads/2020/06/Cargo-Clauses-A.pdf
 
 Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.
 

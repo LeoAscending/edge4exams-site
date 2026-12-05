@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. The MediShield Life component of her plan. The MediShield Life component of an Integrated Shield Plan covers pre-existing conditions. The private insurer's additional cover is assessed separately and generally excludes them. The takeaway: an IP on a pre-existing condition may pay out only at MediShield Life levels.
 
+## The night before
+
+1. Unlike private plans, MediShield Life never excludes a pre-existing condition.
+2. Many older notes still show the S$3,000 cap and deductible cover; both are out of date for new riders.
+3. Work out the deductible first, then the co-payment on what is left.
+4. It is long-term care insurance, so it pays for disability, not hospital bills or a diagnosis.
+5. Memorise the six; the exam likes to slip in an instrumental activity.
+6. “Accelerated” means the money comes out of the death cover.
+7. Never rely on group cover alone; it disappears exactly when you change jobs.
+8. An IP on a pre-existing condition may pay out only at MediShield Life levels.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - HI Complete Bundle: Parts 1 and 2 + Trap List (S$25): https://edge4examsg.gumroad.com/l/hibundle

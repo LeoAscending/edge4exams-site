@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. It would influence a prudent underwriter in deciding whether to accept the risk or on what terms. A material fact is one that would influence the judgement of a prudent underwriter in accepting the risk or setting the premium and terms. It does not matter whether the insured personally thought it important. The takeaway: “I didn't think it mattered” is not a defence for failing to disclose.
 
+## The night before
+
+1. Under-insuring doesn't just cap a total loss; it cuts every partial claim too.
+2. Two policies don't pay twice. Contribution splits one loss so the insured is indemnified, not enriched.
+3. An excess is always deducted; a franchise either pays nothing or pays everything.
+4. First-loss cover pays in full up to the limit, which is why it suits risks where a total loss is unlikely.
+5. Someone who sells his car the day before it is stolen cannot claim, even though his policy is still in force.
+6. Ask what started the unbroken chain, not what happened last.
+7. Subrogation stops the insured profiting twice from one loss, which is a corollary of indemnity.
+8. “I didn't think it mattered” is not a defence for failing to disclose.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi

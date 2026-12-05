@@ -87,6 +87,21 @@ Both parts must be passed in the same sitting. Exam details can change, so check
 
    Answer: C. Part of the representative's variable income is withheld. Under the balanced scorecard framework, representatives' variable income is determined with reference to their non-sales KPIs, so a poor grade means part of their variable income is withheld. The takeaway: the scorecard hits pay, which is what makes it bite.
 
+## The night before
+
+1. Poor non-sales grades cut a representative's variable pay, however much they sell.
+2. An old DNC check is no defence; recheck every 21 days.
+3. Larger claims can still go to FIDReC mediation for free.
+4. “My fund went down” is not a complaint; “I was mis-sold” is.
+5. CKA is for unlisted products, CAR is for listed ones.
+6. Once an STR is filed, silence towards the client is the law.
+7. Fair dealing is judged by outcomes for customers, not by whether a form was signed.
+8. The scorecard hits pay, which is what makes it bite.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/cmfas-res5-question-bank/
+
 ## Full pack
 
 - CMFAS RES5 Exam Notes and Mock (S$39): https://edge4examsg.gumroad.com/l/res5

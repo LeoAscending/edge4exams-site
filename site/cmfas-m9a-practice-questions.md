@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. She is repaid in the weaker alternate currency at the strike rate. In a DCI the investor has effectively sold a currency option. If the alternate currency weakens past the strike, she is repaid in that currency at the strike rate, which is now worth less than her original sum. The takeaway: the enhanced yield comes from taking currency risk you can't walk away from.
 
+## The night before
+
+1. A margin call restores you to the initial margin, which is why it is bigger than people expect.
+2. Daily marking to market is what makes futures safer to trade and more cash-hungry to hold.
+3. A protective put works like insurance, so you pay a premium to cap your downside.
+4. A covered call earns extra income by giving up the upside above the strike.
+5. The notional is only a measuring stick, so the cash at risk is far smaller than the headline amount.
+6. “Principal protected” still carries issuer credit risk and early-exit risk.
+7. The high coupon is the price of taking the share's downside.
+8. The enhanced yield comes from taking currency risk you can't walk away from.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CMFAS M9A Complete Pack (S$24): https://edge4examsg.gumroad.com/l/m9a

@@ -162,6 +162,8 @@ summary{font-weight:600;cursor:pointer}
 .facts div{background:var(--card);padding:12px 14px}
 .facts dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .facts dd{margin:2px 0 0;font-family:var(--serif);font-weight:700;font-size:19px}
+.nightbefore{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:4px 22px 20px;margin:36px 0;max-width:900px}
+.nightbefore ol{padding-left:22px}.nightbefore li{margin:6px 0}
 .quiz{list-style:none;padding:0;margin:18px 0;counter-reset:q;max-width:780px}
 .quiz>li{counter-increment:q;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:14px 0;scroll-margin-top:20px}
 .quiz .stem{margin:0 0 10px;font-size:17px}

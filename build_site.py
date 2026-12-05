@@ -373,6 +373,8 @@ summary{font-weight:600;cursor:pointer}
 .facts div{background:var(--card);padding:12px 14px}
 .facts dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .facts dd{margin:2px 0 0;font-family:var(--serif);font-weight:700;font-size:19px}
+.nightbefore{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:4px 22px 20px;margin:36px 0;max-width:900px}
+.nightbefore ol{padding-left:22px}.nightbefore li{margin:6px 0}
 .quiz{list-style:none;padding:0;margin:18px 0;counter-reset:q;max-width:780px}
 .quiz>li{counter-increment:q;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:14px 0;scroll-margin-top:20px}
 .quiz .stem{margin:0 0 10px;font-size:17px}
@@ -576,6 +578,7 @@ def llms_txt():
         L.append(f"- [{p['title']}]({BASE}/{p['path']}.md): {prices}")
     L += ["", f"- New Adviser Complete Set (RES5, M9, M9A, HI): S$79, {g('newadviser')}", f"- Bank Starter Pack (RES5, M8, M8A, M9, M9A, HI): S$99, {g('bank-starter')}", "", "## Free practice questions (original, with worked answers)", ""]
     L += [f"- [{pr['h1']}]({BASE}/{pr['path']}.md)" for pr in PRACTICE]
+    L += [f"- [{qb['h1']}]({BASE}/{qb['path']}.md): 10 exam-level questions and a night-before list" for qb in QBANK]
     L += [f"- [{SAMPLE_QUIZ['h1']}]({BASE}/{SAMPLE_QUIZ['path']}.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP"]
     L += ["", "## Find the right pack", "", f"- [Find my pack]({BASE}/find.md): which pack to buy for each exam, first attempt or retake"]
     if ARTICLES:
@@ -614,6 +617,9 @@ def exam_page(p):
                  md=f"/{path}.md", og=OG.get(path, "og-home.jpg"), psle=psle, hero=phero)]
     for pr in PRACTICE_BY_EXAM.get(path, []):
         body.append(f'<div class="free"><p><strong>Free: {len(pr["questions"])} {esc(pr["short"])} practice questions</strong><br>Original questions with worked answers. Try them before you buy.</p><a class="btn btn-outline" href="/{pr["path"]}/">Try the questions</a></div>')
+        qb = QBANK_BY_PRACTICE.get(pr["path"])
+        if qb:
+            body.append(f'<div class="free"><p><strong>Exam tomorrow? 10 exam-level {esc(qb["short"])} questions</strong><br>Written as hard as the real paper, plus a one-minute list to read the night before.</p><a class="btn btn-outline" href="/{qb["path"]}/">Practise tonight</a></div>')
     if not psle:
         body.append(signup_block())
     if p.get("free"):
@@ -949,6 +955,7 @@ def practice_page(pr):
     body.append("</ol>")
     prods = [x for x in ex["products"] if x[2] in pr["products"]]
     body.append(f'<h2>{esc(pr.get("cta_h", "Want the full " + pr["short"] + " mock?"))}</h2><p class="sub">These {len(pr["questions"])} are a taster. The pack has {esc(pr.get("pack_line", "the full-length original mock, shortcut notes and a trap list, every answer explained"))}.</p>' + cards(prods))
+    body.append(night_before_html(pr, pr["questions"]))
     body.append(f'<h2>A simple {esc(pr["short"])} study plan</h2><ol class="steps">' + "".join(f"<li><span>{esc(s)}</span></li>" for s in pr["plan"]) + "</ol>")
     body.append(f"<h2>{esc(pr['short'])} practice: questions people ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs))
     if pr["sources"]:
@@ -963,9 +970,101 @@ def practice_md(pr):
     L += [f"- {k}: {v}" for k, v in pr["facts"]] + ["", pr["facts_note"], "", "## Practice questions", ""]
     for n, (stem, opts, ok, expl) in enumerate(pr["questions"], 1):
         L += [f"{n}. {stem}", ""] + [f"   - {LETTERS[i]}. {o}" for i, o in enumerate(opts)] + ["", f"   Answer: {LETTERS[ok]}. {opts[ok]}. {expl}", ""]
+    L += night_before_md(pr, pr["questions"])
+    qb = QBANK_BY_PRACTICE.get(pr["path"])
+    if qb: L += [f"More exam-level questions: {BASE}/{qb['path']}/", ""]
     L += ["## Full pack", ""] + [f"- {n} ({pr_}): {g(s)}" for n, pr_, s, i in ex["products"] if s in pr["products"]]
     L += ["", "## Study plan", ""] + [f"- {s}" for s in pr["plan"]] + (["", "## Sources", ""] + [f"- {t}: {u}" for t, u in pr["sources"]] if pr["sources"] else [])
     L += ["", "Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.", "", "## About", "", ABOUT_PRO, ""]
+    return "\n".join(L)
+
+# ---------------------------------------------------------------------------
+# Night-before help. (1) "Question bank" pages (qbank_data.py) for the search people make the night before.
+# (2) A "night before" block on every practice page, built from each question's "The takeaway:" line.
+from qbank_data import QBANK
+PRACTICE_BY_PATH = {pr["path"]: pr for pr in PRACTICE}
+QBANK_BY_PRACTICE = {qb["practice"]: qb for qb in QBANK}
+
+def takeaways(questions):
+    out = []
+    for q in questions:
+        t = q[3].split("The takeaway:", 1)
+        if len(t) == 2:
+            t = t[1].strip(); i = next((k for k, c in enumerate(t) if c.isalpha()), 0); out.append(t[:i] + t[i].upper() + t[i + 1:])
+    return out
+
+def night_before_html(pr, qs, link_more=True):
+    ex = BY[pr["exam_path"]]
+    qb = QBANK_BY_PRACTICE.get(pr["path"])
+    more = ""
+    if link_more and qb:
+        more = f'<p>Want more? <a href="/{qb["path"]}/">10 more {esc(pr["short"])} questions at exam level</a>.</p>'
+    prods = [x for x in ex["products"] if x[2] in pr["products"]]
+    return (f'<div class="nightbefore"><h2>The night before your {esc(pr["short"])} paper</h2>'
+            f'<p class="sub">Everything on this page in one minute. Read it once tonight and once on the way in.</p>'
+            '<ol>' + "".join(f"<li>{esc(t)}</li>" for t in takeaways(qs)) + '</ol>' + more +
+            f'<p><strong>Want a full-length {esc(pr["short"])} mock tonight?</strong> Every pack is an instant PDF download from Gumroad, so you can start in a few minutes.</p>'
+            + cards(prods) + '</div>')
+
+def night_before_md(pr, qs):
+    L = ["## The night before", ""] + [f"{i}. {t}" for i, t in enumerate(takeaways(qs), 1)]
+    return L + ["", "Every pack is an instant PDF download from Gumroad.", ""]
+
+def qbank_faqs(qb, pr):
+    s = qb["short"]
+    return [(f"Is there a real {s} question bank?", "Not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, which is often wrong, or made up."),
+            (f"Are these the real {s} exam questions?", "No. Every question here is original, written to the same standard and in the same style as the exam. We never use real or leaked exam questions."),
+            (f"What should I do the night before my {s} paper?", "Do a set of exam-level questions under time pressure, read the explanation for every one you got wrong, then read the one-line takeaways once. Then sleep.")]
+
+def qbank_page(qb):
+    pr = PRACTICE_BY_PATH[qb["practice"]]; ex = BY[pr["exam_path"]]
+    url = f"{BASE}/{qb['path']}/"
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Edge 4 Exams", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": ex["short"], "item": f"{BASE}/{ex['path']}/"},
+        {"@type": "ListItem", "position": 3, "name": "Question bank", "item": url}]}
+    facts = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in pr["facts"])
+    lead = ("Short answer: no, not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, "
+            "which is often wrong, or made up. What actually helps tonight is practising questions at the same level as the real paper. Here are 10.")
+    hero = (f'<section class="phero"><div class="wrap"><div><p class="crumbs"><a href="/">Edge 4 Exams</a> / <a href="/{ex["path"]}/">{esc(ex["short"])}</a> / Question bank</p>'
+            f'<h1>{esc(qb["h1"])}</h1><p class="lead">{esc(lead)}</p>'
+            f'<p><a class="btn" href="#q1">Start the 10 questions</a> <a class="btn btn-outline" href="#tonight">Skip to the night-before list</a></p></div>'
+            f'<div><dl class="facts">{facts}</dl><p class="note">{esc(pr["facts_note"])}</p></div></div></section>')
+    faqs = qbank_faqs(qb, pr)
+    ld_src = dict(pr, h1=qb["h1"], questions=qb["questions"])
+    body = [head(qb["title"] + " | Edge 4 Exams", qb["desc"], url, [ORG, crumbs, practice_ld(ld_src, url), faq_ld(faqs)], md=f"/{qb['path']}.md",
+                 og=OG.get(pr["exam_path"], "og-home.jpg"), hero=hero)]
+    body.append(f'<h2>What the {esc(qb["short"])} paper really tests</h2><ul class="ticks">' + "".join(f"<li>{esc(t)}</li>" for t in qb["tests"]) + "</ul>")
+    body.append('<h2>10 exam-level questions</h2><p class="sub">Original questions, written as hard as the real paper. Give yourself about a minute each, then open the answer.</p><ol class="quiz">')
+    for n, (stem, opts, ok, expl) in enumerate(qb["questions"], 1):
+        li = "".join(f"<li><b>{LETTERS[i]}</b> {esc(o)}</li>" for i, o in enumerate(opts))
+        body.append(f'<li id="q{n}"><p class="stem">{esc(stem)}</p><ul class="opts">{li}</ul>'
+                    f'<details><summary>Show answer</summary><p><strong>Answer: {LETTERS[ok]}. {esc(opts[ok])}</strong></p><p>{esc(expl)}</p></details></li>')
+    body.append("</ol>")
+    body.append(f'<div id="tonight">{night_before_html(pr, qb["questions"], link_more=False)}</div>')
+    body.append(f'<p>More free questions: <a href="/{pr["path"]}/">8 {esc(pr["short"])} practice questions with answers</a>.</p>')
+    body.append(f"<h2>{esc(qb['short'])} question bank: questions people ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in faqs))
+    if qb["sources"]:
+        body.append('<h2>Sources for the rules in these questions</h2><ul class="ticks">' + "".join(f'<li><a href="{u}" rel="nofollow">{esc(t)}</a></li>' for t, u in qb["sources"]) + "</ul>")
+    body.append(f'<p class="note" style="margin-top:36px">Every question is original, not a real exam question. Independent study aid, not affiliated with SCI, IBF or MAS. Plain-text version: <a href="/{qb["path"]}.md">{qb["path"]}.md</a></p>')
+    body.append(foot(False))
+    return "\n".join(body)
+
+def qbank_md(qb):
+    pr = PRACTICE_BY_PATH[qb["practice"]]; ex = BY[pr["exam_path"]]
+    L = [f"# {qb['h1']}", "", f"Web page: {BASE}/{qb['path']}/", "",
+         "Short answer: no, not one you can legitimately get. The real papers aren't published, and anything sold as the actual questions is either recalled from memory, "
+         "which is often wrong, or made up. What actually helps tonight is practising questions at the same level as the real paper. Here are 10.", "",
+         "## Exam at a glance", ""] + [f"- {k}: {v}" for k, v in pr["facts"]] + ["", pr["facts_note"], "", f"## What the {qb['short']} paper really tests", ""]
+    L += [f"- {t}" for t in qb["tests"]] + ["", "## 10 exam-level questions", ""]
+    for n, (stem, opts, ok, expl) in enumerate(qb["questions"], 1):
+        L += [f"{n}. {stem}", ""] + [f"   - {LETTERS[i]}. {o}" for i, o in enumerate(opts)] + ["", f"   Answer: {LETTERS[ok]}. {opts[ok]}. {expl}", ""]
+    L += night_before_md(pr, qb["questions"])
+    L += ["## Full pack", ""] + [f"- {n} ({p_}): {g(s)}" for n, p_, s, i in ex["products"] if s in pr["products"]]
+    L += ["", f"More free questions: {BASE}/{pr['path']}/", "", "## Questions people ask", ""]
+    for q, a in qbank_faqs(qb, pr): L += [f"**{q}**", "", a, ""]
+    if qb["sources"]: L += ["## Sources", ""] + [f"- {t}: {u}" for t, u in qb["sources"]] + [""]
+    L += ["Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.", "", "## About", "", ABOUT_PRO, ""]
     return "\n".join(L)
 
 # ---------------------------------------------------------------------------
@@ -1274,7 +1373,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')open(false)}
 
 
 def extra_paths():
-    return [SAMPLE_QUIZ["path"], "guides", "find"] + [a["path"] for a in ARTICLES]
+    return [SAMPLE_QUIZ["path"], "guides", "find"] + [a["path"] for a in ARTICLES] + [qb["path"] for qb in QBANK]
 
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -1290,6 +1389,9 @@ def build():
     for pr in PRACTICE:
         write(f"{OUT}/{pr['path']}/index.html", practice_page(pr))
         write(f"{OUT}/{pr['path']}.md", practice_md(pr))
+    for qb in QBANK:
+        write(f"{OUT}/{qb['path']}/index.html", qbank_page(qb))
+        write(f"{OUT}/{qb['path']}.md", qbank_md(qb))
     for m in METHOD_PAGES:
         write(f"{OUT}/{m['path']}/index.html", method_page(m))
         write(f"{OUT}/{m['path']}.md", method_md(m))
@@ -1307,7 +1409,7 @@ def build():
     write(OUT + "/404.html", head("Page not found | Edge 4 Exams", "Page not found.", BASE + "/", []) + '<h1 style="margin-top:40px">Page not found</h1><p><a href="/">Back to Edge 4 Exams</a></p>' + foot(False))
     write(OUT + "/google9b9b5686a32dca00.html", "google-site-verification: google9b9b5686a32dca00.html")
     write(OUT + "/llms.txt", llms_txt())
-    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [quiz_md(SAMPLE_QUIZ)] + [finder_md()] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
+    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [qbank_md(qb) for qb in QBANK] + [quiz_md(SAMPLE_QUIZ)] + [finder_md()] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
     hdr = ["/*.md", "  Content-Type: text/markdown; charset=utf-8", "", "/llms*.txt", "  Content-Type: text/plain; charset=utf-8", "",
            "/img/*", "  Cache-Control: public, max-age=604800", ""]
     for p in PAGES:

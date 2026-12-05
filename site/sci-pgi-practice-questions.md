@@ -87,6 +87,21 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. The claim is usually excluded as a pre-existing condition. Most standard travel policies exclude pre-existing medical conditions unless they were declared and specifically accepted, or the plan offers that cover. The takeaway: always check the pre-existing condition clause for older travellers or anyone under treatment.
 
+## The night before
+
+1. The legal minimum is narrower than the “third party only” policy sold at the counter.
+2. “Fire and theft” means exactly that, not crashes.
+3. Most flat owners need a separate home contents policy, because their biggest spend (renovation) isn't covered.
+4. When you renovate or buy expensive items, raise the sum insured, or every claim is scaled down.
+5. You can't put a price on a life, so fixed benefits stack.
+6. The PA minimum rose from S$40,000 to S$60,000 in 2017, and many old notes still show the old figure.
+7. Indemnity puts you back where you were, not where you started.
+8. Always check the pre-existing condition clause for older travellers or anyone under treatment.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/sci-pgi-question-bank/
+
 ## Full pack
 
 - CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi
