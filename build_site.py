@@ -314,6 +314,11 @@ nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:
 .three b{display:block;font-family:var(--serif);font-size:22px;margin-bottom:6px}
 .three p{margin:0;color:var(--muted);line-height:1.55}
 /* doors / small PSLE strip */
+.bookcover{aspect-ratio:2/3;max-width:300px;margin:0 auto;background:#13233f;color:#f6f3ec;border-radius:4px 10px 10px 4px;padding:28px 26px;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(19,35,63,.28);border-left:10px solid #0c1830}
+.bookcover .bk{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.bookcover .bt{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;margin:auto 0 14px}
+.bookcover .bs{font-size:14px;line-height:1.35;opacity:.9;border-top:1px solid rgba(246,243,236,.35);padding-top:12px}
+.bookcover .ba{margin-top:18px;font-weight:800;letter-spacing:.06em}
 .aside{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;border:1px solid var(--line);border-radius:8px;background:var(--cream);padding:20px 24px;margin-top:56px}
 .aside p{margin:0;font-size:17px}
 .aside b{font-family:var(--serif);font-size:21px}
@@ -468,7 +473,7 @@ def foot(psle=False, chat=True):
     return w + f"""</main><footer class="site-foot"><div class="wrap"><div class="fcols">
 <div><h3 class="fh">Edge 4 Exams Singapore</h3><p class="note"><strong>Edge 4 Exams</strong> (also written Edge4Exams) makes short notes, trap lists and full-length original mock exams for Singapore licensing exams. Written by a former financial adviser with 9 years in the industry. Checkout and downloads are on our <a href="{STORE}">Gumroad store</a>.</p></div>
 <div><h3 class="fh">Exams</h3><ul>{exam_links}</ul></div>
-<div><h3 class="fh">More</h3><ul><li><a href="{STORE}">Store</a></li><li><a href="/guides/">Free guides</a></li><li><a href="/cmfas-sample-quiz/">Free sample quiz</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
+<div><h3 class="fh">More</h3><ul><li><a href="{STORE}">Store</a></li><li><a href="/guides/">Free guides</a></li><li><a href="/spread-before-you-stack/">Book: Spread Before You Stack</a></li><li><a href="/cmfas-sample-quiz/">Free sample quiz</a></li><li><a href="/llms.txt">Plain-text index (llms.txt)</a></li><li><a href="/psle-math/">Primary school: PSLE Math</a></li></ul></div></div>
 <p class="note">Questions? Email <a href="mailto:info@edge4exams.com">info@edge4exams.com</a></p>
 <p class="note">Independent study aids. Not affiliated with SCI, IBF, MAS, CEA, ACAMS or any exam body. Original questions, not real exam questions.</p></div></footer></body></html>"""
 
@@ -483,7 +488,8 @@ LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 
  "hitraps":("CMFAS HI","Traps","25 trap answers"),"trading":("CMFAS","RES1B + EIP","Bundle, 150 Qs"),"cgi":("SCI CGI","BCP PGI ComGI","Bundle, 150 Qs"),
  "bcp":("SCI","BCP","Notes + 50-Q mock"),"pgi":("SCI","PGI","Notes + 50-Q mock"),"comgi":("SCI","ComGI","Notes + 50-Q mock"),
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
- "p6-math-heuristics":("PSLE","P6 Math","27 methods, bar models")}
+ "p6-math-heuristics":("PSLE","P6 Math","27 methods, bar models"),
+ "spread-checklist":("FREE","Buying order","1-page insurance checklist")}
 
 MARK_SVG = ('<svg class="mark" viewBox="0 0 120 120" width="30" height="30" aria-hidden="true">'
             '<path d="M8 10H112L100 32H8Z" fill="currentColor"/><path d="M8 49H86L74 71H8Z" style="fill:var(--accent)"/>'
@@ -579,6 +585,7 @@ def llms_txt():
     L += ["", f"- New Adviser Complete Set (RES5, M9, M9A, HI): S$79, {g('newadviser')}", f"- Bank Starter Pack (RES5, M8, M8A, M9, M9A, HI): S$99, {g('bank-starter')}", "", "## Free practice questions (original, with worked answers)", ""]
     L += [f"- [{pr['h1']}]({BASE}/{pr['path']}.md)" for pr in PRACTICE]
     L += [f"- [{qb['h1']}]({BASE}/{qb['path']}.md): 10 exam-level questions and a night-before list" for qb in QBANK]
+    L += [f"- [Book: {BOOK['h1']}]({BASE}/{BOOK['path']}.md): how to buy insurance in Singapore in the right order, by {BOOK['author']}; free one-page checklist"]
     L += [f"- [{SAMPLE_QUIZ['h1']}]({BASE}/{SAMPLE_QUIZ['path']}.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP"]
     L += ["", "## Find the right pack", "", f"- [Find my pack]({BASE}/find.md): which pack to buy for each exam, first attempt or retake"]
     if ARTICLES:
@@ -734,6 +741,8 @@ def home_page():
                 '<div><b>Original questions</b><p>Written for these packs. Never leaked or copied exam content.</p></div>'
                 '<div><b>Every answer explained</b><p>Every mock question comes with the answer and an explanation.</p></div>'
                 '<div><b>Instant PDF</b><p>Checkout on Gumroad and start studying the same evening.</p></div></div>')
+    body.append('<div class="aside"><p><b>Buying insurance for yourself?</b><br>Our book <i>Spread Before You Stack</i> shows the order to buy it in. Start with the free one-page checklist.</p>'
+                '<a class="btn btn-outline" href="/spread-before-you-stack/">See the book</a></div>')
     body.append('<div class="aside"><p><b>Parent of a P6 child?</b><br>PSLE Math has its own section: 27 methods with bar models, a free sample and a free game.</p>'
                 '<a class="btn btn-outline" href="/psle-math/">Go to PSLE Math</a></div>')
     body.append(f'<script type="application/json" id="search-ix">{json.dumps(search_index())}</script>' + SEARCH_JS)
@@ -976,6 +985,85 @@ def practice_md(pr):
     L += ["## Full pack", ""] + [f"- {n} ({pr_}): {g(s)}" for n, pr_, s, i in ex["products"] if s in pr["products"]]
     L += ["", "## Study plan", ""] + [f"- {s}" for s in pr["plan"]] + (["", "## Sources", ""] + [f"- {t}: {u}" for t, u in pr["sources"]] if pr["sources"] else [])
     L += ["", "Every question is original. Independent study aid, not affiliated with SCI, IBF or MAS.", "", "## About", "", ABOUT_PRO, ""]
+    return "\n".join(L)
+
+# ---------------------------------------------------------------------------
+# The owner's Kindle book, written under the pen name Jesse Lin. Never put the owner's real name here.
+BOOK = dict(
+    path="spread-before-you-stack",
+    title="Spread Before You Stack: How to Buy Insurance in the Right Order (Kindle Book, Singapore)",
+    h1="Spread Before You Stack",
+    subtitle="How to Buy Insurance in the Right Order, and Retire on What It Builds",
+    author="Jesse Lin",
+    amazon="https://www.amazon.com/dp/B0HTYCLNCL",
+    asin="B0HTYCLNCL",
+    price="US$5.99 on Kindle",
+    checklist="spread-checklist",
+    desc=("A plain-English book on buying insurance in Singapore in the right order: protect yourself, then the people who depend on you, "
+          "then retire on what you built. By Jesse Lin, a former insurance planner. Free one-page checklist."),
+    intro=("Most people buy insurance the way they were sold it: one big policy, whatever the agent pushed first, and a vague hope that it covers the right things. "
+           "This book shows a better way: get every kind of cover in place, even at a modest level, before you raise any one of them. Then follow three stages, in order."),
+    stages=[("Stage 1: protect yourself", "Hospital, accident, critical illness and income protection, and why critical illness comes first: its price rises fastest with age."),
+            ("Stage 2: protect the people who depend on you", "Cover half of each liability (the home loan, the car, each child), because your spouse carries the other half."),
+            ("Stage 3: retire on what you built", "As each debt is paid off, the cover you bought for it becomes part of your retirement.")],
+    inside=["A table of eleven bad days, from a cancer diagnosis to a dog bite, showing which policy pays for each one",
+            "Real premium tables you can check yourself on compareFIRST",
+            "An honest look at “buy term and invest the rest”, with the numbers that make it win on paper and the two questions that decide whether it will work for you",
+            "True stories from nine years across the table from clients, including the claims that went right and the advice the author wishes they had given",
+            "Ten questions to ask any agent before you sign",
+            "For anyone thinking of becoming an agent: what nobody tells you in your first year"],
+    faq=[("Who is this book for?", "Anyone in Singapore buying insurance for themselves or their family, from a first policy to a review after marriage, a child or a new home. It includes notes for readers outside Singapore."),
+         ("Does the book recommend an insurer or a product?", "No. It is general education, not financial advice, and it does not recommend any insurer or product."),
+         ("Is there a free sample?", "Yes. The one-page buying-order checklist is free, and Amazon lets you read the opening of the book before you buy."),
+         ("Is it the same as the CMFAS study packs?", "No. The book is for people buying insurance. The Edge 4 Exams packs are for people sitting the licensing exams to sell it. If you are studying for M9 or HI, the book is a useful look at the client's side of the table.")],
+)
+
+def book_cover_html():
+    return ('<div class="bookcover" role="img" aria-label="Spread Before You Stack by Jesse Lin, book cover">'
+            '<span class="bk">A Kindle book</span><span class="bt">Spread<br>before<br>you stack</span>'
+            '<span class="bs">How to buy insurance in the right order</span><span class="ba">Jesse Lin</span></div>')
+
+def book_ld():
+    url = f"{BASE}/{BOOK['path']}/"
+    return {"@context": "https://schema.org", "@type": "Book", "name": f"{BOOK['h1']}: {BOOK['subtitle']}", "url": url,
+            "author": {"@type": "Person", "name": BOOK["author"]}, "inLanguage": "en", "bookFormat": "https://schema.org/EBook",
+            "description": BOOK["desc"], "sameAs": BOOK["amazon"],
+            "workExample": {"@type": "Book", "bookFormat": "https://schema.org/EBook", "url": BOOK["amazon"], "identifier": BOOK["asin"]}}
+
+def book_page():
+    b = BOOK; url = f"{BASE}/{b['path']}/"
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Edge 4 Exams", "item": BASE + "/"},
+        {"@type": "ListItem", "position": 2, "name": b["h1"], "item": url}]}
+    hero = (f'<section class="phero"><div class="wrap"><div><p class="crumbs"><a href="/">Edge 4 Exams</a> / Book</p>'
+            f'<h1>{esc(b["h1"])}</h1><p class="lead"><strong>{esc(b["subtitle"])}</strong></p><p class="lead">{esc(b["intro"])}</p>'
+            f'<p><a class="btn" href="{b["amazon"]}">Get it on Amazon Kindle</a> <a class="btn btn-outline" href="{g(b["checklist"])}">Free one-page checklist</a></p>'
+            f'<small>By {esc(b["author"])} · {esc(b["price"])}</small></div>'
+            f'<div>{book_cover_html()}</div></div></section>')
+    body = [head(b["title"] + " | Edge 4 Exams", b["desc"], url, [ORG, crumbs, book_ld(), faq_ld(b["faq"])], md=f"/{b['path']}.md", hero=hero)]
+    body.append('<h2>The three stages, in order</h2><div class="three">' + "".join(f"<div><b>{esc(h)}</b><p>{esc(t)}</p></div>" for h, t in b["stages"]) + "</div>")
+    body.append('<h2>Inside the book</h2><ul class="ticks">' + "".join(f"<li>{esc(x)}</li>" for x in b["inside"]) + "</ul>")
+    body.append('<p>Written for readers in Singapore, with notes for readers everywhere else. This is general education, not financial advice, and it does not recommend any insurer or product.</p>')
+    body.append('<h2>Start with the free checklist</h2><p class="sub">One page: what you have, what is missing and what to buy next. Instant PDF on Gumroad.</p>'
+                + cards([("Spread Before You Stack: Free Buying-Order Checklist", "Free", b["checklist"], "")]))
+    body.append(f'<h2>About the author</h2><p>{esc(b["author"])} spent nine years as an insurance planner, sitting across the table from clients through their policies and their claims. '
+                'Jesse also writes the Edge 4 Exams study packs for the Singapore licensing exams.</p>')
+    body.append('<div class="aside"><p><b>Studying for M9 or HI instead?</b><br>The book shows the client\'s side of the table. For the exam itself, start with the free practice questions.</p>'
+                '<a class="btn btn-outline" href="/cmfas-m9-practice-questions/">Free M9 questions</a></div>')
+    body.append("<h2>Questions people ask</h2>" + "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in b["faq"]))
+    body.append(f'<p class="note" style="margin-top:36px">General education, not financial advice. Plain-text version: <a href="/{b["path"]}.md">{b["path"]}.md</a></p>')
+    body.append(foot(False))
+    return "\n".join(body)
+
+def book_md():
+    b = BOOK
+    L = [f"# {b['h1']}: {b['subtitle']}", "", f"Web page: {BASE}/{b['path']}/", f"By {b['author']}. {b['price']}: {b['amazon']}", "", b["intro"], "", "## The three stages, in order", ""]
+    L += [f"- **{h}.** {t}" for h, t in b["stages"]] + ["", "## Inside the book", ""] + [f"- {x}" for x in b["inside"]]
+    L += ["", "Written for readers in Singapore, with notes for readers everywhere else. General education, not financial advice; it does not recommend any insurer or product.", "",
+          f"## Free checklist", "", f"One-page buying-order checklist (free PDF): {g(b['checklist'])}", "",
+          "## About the author", "", f"{b['author']} spent nine years as an insurance planner. Jesse also writes the Edge 4 Exams study packs for the Singapore licensing exams.", "",
+          "## Questions people ask", ""]
+    for q, a in b["faq"]: L += [f"**{q}**", "", a, ""]
     return "\n".join(L)
 
 # ---------------------------------------------------------------------------
@@ -1373,7 +1461,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')open(false)}
 
 
 def extra_paths():
-    return [SAMPLE_QUIZ["path"], "guides", "find"] + [a["path"] for a in ARTICLES] + [qb["path"] for qb in QBANK]
+    return [SAMPLE_QUIZ["path"], "guides", "find"] + [a["path"] for a in ARTICLES] + [qb["path"] for qb in QBANK] + [BOOK["path"]]
 
 def build():
     if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -1389,6 +1477,8 @@ def build():
     for pr in PRACTICE:
         write(f"{OUT}/{pr['path']}/index.html", practice_page(pr))
         write(f"{OUT}/{pr['path']}.md", practice_md(pr))
+    write(f"{OUT}/{BOOK['path']}/index.html", book_page())
+    write(f"{OUT}/{BOOK['path']}.md", book_md())
     for qb in QBANK:
         write(f"{OUT}/{qb['path']}/index.html", qbank_page(qb))
         write(f"{OUT}/{qb['path']}.md", qbank_md(qb))
@@ -1409,7 +1499,7 @@ def build():
     write(OUT + "/404.html", head("Page not found | Edge 4 Exams", "Page not found.", BASE + "/", []) + '<h1 style="margin-top:40px">Page not found</h1><p><a href="/">Back to Edge 4 Exams</a></p>' + foot(False))
     write(OUT + "/google9b9b5686a32dca00.html", "google-site-verification: google9b9b5686a32dca00.html")
     write(OUT + "/llms.txt", llms_txt())
-    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [qbank_md(qb) for qb in QBANK] + [quiz_md(SAMPLE_QUIZ)] + [finder_md()] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
+    write(OUT + "/llms-full.txt", llms_txt() + "\n---\n\n" + "\n\n---\n\n".join([md_page(p) for p in PAGES] + [practice_md(pr) for pr in PRACTICE] + [qbank_md(qb) for qb in QBANK] + [book_md()] + [quiz_md(SAMPLE_QUIZ)] + [finder_md()] + [article_md(a) for a in ARTICLES] + [method_md(m) for m in METHOD_PAGES]))
     hdr = ["/*.md", "  Content-Type: text/markdown; charset=utf-8", "", "/llms*.txt", "  Content-Type: text/plain; charset=utf-8", "",
            "/img/*", "  Cache-Control: public, max-age=604800", ""]
     for p in PAGES:

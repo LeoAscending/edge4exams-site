@@ -37,6 +37,7 @@ Each page has a plain Markdown copy (same content as the web page).
 - [Is there a CMFAS RES5 question bank?](https://edge4exams.com/cmfas-res5-question-bank.md): 10 exam-level questions and a night-before list
 - [Is there an SCI PGI question bank?](https://edge4exams.com/sci-pgi-question-bank.md): 10 exam-level questions and a night-before list
 - [Is there an SCI ComGI question bank?](https://edge4exams.com/sci-comgi-question-bank.md): 10 exam-level questions and a night-before list
+- [Book: Spread Before You Stack](https://edge4exams.com/spread-before-you-stack.md): how to buy insurance in Singapore in the right order, by Jesse Lin; free one-page checklist
 - [Free CMFAS sample quiz: 10 questions, scored](https://edge4exams.com/cmfas-sample-quiz.md): 10 questions across M8, M9, M9A, HI, CM-EIP, RES5 and BCP
 
 ## Find the right pack
