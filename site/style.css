@@ -103,6 +103,11 @@ nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:
 .three b{display:block;font-family:var(--serif);font-size:22px;margin-bottom:6px}
 .three p{margin:0;color:var(--muted);line-height:1.55}
 /* doors / small PSLE strip */
+.bookcover{aspect-ratio:2/3;max-width:300px;margin:0 auto;background:#13233f;color:#f6f3ec;border-radius:4px 10px 10px 4px;padding:28px 26px;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(19,35,63,.28);border-left:10px solid #0c1830}
+.bookcover .bk{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.bookcover .bt{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;margin:auto 0 14px}
+.bookcover .bs{font-size:14px;line-height:1.35;opacity:.9;border-top:1px solid rgba(246,243,236,.35);padding-top:12px}
+.bookcover .ba{margin-top:18px;font-weight:800;letter-spacing:.06em}
 .aside{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;border:1px solid var(--line);border-radius:8px;background:var(--cream);padding:20px 24px;margin-top:56px}
 .aside p{margin:0;font-size:17px}
 .aside b{font-family:var(--serif);font-size:21px}
