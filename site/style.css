@@ -103,6 +103,7 @@ nav a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:
 .three b{display:block;font-family:var(--serif);font-size:22px;margin-bottom:6px}
 .three p{margin:0;color:var(--muted);line-height:1.55}
 /* doors / small PSLE strip */
+.bookart{display:block;width:100%;max-width:300px;height:auto;margin:0 auto;border-radius:3px 8px 8px 3px;box-shadow:0 18px 40px rgba(19,35,63,.28)}
 .bookcover{aspect-ratio:2/3;max-width:300px;margin:0 auto;background:#13233f;color:#f6f3ec;border-radius:4px 10px 10px 4px;padding:28px 26px;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(19,35,63,.28);border-left:10px solid #0c1830}
 .bookcover .bk{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
 .bookcover .bt{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1;margin:auto 0 14px}
