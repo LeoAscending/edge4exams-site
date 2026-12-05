@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. Wednesday (T+2). SGX securities settle on T+2, two market days after the trade date. The cycle was shortened from T+3 to T+2 in 2018, so older materials may still say T+3. The takeaway: payment is due two market days after the trade.
 
+## The night before
+
+1. A big home alone won't make someone an accredited investor.
+2. Meeting a test is not enough; AI status is opt-in.
+3. “Listed” does not mean “simple”; leveraged and inverse products still need CAR.
+4. Experience counts only in the same kind of product, not just any investing.
+5. Insider trading is about possessing the information, not whose name is on the trade.
+6. Volume that only moves between your own pockets is market misconduct.
+7. Mixing client money with firm money is a serious breach, even if none of it goes missing.
+8. Payment is due two market days after the trade.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - Trading Licence Bundle: RES1B + CM-EIP (S$59): https://edge4examsg.gumroad.com/l/trading

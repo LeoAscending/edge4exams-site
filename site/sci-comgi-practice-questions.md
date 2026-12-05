@@ -87,6 +87,21 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. ICC (A) is an all-risks cover subject to exclusions; ICC (C) covers named perils only. ICC (A) covers all risks of loss or damage except those specifically excluded. ICC (B) and (C) cover named perils, with (C) the narrowest. The takeaway: A to C runs from widest to narrowest, so cheaper cargo cover usually means more uninsured perils.
 
+## The night before
+
+1. The employer is still liable under WICA for higher-paid office staff; the insurance just isn't compulsory for them.
+2. BI insurance follows physical damage; it is not a standalone loss-of-income policy.
+3. Under CIF the seller arranges the insurance, but it is the buyer who usually claims on it.
+4. Professionals must keep PI cover running (or buy run-off cover) long after the work is done.
+5. Businesses with stock that swings by season need a declaration or floating basis, or a peak-season loss will be scaled down.
+6. The biggest theft risk to a business is often on its own payroll.
+7. Always ask who was injured before picking the policy.
+8. A to C runs from widest to narrowest, so cheaper cargo cover usually means more uninsured perils.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/sci-comgi-question-bank/
+
 ## Full pack
 
 - CGI Complete Bundle: BCP + PGI + ComGI (S$59): https://edge4examsg.gumroad.com/l/cgi

@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: B. The trustee. The trustee holds the scheme's property on trust for unitholders and supervises the manager. The manager decides what to buy but never holds the assets. The trustor (or settlor) is the party who sets up a trust, not the one who holds its assets, so the -ee/-or names are easy to swap under time pressure. The takeaway: if the fund manager collapses, investors' assets are still safe with the trustee, which is the whole point of the structure.
 
+## The night before
+
+1. Read whether the charge comes off your money or goes on the price, because the exam uses both.
+2. With dollar-cost averaging, a fixed amount buys more units when prices are low, so your average cost always ends up at or below the average price.
+3. A fund's price chart understates what investors earned whenever it pays distributions.
+4. The Sharpe ratio only rewards return above what you could earn with no risk at all.
+5. The 7 days are calendar days, not business days, but a Sunday or public holiday at the end never cuts the window short.
+6. “Liquid” does not mean same-day cash. Clients who need money on a fixed date should redeem early.
+7. This is why an authorised fund can never be a concentrated bet on one company, however much the manager likes it.
+8. If the fund manager collapses, investors' assets are still safe with the trustee, which is the whole point of the structure.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CMFAS M8 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m8

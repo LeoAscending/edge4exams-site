@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. The protection buyer pays the premium; the protection seller pays on default. The protection buyer pays a regular premium (the spread), much like insurance. The protection seller compensates the buyer if a credit event happens. The takeaway: a fund that sells CDS protection is taking on credit risk, much like holding the bond, even if it never buys the bond.
 
+## The night before
+
+1. A call only makes money above strike + premium (here S$10.80), not above the strike.
+2. Time value shrinks to zero at expiry, so an option buyer is always fighting the clock.
+3. Always apply the participation rate first and the cap last. In a strong market, capped products quietly hand the upside to the issuer.
+4. CPPI sells the risky asset as prices fall and buys as they rise. After a sharp fall it can lock into cash for the rest of the term, which is called being cash-locked.
+5. Daily-reset leveraged products lose value in choppy markets even when the index barely moves, so they are unsuitable as long-term holdings.
+6. “Protected” is a strategy, “guaranteed” is a promise. Even then, the promise is only as good as the guarantor.
+7. Two ETFs on the same index can carry quite different risks.
+8. A fund that sells CDS protection is taking on credit risk, much like holding the bond, even if it never buys the bond.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - CMFAS M8A Complete Pack (S$29): https://edge4examsg.gumroad.com/l/m8a

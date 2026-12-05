@@ -87,6 +87,19 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: A. 1.4580. EUR/SGD = EUR/USD × USD/SGD = 1.0800 × 1.3500 = 1.4580, so one euro buys about S$1.458. The takeaway: chain the rates so the shared currency (USD) cancels out.
 
+## The night before
+
+1. When a bond trades below par, its yield is above its coupon.
+2. “Safe” bonds can still lose money before maturity.
+3. A high P/E means high expectations, not necessarily an expensive company.
+4. If the price falls and the dividend is unchanged, the yield rises, which can make a struggling share look attractive.
+5. A rights issue at a discount doesn't create value; it spreads the same company over more shares.
+6. Bonus issues and splits change the slices, not the cake.
+7. A REIT below book may be cheap, or the market may doubt its property valuations.
+8. Chain the rates so the shared currency (USD) cancels out.
+
+Every pack is an instant PDF download from Gumroad.
+
 ## Full pack
 
 - Trading Licence Bundle: RES1B + CM-EIP (S$59): https://edge4examsg.gumroad.com/l/trading

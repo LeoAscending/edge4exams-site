@@ -87,6 +87,21 @@ Exam details can change. Check the current format with SCI before you book.
 
    Answer: C. 100% of the guaranteed benefits, subject to caps. The PPF Scheme, run by SDIC, protects 100% of the guaranteed benefits of life policies, subject to caps where applicable. Non-guaranteed bonuses and the investment value of ILP units are not guaranteed, so they are generally not covered. The takeaway: the safety net covers what the insurer promised, not what the illustration hoped for.
 
+## The night before
+
+1. In the early years of many ILPs, part of every premium never buys units at all.
+2. A 5% spread on the bid price costs 4.76% of the money invested, so you start in a hole before the market moves at all.
+3. As the account value falls or the rate rises with age, the cost of insurance grows and can eat the units until the policy lapses.
+4. Free-look on an ILP is not a guaranteed full refund.
+5. “Irrevocable” really means it, which is why the policy money is also generally protected from the owner's creditors.
+6. If a client wants to leave the money to a parent or sibling and keep creditor protection, a trust nomination is not available.
+7. Projected bonuses are a hope, declared reversionary bonuses are locked in.
+8. The safety net covers what the insurer promised, not what the illustration hoped for.
+
+Every pack is an instant PDF download from Gumroad.
+
+More exam-level questions: https://edge4exams.com/cmfas-m9-question-bank/
+
 ## Full pack
 
 - CMFAS M9 Complete Pack (S$34): https://edge4examsg.gumroad.com/l/m9
