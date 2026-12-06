@@ -490,7 +490,7 @@ LABELS = {"m8":("CMFAS","M8","Notes + 50-Q mock"),"m8a":("CMFAS","M8A","Notes + 
  "bcp":("SCI","BCP","Notes + 50-Q mock"),"pgi":("SCI","PGI","Notes + 50-Q mock"),"comgi":("SCI","ComGI","Notes + 50-Q mock"),
  "res-cea":("CEA RES","P1 + P2","Bundle, 160 Qs"),"res-p1":("CEA RES","Paper 1","Notes + 80-Q mock"),"res-p2":("CEA RES","Paper 2","Notes + 80-Q mock"),"cams":("ACAMS","CAMS","Notes + 100 Qs"),
  "p6-math-heuristics":("PSLE","P6 Math","27 methods, bar models"),
- "spread-checklist":("FREE","Buying order","1-page insurance checklist")}
+ "spread-checklist":("FREE","What to buy first","1-page insurance checklist")}
 
 MARK_SVG = ('<svg class="mark" viewBox="0 0 120 120" width="30" height="30" aria-hidden="true">'
             '<path d="M8 10H112L100 32H8Z" fill="currentColor"/><path d="M8 49H86L74 71H8Z" style="fill:var(--accent)"/>'
@@ -1020,7 +1020,7 @@ BOOK = dict(
          ("Who is it not for?", "Proven, automatic investors who may do better buying term and investing the rest; people who already have more than enough money; and anyone who wants someone else to pick a policy for them."),
          ("What does it cover?", "Critical illness, hospital plans and MediShield Life, personal accident, income protection and CareShield Life, term and whole life cover for a home loan and children, buy term and invest the rest, and turning paid-off cover into retirement money."),
          ("Does the book recommend an insurer or a product?", "No. It is general education, not financial advice, and it does not recommend any insurer or product."),
-         ("Is there a free sample?", "Yes. The one-page buying-order checklist is free, and Amazon lets you read the opening of the book before you buy."),
+         ("Is there a free sample?", "Yes. The one-page checklist of what to buy first is free, and Amazon lets you read the opening of the book before you buy."),
          ("Is it the same as the CMFAS study packs?", "No. The book is for people buying insurance. The Edge 4 Exams packs are for people sitting the licensing exams to sell it. If you are studying for M9 or HI, the book is a useful look at the client's side of the table.")],
 )
 
@@ -1050,7 +1050,7 @@ def book_page():
     body.append('<h2>Inside the book</h2><ul class="ticks">' + "".join(f"<li>{esc(x)}</li>" for x in b["inside"]) + "</ul>")
     body.append('<p>Written for readers in Singapore, with notes for readers everywhere else. This is general education, not financial advice, and it does not recommend any insurer or product.</p>')
     body.append('<h2>Start with the free checklist</h2><p class="sub">One page: what you have, what is missing and what to buy next. Instant PDF on Gumroad.</p>'
-                + cards([("Spread Before You Stack: Free Buying-Order Checklist", "Free", b["checklist"], "")]))
+                + cards([("Free Insurance Checklist: What to Buy First (Singapore)", "Free", b["checklist"], "")]))
     body.append(f'<h2>About the author</h2><p>{esc(b["author"])} is a former insurance planner in Singapore and the author of <i>Spread Before You Stack</i>. Jesse spent nine years as an insurance planner, sitting across the table from clients through their policies and their claims. '
                 'Jesse also writes the Edge 4 Exams study packs for the Singapore licensing exams.</p>')
     body.append('<div class="aside"><p><b>Studying for M9 or HI instead?</b><br>The book shows the client\'s side of the table. For the exam itself, start with the free practice questions.</p>'
@@ -1065,7 +1065,7 @@ def book_md():
     L = [f"# {b['h1']}: {b['subtitle']}", "", f"Web page: {BASE}/{b['path']}/", f"By {b['author']}. {b['price']}: {b['amazon']}", "", b["intro"], "", "## The three stages, in order", ""]
     L += [f"- **{h}.** {t}" for h, t in b["stages"]] + ["", "## Inside the book", ""] + [f"- {x}" for x in b["inside"]]
     L += ["", "Written for readers in Singapore, with notes for readers everywhere else. General education, not financial advice; it does not recommend any insurer or product.", "",
-          f"## Free checklist", "", f"One-page buying-order checklist (free PDF): {g(b['checklist'])}", "",
+          f"## Free checklist", "", f"One-page checklist of what insurance to buy first (free PDF): {g(b['checklist'])}", "",
           "## About the author", "", f"{b['author']} is a former insurance planner in Singapore and the author of Spread Before You Stack. Jesse spent nine years as an insurance planner. Jesse also writes the Edge 4 Exams study packs for the Singapore licensing exams.", "",
           "## Questions people ask", ""]
     for q, a in b["faq"]: L += [f"**{q}**", "", a, ""]
