@@ -49,3 +49,11 @@ Read this before changing anything. More than one Claude agent works in this rep
 - Humans and bots see the same content. Never cloak or hide content that only crawlers can see.
 - Every exam page gets a plain Markdown copy (`site/<page>.md`) and an entry in `llms.txt`. `build_site.py` does this automatically for pages in `PAGES`; hand-built pages need them added too.
 - Getting mentioned on pages AI already cites (forums, Lemon8, blogs) matters more than adding more pages here.
+
+## Copy check (owner's standing rule, 6 Dec 2026)
+Run it on every headline, label, title, button and caption before shipping, including product covers.
+- Read it cold, at a glance, as a stranger with no context. It must say one clear thing.
+- Check every other meaning of each word ("order", "cover", "pass", "plan", "free"). If any reading is wrong or odd, rewrite it. ("Buying order" read as placing a purchase order; it became "What to buy first".)
+- It must be a phrase a person would say out loud, naming the reader's task or benefit, not an internal label or a noun stack.
+- Plain words, no slogans or hype.
+- Write three options and pick the clearest, not the cleverest.
